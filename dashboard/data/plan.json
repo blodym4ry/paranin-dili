@@ -11,25 +11,55 @@
   ],
   "deneme_sablonu": [
     {
-      "saat": "21:45",
-      "ad": "D1 · Farklı kanca",
-      "ne": "Yeni kanca sesi + yeni ilk 3 sn görseli; video %6 yakınlaştırma (crop), %4 hızlandırma (ses perdesi korunur), renk tonu kaydırma, farklı müzik yatağı, farklı kapak, farklı açıklama.",
-      "test": "Hangi vaat ilk 3 sn'de daha çok tutuyor?"
+      "saat": "G+0 21:45",
+      "ad": "T1 · Kanca B",
+      "ne": "Yeni sesli kanca + yeni ilk 3 sn görseli, gövde aynı; d1 dönüşümü.",
+      "test": "Hangi vaat daha çok tutuyor?"
     },
     {
-      "saat": "22:45",
-      "ad": "D2 · Farklı paket",
-      "ne": "trial-reels mantığı: aynı senaryo, başka sunum — post-kart başlığı + karaoke altyazı ya da dev istatistik kartı; farklı kurgu stili ve altyazı stili; %6 hızlandırma; yeni müzik.",
-      "test": "Hangi görsel paket daha çok izletiyor?"
+      "saat": "G+1",
+      "ad": "T2 · Kanca C (soru)",
+      "ne": "'X neden Y?' soru kancası (Abdulkadir Genç kalıbı); farklı müzik; d2.",
+      "test": "Soru mu iddia mı?"
     },
     {
-      "saat": "23:45",
-      "ad": "D3 · Kısa versiyon",
-      "ne": "20–30 sn: kanca + en güçlü blok + CTA. Uzunluk değiştiği için parmak izi tamamen farklı.",
-      "test": "Kısa mı uzun mu daha çok paylaşılıyor?"
+      "saat": "G+1",
+      "ad": "T3 · Dev rakam açılışı",
+      "ne": "İlk kare tek dev rakam/istatistik kartı (trial-reels v3 mantığı); konuşma rakamla başlar.",
+      "test": "Rakam açılışı tutuyor mu?"
+    },
+    {
+      "saat": "G+2",
+      "ad": "T4 · Kısa (20–30 sn)",
+      "ne": "Kanca + en şaşırtıcı blok + CTA. Uzunluk farkı = farklı parmak izi.",
+      "test": "Kısa daha çok paylaşılıyor mu?"
+    },
+    {
+      "saat": "G+2",
+      "ad": "T5 · Ters sıra",
+      "ne": "En şaşırtıcı bilgiyle başla, kancayı ikinci cümleye al; farklı kurgu ritmi.",
+      "test": "Merak mı, sonuç mu önce?"
+    },
+    {
+      "saat": "G+3",
+      "ad": "T6 · Farklı paket",
+      "ne": "Post-kart başlık + karaoke altyazı (trial-reels v2); farklı renk paleti.",
+      "test": "Görsel paket etkisi"
+    },
+    {
+      "saat": "G+3",
+      "ad": "T7 · Yüz/kişisel açılış",
+      "ne": "Ata'nın telefon çekimi ya da avatarın kişisel cümlesi ('Ben de bunu yaptım…'); kişisel hikâye kancası.",
+      "test": "Kişisel hikâye mi bilgi mi?"
+    },
+    {
+      "saat": "G+4",
+      "ad": "T8 · Kazananın ikinci turu",
+      "ne": "İlk 48 saatte en iyi kanca hangisiyse onun 2 yeni varyasyonu (kelime/rakam değişikliği) — iterasyon.",
+      "test": "Kazananı büyüt"
     }
   ],
-  "ayna_notu": "Ayna (mirror) efekti kullanılmıyor: ekrandaki Türkçe yazılar ters döner. Onun yerine yakınlaştırma + hız + renk + farklı giriş + farklı müzik birlikte uygulanıyor (tools/deneme_donustur.py).",
+  "ayna_notu": "Kurallar (araştırma 6 Ara): günde EN FAZLA 5 deneme (çoğu hesapta sınır ~5; aşılırsa deneme özelliği 30 güne kadar kapanabiliyor). Aynı videonun iki versiyonu aynı gün art arda verilmez; haftada 4 video × 8 deneme = 32 deneme, günde 4–5'e yayılır. Sadece yazı/altyazı değiştirmek kopya sayılıyor: her denemede ses (kanca) + ilk 3 sn görüntü + uzunluk/sıra'dan en az ikisi değişir, üstüne tools/deneme_donustur.py. Ayna kullanılmıyor (Türkçe yazı ters döner).",
   "gunler": [
     {
       "tarih": "2026-12-08",

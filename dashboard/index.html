@@ -27,7 +27,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:7px 8px;b
 th{color:var(--mu);font-weight:500;background:var(--card)}td.n{text-align:right;font-variant-numeric:tabular-nums}
 .bar{height:6px;background:#222831;border-radius:3px;overflow:hidden;min-width:60px}.bar i{display:block;height:100%;background:var(--gold)}
 .filters{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}.filters select,.filters input{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font:inherit}
-.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.tri div{background:#0f1216;border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}
+.tri{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.tri>div{background:#0f1216;border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}
 .tri b{display:block;font-size:12px;margin-bottom:2px}
 .ins li{margin:6px 0}a{color:var(--blue);text-decoration:none}
 select.st{background:#0f1216;color:var(--tx);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:11px;padding:2px}
@@ -63,13 +63,13 @@ plan(){const p=D.plan;$('#app').innerHTML=`<div class="card" style="margin-botto
 </div>`).join('')}</div>`},
 deneme(){const p=D.plan, st=store.get('trial',{});
 const opts=['planlandı','render','zamanlandı','yayında','kazanan','öldü (kopya)'];
-$('#app').innerHTML=`<div class="card" style="margin-bottom:14px"><h3>Deneme şablonu (her videoya 3 deneme)</h3>
+$('#app').innerHTML=`<div class="card" style="margin-bottom:14px"><h3>Deneme şablonu (her videoya 8 deneme · günde en fazla 5)</h3>
 <div class="tri">${p.deneme_sablonu.map(t=>`<div><b>${t.saat} · ${esc(t.ad)}</b>${esc(t.ne)}<div class="lbl">Test</div>${esc(t.test)}</div>`).join('')}</div>
 <p style="color:var(--mu);margin:10px 0 0">${esc(p.ayna_notu)}</p></div>
-<div class="card"><table><thead><tr><th>Gün</th><th>Video</th><th>D1 · 21:45 farklı kanca</th><th>D2 · 22:45 farklı paket</th><th>D3 · 23:45 kısa</th></tr></thead><tbody>
+<div class="card" style="overflow:auto"><table><thead><tr><th>Gün</th><th>Video</th>${p.deneme_sablonu.map(t=>`<th>${esc(t.ad)}</th>`).join('')}</tr></thead><tbody>
 ${p.gunler.map(g=>`<tr><td>${g.gun}<br><span style="color:var(--mu)">${g.tarih.slice(5)}</span></td><td>${esc(g.konu)}</td>
-${[0,1,2].map(i=>{const k=g.slug+'_'+i;const v=st[k]||'planlandı';const txt=i==0?(g.deneme_kancalari[0]||'—'):i==1?(g.deneme_kancalari[1]||'—'):'Kanca + en güçlü blok + CTA (20–30 sn)';
-return `<td>${esc(txt)}<br><select class="st" onchange="setT('${k}',this.value)">${opts.map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}</select></td>`}).join('')}</tr>`).join('')}
+${p.deneme_sablonu.map((t,i)=>{const k=g.slug+'_'+i;const v=st[k]||'planlandı';const txt=i<2?(g.deneme_kancalari[i]||g.kancalar[i+1]||'—'):esc(t.saat);
+return `<td style="min-width:150px">${esc(txt)}<br><select class="st" onchange="setT('${k}',this.value)">${opts.map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}</select></td>`}).join('')}</tr>`).join('')}
 </tbody></table><p style="color:var(--mu);font-size:12px">Durumlar bu tarayıcıda saklanır. Kazanan: 48 saat sonra en yüksek 3 sn tutma + paylaşım/erişim.</p></div>`},
 gecmis(){const f=store.get('gf',{tur:'hepsi',s:'skor',q:''});
 const rows=D.reels.filter(r=>(f.tur=='hepsi'||r.tur==f.tur||(f.tur=='olu'&&r.duplicate))&&(!f.q||r.hook.toLowerCase().includes(f.q.toLowerCase()))).sort((a,b)=>(b[f.s]||0)-(a[f.s]||0));
