@@ -26,3 +26,6 @@ ls /opt/pw-browsers/chromium-1194/chrome-linux/chrome >/dev/null 2>&1 || echo "W
 git config user.name >/dev/null || git config user.name "paranin-dili-bot"
 git config user.email >/dev/null || git config user.email "bot@paranin-dili.local"
 echo SETUP_OK
+
+# instagram-agent-skill (MIT, Jake Schincariol) — 6 Ara 2026 incelendi: ağ yok, şifre yok. Kalıcı kopya kit/skills/.
+mkdir -p ~/.claude/skills && cp -rn "$(dirname "$0")"/kit/skills/ig-* ~/.claude/skills/ 2>/dev/null || true

@@ -4,6 +4,16 @@ Bu dosya, Ata yokken zamanlanmış bir oturumun **tek bir videoyu baştan sona**
 Her oturum hafızasız başlar: sadece bu repo, `config.json`, `queue.md` ve `log.md` vardır. Sırayla uygula.
 Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz. Geri alınamaz bir risk varsa durdur.
 
+## VİRAL SİSTEM v2 — 6 Ara 2026 (Ata: "hiçbiri viral olmadı, sistemi geliştirelim"). Çelişkide bu bölüm §1–§2'nin önüne geçer.
+Kanıt: Kasım 51 ana video medyan ~2.3 bin, 3 sn tutma ort. %48, ortalama izlenme ~12 sn, paylaşım çoğunda 0–5; 83 denemenin 19'u "daha önce paylaştınız" kopyası sayılıp ~0 izlendi. Panel: dashboard/ (baslat.bat → http://localhost:8787), veri: tools/dashboard_data.py.
+1. **Konu kapısı (3'ten 2'si şart):** (a) izleyicinin kendi cebine dokunuyor (maaş, emekli, fatura, kredi, vergi, para geri al), (b) rakiplerde son 30 günde **3x+** çarpan ya da bizde 2x+ geçmiş, (c) bu hafta gündemde. Kişisel olmayan "ilginç bilgi" konuları (ara seçim, logo çanta, Pokemon) ancak deneme olarak girer.
+2. **Rakip radarı (haftalık):** ig-viral yöntemi — her hesabın son 12 gönderisi, değer ÷ hesap medyanı. Hesaplar: dashboard/data/rakip_raw.txt (abdulkadrgenc, eemrebayirrr, yatirim_101, ekonomikstrateji, yatirimdauzman, economicontr, ozgurerdursun, temettuhocam + yenileri). Okuma insan hızında, girişsiz ya da Ata'nın açık oturumuyla; Instagram'a giriş YOK, şifre YOK, gizli API YOK.
+3. **Kanca 4S (Kallaway):** ilk cümlede konu net + kayıp/kazanç + basit kelime + tek nefes (≤14 kelime). Kazanan kalıplar: "X neden Y?" (Abdulkadir Genç), kişisel sonuç ("2+1 ev aldım ve…"), somut rakam + sen ("Emekliysen… cebinde"). ig-reel hooks.json 26 formülünden 3 farklı formül yaz, hookscore_tr.py ile puanla.
+4. **Yapı:** Kanca → Kilit bölgesi (kanıt teaser / büyülü kutu / karşıtlık) → Blok 1 → Yeniden kanca → Blok 2 → "Asıl önemlisi şu…" → Kapanış (izleyicinin bakacağı ekran/belge) → CTA. **Hedef 40–50 sn** (ortalama izlenme 12 sn iken 60+ sn ceza).
+5. **Deneme Reels v2 — aynı dosya asla tekrar yüklenmez.** Her video 3 deneme: D1 21:45 farklı kanca (yeni ses + yeni ilk 3 sn), D2 22:45 farklı paket (trial-reels mantığı: post-kart başlık/karaoke ya da dev istatistik), D3 23:45 kısa versiyon (20–30 sn). Hepsi son adımda tools/deneme_donustur.py (d1/d2/d3: yakınlaştırma + hız + renk + gren/vinyet + metadata silme). Ayna KULLANILMAZ (Türkçe yazı ters döner). Farklı müzik yatağı ve farklı kapak zorunlu.
+6. **Kazanan seçimi:** 48 saat sonra 3 sn tutma + paylaşım/erişim; panelde "kazanan" işaretle, sonraki haftanın stil seçimine yaz.
+7. **Haftalık plan:** dashboard/data/plan.json (konu, neden, kanıt, stil, 3 kanca, senaryo, kaynak, telaffuz, deneme kancaları). Ata onayı olmadan TTS/HeyGen yok.
+
 ## ÇALIŞMA KURALLARI — Ata ile 19–23 Ekim sohbetinin özeti (Code'a geçiş, 23 Eki). Çelişkide bu bölüm geçerlidir.
 **YASAK (Ata, 23 Eki 02:36 — kesin, bir daha asla):** "faiz indi videosundaki arkaplanı hiç beğenmedim… premium dedikçe basit ve çocukça bir görüntü çıkıyor… o arkaplan müziği de çok kötü. bunları bir daha asla kullanmayalım."
 - MASA ÜSTÜ DOSYA stili (ahşap masa zemini, kraft kâğıt notlar, bant, el yazısı Caveat, fiş/kupür/lamba kiti — `kit/masa_kit.py`) KULLANILMAZ. `masa_kit` import edilince hata verir.

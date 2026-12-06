@@ -1,0 +1,138 @@
+{
+  "hafta": "8–14 Aralık 2026",
+  "durum": "TASLAK — Ata onayı bekliyor (senaryo + telaffuz). Rakamlar üretim günü yeniden kontrol edilir.",
+  "kurallar": [
+    "Konu kapısı: (1) kendi cebine dokunuyor mu, (2) rakiplerde son 30 günde 3x+ sinyal var mı ya da bizim geçmişte 2x+ yaptık mı, (3) bu hafta gündemde mi. 3'ten 2'si yoksa konu girmez.",
+    "Kanca 4S: ilk cümlede konu net, kayıp/kazanç (stake) var, kelimeler basit, cümle tek nefeste söylenir (≤14 kelime). İlk kare dev yazı + hareket.",
+    "Yapı (Kallaway): Kanca 1–2 cümle → Kilit bölgesi 2–3 cümle → Blok 1 → Yeniden kanca → Blok 2 → Yeniden kanca 2 → Kapanış → CTA. Hedef 40–50 sn (ortalama izlenme 12 sn; uzun video şu an cezalandırılıyor).",
+    "CTA: 'Bunu, <kişi> arkadaşına gönder.' Son cümle ilk cümleye bağlanır (döngü).",
+    "Deneme Reels: aynı dosya ASLA tekrar yüklenmez. Her deneme yeni render + dönüşüm (aşağıda)."
+  ],
+  "deneme_sablonu": [
+    {"saat": "21:45", "ad": "D1 · Farklı kanca", "ne": "Yeni kanca sesi + yeni ilk 3 sn görseli; video %6 yakınlaştırma (crop), %4 hızlandırma (ses perdesi korunur), renk tonu kaydırma, farklı müzik yatağı, farklı kapak, farklı açıklama.", "test": "Hangi vaat ilk 3 sn'de daha çok tutuyor?"},
+    {"saat": "22:45", "ad": "D2 · Farklı paket", "ne": "trial-reels mantığı: aynı senaryo, başka sunum — post-kart başlığı + karaoke altyazı ya da dev istatistik kartı; farklı kurgu stili ve altyazı stili; %6 hızlandırma; yeni müzik.", "test": "Hangi görsel paket daha çok izletiyor?"},
+    {"saat": "23:45", "ad": "D3 · Kısa versiyon", "ne": "20–30 sn: kanca + en güçlü blok + CTA. Uzunluk değiştiği için parmak izi tamamen farklı.", "test": "Kısa mı uzun mu daha çok paylaşılıyor?"}
+  ],
+  "ayna_notu": "Ayna (mirror) efekti kullanılmıyor: ekrandaki Türkçe yazılar ters döner. Onun yerine yakınlaştırma + hız + renk + farklı giriş + farklı müzik birlikte uygulanıyor (tools/deneme_donustur.py).",
+  "gunler": [
+    {
+      "tarih": "2026-12-08", "gun": "Pazartesi", "slug": "2026-12-08-bitcoin-49-bin",
+      "konu": "Bitcoin 126 binden 49 bine: asıl kaybettiren düşüş değil, kaldıraç",
+      "neden": "Gündem: BTC 4 Ara'da 49.308 $ (Ağustos 2024'ten beri en düşük). Bizde Binance (30 Eki) 19 bin izlenme + 57 sn ortalama izlenme ile en uzun izlenen video. 9 Ara Fed kararı aynı hafta.",
+      "kanit": "Kendi geçmişimiz: Binance 19.264 izlenme (ana medyanın ~8 katı). Kripto haberi + dakika dakika anlatım = en uzun izlenme.",
+      "stil": "Haber manşet + canlı grafik (fiyat çizgisi çöküyor), kırmızı/siyah. Avatar: giriş 2 cümle + kapanış.",
+      "kancalar": [
+        "Bitcoin'i zirvede alan biri, bugün parasının yüzde altmışını kaybetti.",
+        "Bitcoin bir haftada yüzde on altı düştü. Ama çoğu kişiyi bu düşüş batırmadı.",
+        "Tek günde bir milyar dolarlık pozisyon zorla kapatıldı. Sebebi tek kelime."
+      ],
+      "senaryo": "Bitcoin'i zirvede alan biri, bugün parasının yüzde altmışını kaybetti. Ama onu asıl batıran düşüş olmadı.\nTürkiye'de üç milyondan fazla kişinin hesabında kripto var. O yüzden bu hafta ekranda göreceğin iki rakamı söyleyeceğim.\nBitcoin geçen Ekim yüz yirmi altı bin doları gördü. Dört Aralık'ta kırk dokuz bin doların altına indi. Sadece bir haftada, yüzde on altı.\nPeki bu bir ilk mi? Hayır. Asıl ilginç kısım burada.\nİki bin on üçten beri Bitcoin tek bir günde, yüzde on ya da daha fazla, tam altmış üç kez düştü. Yani düşüş, Bitcoin'in doğasında var. Kaybettiren, kaldıraç. Dört Aralık'ta tek günde, bir milyar dolardan fazla kaldıraçlı pozisyon zorla kapatıldı.\nAsıl önemlisi şu: dokuz Aralık'ta Amerikan Merkez Bankası faiz kararını açıklıyor ve piyasa artırım bekliyor.\nKaldıraç kullanıyorsan ya da bu paraya bir yıl içinde ihtiyacın varsa, seni vuran düşüş değil, tasfiye olur.\nBunu, Bitcoin'i zirvede alan arkadaşına gönder.",
+      "telaffuz": ["Fed yerine 'Amerikan Merkez Bankası' (kısaltma yok)", "tasfiye: yazıldığı gibi"],
+      "kaynaklar": ["Mynet Finans 4 Ara 2026: 49.308 $, haftalık -%16,6, ETF'den 24 saatte 873 mn $ çıkış, 1 mr $+ tasfiye", "Bloomberg HT: zirve 126.251 $ (Ekim 2025)", "SimianX/Coin Metrics: 2013'ten 2 Ara 2026'ya 63 kez günlük %10+ düşüş", "Milli Gazete: Fed 9 Aralık kararı, artırım beklentisi", "MKK (Webrazzi, Tem 2026): ~3,2 mn aktif bakiyeli yatırımcı"],
+      "deneme_kancalari": ["Bitcoin bir haftada yüzde on altı düştü. Ama çoğu kişiyi bu düşüş batırmadı.", "Tek günde bir milyar dolarlık pozisyon zorla kapatıldı."],
+      "durum": "senaryo taslak"
+    },
+    {
+      "tarih": "2026-12-09", "gun": "Salı", "slug": "2026-12-09-asgari-ucret-masasi",
+      "konu": "Asgari ücret masası bugün kuruluyor: senin rakamın kaç olur?",
+      "neden": "9 Ara 11:00 Asgari Ücret Tespit Komisyonu ilk toplantı. Rakipte Türk-İş toplantı videosu 1.102 yorum (4,3x). Bizde asgari ücret videosu 9.783 izlenme + ayın en çok paylaşılanı.",
+      "kanit": "Kendi geçmişimiz 12 Kas: 9.783 izlenme, 62 paylaşım. Rakip @yatirimdauzman 4,3x, @ozgurerdursun asgari ücret serisi.",
+      "stil": "Hesap makinesi/kinetik rakamlar (siyah-altın imza stil). İzleyici kendi rakamını görür: %25 / %30 / %35.",
+      "kancalar": [
+        "Asgari ücretli bir yıl boyunca yüzde yirmi yedi zamla yaşadı. Fiyatlar yüzde otuz arttı.",
+        "Bugün asgari ücret masası kuruluyor. Eline geçecek üç rakam şunlar.",
+        "Asgari ücrete yüzde otuz zam gelse, eline tam olarak kaç lira geçer?"
+      ],
+      "senaryo": "Asgari ücretli bir yıl boyunca yüzde yirmi yedi zamla yaşadı. Fiyatlar ise yüzde otuz arttı. Bugün o farkın pazarlığı başlıyor.\nKomisyon bugün ilk kez toplanıyor ve yeni rakam yıl bitmeden açıklanacak. Sana şimdiden üç ihtimali söyleyeceğim.\nBugün net asgari ücret yirmi sekiz bin yetmiş beş lira. Yüzde yirmi beş zam gelirse otuz beş bin doksan dört. Yüzde otuz gelirse otuz altı bin dört yüz doksan sekiz. Yüzde otuz beş gelirse otuz yedi bin dokuz yüz iki.\nAma asıl hesap rakamda değil.\nKasımda yıllık enflasyon yüzde otuzu geçti. Yani yüzde otuz zam, sadece geçen yılın kaybını kapatır. Yeni yıla sıfırdan başlarsın.\nAsıl önemlisi şu: her Ocak, fiyatlar da zamla aynı ayda artıyor. Geçen Ocak aylık enflasyon yüzde dört virgül sekiz dörttü.\nZam açıklandığında rakama değil, Ocak'taki ilk market fişine bak.\nBunu, asgari ücretle çalışan arkadaşına gönder.",
+      "telaffuz": ["Türk-İş geçmiyor", "virgül sekiz dört: 'virgül seksen dört' olarak okut"],
+      "kaynaklar": ["Diken / Hisse.net / Timeturk: ilk toplantı 9 Ara 2026 11:00, 4 toplantı, karar 31 Aralık'a kadar", "Diken: net asgari ücret 28.075,50 TL", "Para Ajansı: 2026 zammı %27", "Timeturk 3 Ara 2026: Kasım yıllık TÜFE %30,08", "TÜİK Ocak 2026 aylık TÜFE %4,84 (kendi 27 Kas videomuzun kaynağı)", "Hesap: 28.075,5 × 1,25 / 1,30 / 1,35"],
+      "deneme_kancalari": ["Bugün asgari ücret masası kuruluyor. Eline geçecek üç rakam şunlar.", "Asgari ücrete yüzde otuz zam gelse, eline tam olarak kaç lira geçer?"],
+      "durum": "senaryo taslak"
+    },
+    {
+      "tarih": "2026-12-10", "gun": "Çarşamba", "slug": "2026-12-10-emekli-zammi-yuzde-dokuz",
+      "konu": "Emekli Ocak zammının %9,48'i kesinleşti: geriye tek rakam kaldı",
+      "neden": "Kanalın en iyi konusu emekli (30 Kas: 11.920 izlenme, %68 ilk 3 sn). Rakip @ozgurerdursun emekli videoları 17–27x.",
+      "kanit": "Rakip: Kademeli emeklilik 26,6x, emekli zammı tablosu 17,4x. Kendi: emekli zammı videosu ayın 1 numarası.",
+      "stil": "Tablo/sayaç: maaş tutarına göre zam kartları (15 bin, 20 bin, 25 bin). Sıcak renkler, büyük rakam.",
+      "kancalar": [
+        "Emekliysen Ocak zammının yüzde dokuz buçuğu şimdiden cebinde. Geriye tek bir rakam kaldı.",
+        "Yirmi bin lira emekli maaşı alan, Ocak'ta en az bin sekiz yüz doksan altı lira zam alacak.",
+        "Emekli zammında son viraj: Aralık'ta tek bir veri her şeyi değiştirecek."
+      ],
+      "senaryo": "Emekliysen Ocak zammının yüzde dokuz buçuğu şimdiden cebinde. Geriye tek bir rakam kaldı.\nKasım enflasyonu açıklandı ve beş aylık toplam yüzde dokuz virgül kırk sekiz oldu. Şimdi kendi maaşının ne olacağını hesaplayalım.\nSSK ve Bağ-Kur emeklisinin zammı kanunda yazılı: son altı ayın enflasyonu kadar. Beşi bitti. Yirmi bin lira alan, şimdiden bin sekiz yüz doksan altı lira zammı garantiledi.\nPeki toplam ne olacak?\nHer şey Aralık enflasyonuna bağlı. Aralıkta aylık yüzde bir çıkarsa toplam zam yüzde on virgül altı olur. Yüzde iki çıkarsa yüzde on bir virgül yedi.\nAsıl önemlisi şu: bu zam son altı ayın kaybını geri verir. Seni öne geçirmez.\nOcak'ta maaşın yattığında, Temmuz'dan beri fiyatların ne kadar arttığıyla karşılaştır.\nBunu, emekli anne babası olan arkadaşına gönder.",
+      "telaffuz": ["SSK: 'Se Se Ka'", "Bağ-Kur: yazıldığı gibi"],
+      "kaynaklar": ["Timeturk 3 Ara 2026: Kasım aylık %1,11, 5 aylık zam %9,48", "5510 sayılı Kanun md. 55 (6 aylık TÜFE)", "Hesap: 20.000 × 0,0948 = 1.896; 1,0948×1,01 = %10,57; 1,0948×1,02 = %11,67"],
+      "deneme_kancalari": ["Yirmi bin lira emekli maaşı alan, Ocak'ta en az bin sekiz yüz doksan altı lira zam alacak.", "Emekli zammında son viraj: Aralık'ta tek bir veri her şeyi değiştirecek."],
+      "durum": "senaryo taslak"
+    },
+    {
+      "tarih": "2026-12-11", "gun": "Perşembe", "slug": "2026-12-11-kredi-sigortasi-iadesi",
+      "konu": "Krediyi erken kapattıysan, sigortada senin paran kalmış olabilir",
+      "neden": "'Para geri al' formatı: rakip @temettuhocam kredi hayat sigortası iadesi 4.660 beğeni (2,8x), HGS iadesi 1,9–1,7x. Bizde doğalgaz/kart aidatı/cayma bedeli = para kaçağı konuları.",
+      "kanit": "Rakip 2,8x; doğalgaz tipi 'faturadaki tuzak' kanalın 330 bin izlenmelik hiti.",
+      "stil": "Belge/ekstre yakın çekim + vurgulu satır, adım adım 1-2-3 kartları. Mavi-yeşil.",
+      "kancalar": [
+        "Krediyi erken kapattıysan, bankanın sigortasında senin paran kalmış olabilir.",
+        "Kredi çekerken ödediğin sigortanın bir kısmı, geri alınabilen para.",
+        "Bankalar bunu söylemiyor: kredi biterse sigorta parası geri gelir mi?"
+      ],
+      "senaryo": "Krediyi erken kapattıysan, bankanın sigortasında senin paran kalmış olabilir.\nKredi çekerken genelde bir hayat sigortası da yapılır ve primi çoğu zaman peşin ödenir. Kredi erken biterse, kullanmadığın sürenin primi geri istenebilir.\nÖrnek: üç yıllık bir kredide on iki bin lira sigorta primi ödedin ve krediyi bir yılda kapattın. Gün hesabıyla kalan iki yılın payı yaklaşık sekiz bin lira.\nPeki neden yatmıyor?\nÇünkü iade çoğu zaman kendiliğinden yatmıyor, istemen gerekiyor.\nAsıl önemlisi şu: kredi devam ederken sigortayı iptal edersen, başına bir şey gelirse borç kapanmaz. Bu iade sadece biten ya da erken kapanan kredi için.\nKredi dosyandaki poliçe numarasını bul, sigorta şirketine yazılı olarak kalan süre prim iadesini sor.\nBunu, kredisini erken kapatan arkadaşına gönder.",
+      "telaffuz": ["prim: yazıldığı gibi", "poliçe: yazıldığı gibi"],
+      "kaynaklar": ["Teklifimgelsin (Haz 2026): erken kapama/yapılandırma/cayma → kullanılmayan süre primi iadesi; kredi sürerken iptalde vefatta borç kapanmaz", "EnUygunFinans: poliçe bitmesi otomatik iade demek değil (SEDDK bilgilendirmesi)", "HemenHesap: gün esasına göre iade, ödeme 5 iş günü", "Örnek tutarlar temsilidir"],
+      "deneme_kancalari": ["Kredi çekerken ödediğin sigortanın bir kısmı, geri alınabilen para.", "Bankalar bunu söylemiyor: kredi biterse sigorta parası geri gelir mi?"],
+      "durum": "senaryo taslak"
+    },
+    {
+      "tarih": "2026-12-12", "gun": "Cuma", "slug": "2026-12-12-200-lira",
+      "konu": "2009'da 200 lirayla 10 kilo kıyma: bugün 1 gram altın için 33 tane",
+      "neden": "Rakipte '200 TL ilk çıktığında' 5,7x (@yatirimdauzman 2.576 beğeni, 611 yorum) ve @ekonomikstrateji aynı konu. Nostalji + enflasyon = paylaşım.",
+      "kanit": "Rakip 5,7x; iki farklı hesapta aynı hafta çalıştı.",
+      "stil": "Retro 2009 → 2026 geçiş, gerçek banknot görseli, market fişi. Sıcak sepya → soğuk modern.",
+      "kancalar": [
+        "2009'da 200 lirayla on kilo kıyma alınıyordu. Bugün bir gram altın için otuz üç tane lazım.",
+        "Dedenin yastık altında sakladığı 200 lira, dolarda yüzde doksan altıdan fazla eridi.",
+        "200 lira ilk çıktığında yüz otuz bir dolar ediyordu. Bugün beş dolar bile etmiyor."
+      ],
+      "senaryo": "İki bin dokuzda 200 lirayla on kilo kıyma alınıyordu. Bugün bir gram altın almak için otuz üç tane 200 lira lazım.\n200 liralık banknot bir Ocak iki bin dokuzda çıktı. Sana o gün ne ettiğini ve bugün ne ettiğini göstereceğim.\nÇıktığı gün 200 lira yüz otuz bir dolar ediyordu. Dört gram altından fazlasıydı. Kıymanın kilosu yirmi liraydı.\nPeki bugün?\nBu yıl Şubat'ta aynı banknot beş doların altına indi. Ekim ortasında gram altın altı bin altı yüz liraydı. Yani bir gram için otuz üç banknot.\nAsıl önemlisi şu: o 200 lirayı çıktığı gün dolara ya da altına çeviren kaybetmedi. Kaybeden, nakit olarak bekleten.\nYastık altındaki parayı sayma; neye çevirdiğine bak.\nBunu, parasını yastık altında tutan arkadaşına gönder.",
+      "telaffuz": ["iki bin dokuz: yazıldığı gibi"],
+      "kaynaklar": ["Karar (Şub 2026): 2009'da ~131 $, Şubat 2026'da 4,6 $", "Sözcü: 2009'da 200 TL ≈ 4,3 gram altın (gram 46,25 TL)", "Mynet/Show TV: 2009 kıyma ~20 TL/kg", "Bloomberg HT 15 Eki 2026: gram altın 6.600 TL (kendi 16 Kas videomuzun kaynağı)"],
+      "deneme_kancalari": ["200 lira ilk çıktığında yüz otuz bir dolar ediyordu. Bugün beş dolar bile etmiyor.", "Dedenin yastık altında sakladığı 200 lira, dolarda yüzde doksan altıdan fazla eridi."],
+      "durum": "senaryo taslak"
+    },
+    {
+      "tarih": "2026-12-13", "gun": "Cumartesi", "slug": "2026-12-13-isten-cikarma",
+      "konu": "İşten çıkarma dalgası: kapı gösterilirse eline geçecek 3 para",
+      "neden": "Rakip @economicontr 'Türkiye'de işten çıkarma dalgası büyüyor' 5.035 beğeni (3,7x). Kıdem + ihbar + işsizlik maaşı = herkesin bilmediği hak.",
+      "kanit": "Rakip 3,7x (3 Ara).",
+      "stil": "Panel/Kallaway tarzı koyu tema, 3 kart: kıdem, ihbar, işsizlik maaşı.",
+      "kancalar": [
+        "Yarın işten çıkarılsan, eline geçecek üç parayı biliyor musun?",
+        "İşten çıkarılan çoğu kişi, hakkı olan paranın bir kısmını hiç istemiyor.",
+        "Kıdem tazminatın var diye rahatlama. Asıl unutulan para başka."
+      ],
+      "senaryo": "ÜRETİM GÜNÜ YAZILACAK — 2026 2. yarı kıdem tazminatı tavanı, ihbar süreleri (4857 md.17) ve İŞKUR işsizlik ödeneği tutarı güncel kaynaktan doğrulanmadan senaryo yazılmaz.",
+      "telaffuz": ["İŞKUR: 'İş-Kur'"],
+      "kaynaklar": ["Araştırılacak: kıdem tavanı (Tem–Ara 2026), işsizlik ödeneği alt/üst sınırı, 4857 s. Kanun md.17"],
+      "deneme_kancalari": [],
+      "durum": "araştırma bekliyor"
+    },
+    {
+      "tarih": "2026-12-14", "gun": "Pazar", "slug": "2026-12-14-ayni-araba",
+      "konu": "Aynı araba Türkiye'de neden 3–4 kat pahalı? Fişini açıyoruz",
+      "neden": "Rakipte MrBeast'ten araba kazanan Türk'ün getirme maliyeti 16,3x (21 bin beğeni) ve 4 hesapta aynı hafta; Porsche TR vs ABD 2,3x. Bizde iPhone vergi fişi (10 Kas) 18 paylaşım.",
+      "kanit": "Rakip 16,3x — haftanın en büyük sinyali (konu 2 Ara'da patladı; 'fiş açma' formatını kullanıyoruz, haberin kendisini değil).",
+      "stil": "Fiş/fatura açma animasyonu (iPhone videosundaki format), ÖTV-KDV katmanları tek tek düşer.",
+      "kancalar": [
+        "Türkiye'de bir araba alana, devlet yanında bir araba daha aldırıyor.",
+        "Aynı araba Amerika'da bir, Türkiye'de dört maaş değil, kırk maaş.",
+        "Sıfır araba fiyatının yarısından fazlası arabaya gitmiyor."
+      ],
+      "senaryo": "ÜRETİM GÜNÜ YAZILACAK — örnek model seçilecek; 2026 ÖTV matrah dilimleri ve ABD liste fiyatı resmi kaynaktan doğrulanacak.",
+      "telaffuz": ["ÖTV: 'Ö Te Ve'", "KDV: 'Ka De Ve'"],
+      "kaynaklar": ["Araştırılacak: ÖTV matrah dilimleri (2026), örnek modelin TR ve ABD liste fiyatı"],
+      "deneme_kancalari": [],
+      "durum": "araştırma bekliyor"
+    }
+  ]
+}
