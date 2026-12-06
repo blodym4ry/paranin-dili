@@ -4,6 +4,15 @@ Bu dosya, Ata yokken zamanlanmış bir oturumun **tek bir videoyu baştan sona**
 Her oturum hafızasız başlar: sadece bu repo, `config.json`, `queue.md` ve `log.md` vardır. Sırayla uygula.
 Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz. Geri alınamaz bir risk varsa durdur.
 
+## KALİTE STANDARDI — 6 Ara 2026 araştırması (Ata: "çok izlenen, kaliteli videolar; yanlış bir şey yapmayalım")
+- **Instagram neye bakıyor (Mosseri, 2026):** 1) izlenme süresi / tamamlama, 2) erişim başına gönderme (DM), 3) erişim başına beğeni. Gönderme, beğeniden kat kat ağır. Her senaryoda "bunu kime gönderirim" anı olmalı.
+- **YAPAY ZEKÂ ETİKETİ RİSKİ (2 Ara 2026):** Instagram, gerçek sanılabilecek AI içeriği etiketsiz paylaşanları öneri akışından (takip etmeyenlere gösterim) çıkarıyor; tekrar edenlerde hesap düzeyinde. Etiket dağıtımı etkilemiyor. HeyGen avatar + AI ses bu kapsama girebilir. Karar Ata'da (eski kural: etiket kapalı). Karar gelene kadar yeni üretimde sor.
+- **İnsan + konuşma ilk 3 saniyede:** konuşma ilk 3 sn'de başlayan videolarda 3 sn tutma +%11,7, 10 sn tutma +%24,7; ilk 3 sn'de insan görünmesi 10 sn tutmayı +%10,1 artırıyor (Emplifi 2026). Kanca = yüz + ses + dev yazı, 0. saniyede.
+- **Kurgu stili darboğaz değil:** Kasım'da 12 farklı animasyon/kurgu stili 22:45 denemede hepsi 1.200–2.000 izlenmede kaldı (en iyisi "meme" kesme+zoom: 3 sn tutma %60). Her videoda yeni stil denemeyi bırak; 2 kanıtlanmış formatta kal, enerjiyi konu + kanca + senaryoya ver.
+- **Uzunluk:** 40–50 sn. Kanca ≤3 sn, her 2–3 sn'de görüntü değişimi, 20–25. saniyede yeniden kanca.
+- **Özgünlük:** başkasının klibini/postunu düzenlemeden koymak yok (aggregator cezası). Haber görüntüsü kullanılıyorsa üstüne bizim anlatım + grafik + kesim.
+- **Yayın öncesi kontrol listesi:** ilk kare hareketli + dev yazı · konuşma ≤0,1 sn · yüz ilk 3 sn'de · kanca puanı ≥75 · 40–50 sn · gönderme cümlesi · son cümle ilk cümleye bağlanıyor · altyazı güvenli alanda · telaffuz kontrol · kapak · AI etiketi kararı uygulandı.
+
 ## VİRAL SİSTEM v2 — 6 Ara 2026 (Ata: "hiçbiri viral olmadı, sistemi geliştirelim"). Çelişkide bu bölüm §1–§2'nin önüne geçer.
 Kanıt: Kasım 51 ana video medyan ~2.3 bin, 3 sn tutma ort. %48, ortalama izlenme ~12 sn, paylaşım çoğunda 0–5; 83 denemenin 19'u "daha önce paylaştınız" kopyası sayılıp ~0 izlendi. Panel: dashboard/ (baslat.bat → http://localhost:8787), veri: tools/dashboard_data.py.
 1. **Konu kapısı (3'ten 2'si şart):** (a) izleyicinin kendi cebine dokunuyor (maaş, emekli, fatura, kredi, vergi, para geri al), (b) rakiplerde son 30 günde **3x+** çarpan ya da bizde 2x+ geçmiş, (c) bu hafta gündemde. Kişisel olmayan "ilginç bilgi" konuları (ara seçim, logo çanta, Pokemon) ancak deneme olarak girer.
