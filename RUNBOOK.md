@@ -11,6 +11,7 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 - **Kurgu stili darboğaz değil:** Kasım'da 12 farklı animasyon/kurgu stili 22:45 denemede hepsi 1.200–2.000 izlenmede kaldı (en iyisi "meme" kesme+zoom: 3 sn tutma %60). Her videoda yeni stil denemeyi bırak; 2 kanıtlanmış formatta kal, enerjiyi konu + kanca + senaryoya ver.
 - **Uzunluk:** 40–50 sn. Kanca ≤3 sn, her 2–3 sn'de görüntü değişimi, 20–25. saniyede yeniden kanca.
 - **Özgünlük:** başkasının klibini/postunu düzenlemeden koymak yok (aggregator cezası). Haber görüntüsü kullanılıyorsa üstüne bizim anlatım + grafik + kesim.
+- **Kapak (Ata 6 Ara):** kit/kapak_v2.py — terminal / stüdyo / veri kartı stilleri KARIŞIK kullanılır; kapakta tek dev rakam + en fazla 3 kelime büyük yazı, emoji/sticker yok, üstte 'PARANIN DİLİ' + konu etiketi, konu rengi (kripto kırmızı, maaş/emekli altın, banka mavi, haklar yeşil, fatura turuncu).
 - **Yayın öncesi kontrol listesi:** ilk kare hareketli + dev yazı · konuşma ≤0,1 sn · yüz ilk 3 sn'de · kanca puanı ≥75 · 40–50 sn · gönderme cümlesi · son cümle ilk cümleye bağlanıyor · altyazı güvenli alanda · telaffuz kontrol · kapak · AI etiketi kararı uygulandı.
 
 ## VİRAL SİSTEM v2 — 6 Ara 2026 (Ata: "hiçbiri viral olmadı, sistemi geliştirelim"). Çelişkide bu bölüm §1–§2'nin önüne geçer.

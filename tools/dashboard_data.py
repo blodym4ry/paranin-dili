@@ -62,7 +62,8 @@ for a in {x['hesap'] for x in rak}:
 rak.sort(key=lambda x: -x['carpan'])
 
 plan = json.load(open(os.path.join(D, 'plan.json'), encoding='utf-8'))
-out = {'olusturma': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'reels': rows, 'rakip': rak, 'plan': plan}
+strateji = json.load(open(os.path.join(D, 'strateji.json'), encoding='utf-8'))
+out = {'olusturma': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'reels': rows, 'rakip': rak, 'plan': plan, 'strateji': strateji}
 open(os.path.join(R, 'data.js'), 'w', encoding='utf-8').write('window.PD = ' + json.dumps(out, ensure_ascii=False) + ';\n')
 dup = [r for r in rows if r['duplicate']]
 print('reels', len(rows), 'duplicate deneme', len(dup), 'rakip', len(rak), 'plan', len(plan.get('gunler', [])))

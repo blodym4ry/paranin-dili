@@ -43,7 +43,7 @@ select.st{background:#0f1216;color:var(--tx);border:1px solid var(--line);border
 const D=window.PD||{reels:[],rakip:[],plan:{gunler:[]}};
 const $=s=>document.querySelector(s), fmt=n=>(n||0).toLocaleString('tr-TR');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const TABS=[['plan','Haftalık Plan'],['deneme','Deneme Reels Paneli'],['gecmis','Geçmiş Reels · Viral Skor'],['rakip','Rakip Radarı'],['ders','Öğrenilenler']];
+const TABS=[['plan','Haftalık Plan'],['deneme','Deneme Reels Paneli'],['gecmis','Geçmiş Reels · Viral Skor'],['rakip','Rakip Radarı'],['strateji','Strateji'],['ders','Öğrenilenler']];
 let cur=store.get('tab','plan');
 function tabs(){$('#tabs').innerHTML=TABS.map(([k,t])=>`<button class="${k==cur?'on':''}" onclick="go('${k}')">${t}</button>`).join('');$('#meta').textContent='Veri: '+D.olusturma}
 function go(k){cur=k;store.set('tab',k);tabs();R[k]()}
@@ -94,6 +94,16 @@ $('#app').innerHTML=`<div class="filters"><select onchange="store.set('rf',this.
 <div class="card" style="overflow:auto"><table><thead><tr><th>Çarpan</th><th>Hesap</th><th>Tarih</th><th>Kanca / konu</th><th>Değer</th><th>Hesap medyanı</th></tr></thead><tbody>
 ${rows.map(r=>`<tr><td><span class="chip ${r.carpan>=3?'ok':r.carpan>=1.5?'warn':''}">${r.carpan}x</span></td><td><a href="https://www.instagram.com/${r.hesap}/" target="_blank" rel="noopener">@${r.hesap}</a><br><span style="color:var(--mu)">${esc(r.takipci)}</span></td><td>${r.tarih}</td><td>${esc(r.kanca)}</td><td class="n">${fmt(r.deger)} ${r.metrik}</td><td class="n">${fmt(r.medyan)}</td></tr>`).join('')}
 </tbody></table><p style="color:var(--mu);font-size:12px">Çarpan = gönderi ÷ o hesabın son 12 gönderisinin medyanı (ig-viral yöntemi). 3x üstü = gerçek sinyal. Çoğu hesapta beğeni kullanıldı (girişsiz görünümde izlenme yok); Abdulkadir Genç'te izlenme.</p></div>`},
+strateji(){const S=D.strateji;const tbl=(h,rows)=>`<table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+$('#app').innerHTML=`<div class="card" style="margin-bottom:14px;overflow:auto"><h3>Nişler ve alt nişler</h3>${tbl(['Niş','Öncelik','Kanıt','Alt nişler'],S.nisler.map(n=>[`<b>${esc(n.nis)}</b>`,esc(n.oncelik),esc(n.kanit),n.alt.map(esc).join('<br>')]))}</div>
+<div class="card" style="margin-bottom:14px;overflow:auto"><h3>Hedef kitleler</h3>${tbl(['Kitle','Yaş','Derdi','İçerik','Kanca kalıbı','Kime gönderir'],S.kitleler.map(k=>[`<b>${esc(k.ad)}</b>`,esc(k.yas),esc(k.acı),esc(k.icerik),esc(k.kanca),esc(k.gonder)]))}
+<div class="lbl">Deneme Reels ile kitle testi</div><p>${esc(S.deneme_kitle)}</p></div>
+<div class="grid"><div class="card"><h3>Yorum-anahtar kelime sistemi</h3><p>${esc(S.anahtar_kelime.mantik)}</p><ul>${S.anahtar_kelime.kural.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>
+<div class="lbl">Örnekler</div>${tbl(['Kelime','Gönderilecek'],S.anahtar_kelime.ornekler.map(o=>[`<b>${o[0]}</b>`,esc(o[1])]))}</div>
+<div class="card"><h3>Kendi otomasyonumuz (ManyChat yerine)</h3><p>${esc(S.otomasyon.nasil)}</p><ul>${S.otomasyon.kurallar.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><div class="lbl">Adımlar</div><ul>${S.otomasyon.adimlar.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>
+<div class="card"><h3>Kendi çekimine geçiş</h3><p>${esc(S.kendi_cekim.neden)}</p><ul>${S.kendi_cekim.nasil.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><div class="lbl">Geçiş</div><p>${esc(S.kendi_cekim.gecis)}</p></div>
+<div class="card"><h3>Başarılı hesaplar ne yapıyor</h3>${tbl(['Hesap','Yöntem'],S.basarili_hesaplar.map(r=>[`<b>${esc(r[0])}</b>`,esc(r[1])]))}</div>
+<div class="card"><h3>Henüz yapmadığımız güçlü yöntemler</h3>${tbl(['Yöntem','Neden'],S.eksikler.map(r=>[`<b>${esc(r[0])}</b>`,esc(r[1])]))}</div></div>`},
 ders(){$('#app').innerHTML=`<div class="grid">
 <div class="card"><h3>Kasım neden patlamadı</h3><ul class="ins">
 <li><b>Kanca:</b> ana videolarda 3 sn tutma ortalaması ~%49; patlayan videolarda %55–70. İzleyicinin yarısı ilk 3 sn'de gidiyor.</li>

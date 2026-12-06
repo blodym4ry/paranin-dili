@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Kapak v2 — kurumsal/premium seri kapak (Ata 6 Ara 2026: eski emoji+sticker kapaklar "çocuksu").
+"""Kapak v2 — KURAL (Ata 6 Ara): rakam + en fazla 3 kelime büyük yazı; 3 stil karışık kullanılır.
+Kapak v2 — kurumsal/premium seri kapak (Ata 6 Ara 2026: eski emoji+sticker kapaklar "çocuksu").
   python3 kit/kapak_v2.py <stil:terminal|studyo|kart> <cikti.jpg> --foto <kesik.png|foto.png> --ust "BİTCOİN" --rakam "−%58"
         --baslik "Bir uyarı|bir gün" --etiket "KRİPTO" --renk "#e5484d"
 Profil ızgarası 3:4 kırpar (y≈240–1680): önemli her şey bu bandın içinde. Emoji/sticker yok."""
@@ -30,9 +31,9 @@ body{background:#080b10}
 .glow{position:absolute;left:-200px;right:-200px;top:820px;height:900px;background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 28%,transparent),transparent)}
 svg.chart{position:absolute;left:0;top:980px;width:1080px;height:520px;opacity:.5}
 .rule{position:absolute;left:84px;top:330px;width:120px;height:4px;background:var(--a)}
-.ust{position:absolute;left:84px;top:372px;font:800 54px/1 'Inter Tight';letter-spacing:.06em;color:rgba(255,255,255,.9)}
-.rakam{position:absolute;left:78px;top:438px;font:900 230px/1 'Inter Tight';letter-spacing:-.04em;color:var(--a)}
-.baslik{position:absolute;left:84px;top:690px;width:900px;font:800 76px/1.04 'Inter Tight';letter-spacing:-.01em;z-index:3;text-shadow:0 6px 30px rgba(0,0,0,.7)}
+.ust{display:none}
+.rakam{position:absolute;left:74px;top:380px;font:900 250px/1 'Inter Tight';letter-spacing:-.045em;color:var(--a)}
+.baslik{position:absolute;left:84px;top:650px;width:920px;font:900 118px/.98 'Inter Tight';letter-spacing:-.02em;text-transform:uppercase;z-index:3;text-shadow:0 6px 30px rgba(0,0,0,.7)}
 .foto{position:absolute;left:50%;transform:translateX(-30%);bottom:200px;height:1080px;filter:saturate(.85) contrast(1.05);-webkit-mask-image:linear-gradient(#000 70%,transparent 96%)}
 .alt{position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(transparent,#080b10 70%)}
 .imza{position:absolute;left:84px;bottom:262px;font:500 26px 'IBM Plex Mono';letter-spacing:.2em;color:rgba(255,255,255,.6)}
@@ -42,21 +43,21 @@ body{background:#000}
 .bg{position:absolute;inset:0;background-size:cover;background-position:50% 30%;filter:saturate(.8) contrast(1.08) brightness(.82)}
 .v1{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.35) 34%,rgba(0,0,0,.05) 52%,rgba(0,0,0,.75) 78%,#000 100%)}
 .v2{position:absolute;inset:0;background:radial-gradient(120% 60% at 50% 40%,transparent 40%,rgba(0,0,0,.55))}
-.ust{position:absolute;left:84px;top:350px;font:500 34px 'IBM Plex Mono';letter-spacing:.28em;color:var(--a)}
-.rakam{position:absolute;left:76px;top:396px;font:900 250px/1 'Inter Tight';letter-spacing:-.045em;text-shadow:0 10px 60px rgba(0,0,0,.5)}
-.baslik{position:absolute;left:84px;right:84px;top:1330px;font:400 92px/1.02 'DM Serif Display';letter-spacing:-.01em}
+.ust{display:none}
+.rakam{position:absolute;left:72px;top:360px;font:900 270px/1 'Inter Tight';letter-spacing:-.045em;text-shadow:0 10px 60px rgba(0,0,0,.5)}
+.baslik{position:absolute;left:84px;right:60px;top:1300px;font:400 132px/.98 'DM Serif Display';letter-spacing:-.015em}
 .baslik i{color:var(--a)}
-.cizgi{position:absolute;left:84px;top:1300px;width:90px;height:4px;background:var(--a)}
+.cizgi{position:absolute;left:84px;top:1265px;width:90px;height:4px;background:var(--a)}
 .imza{position:absolute;left:84px;bottom:262px;font:500 24px 'IBM Plex Mono';letter-spacing:.2em;color:rgba(255,255,255,.55)}
 """,
 'kart': """
 body{background:radial-gradient(120% 80% at 30% 20%,color-mix(in srgb,var(--a) 22%,#0a0d12),#06080b 70%)}
 .noise{position:absolute;inset:0;opacity:.06;background-image:repeating-radial-gradient(circle at 0 0,#fff 0 1px,transparent 1px 3px)}
 .card{position:absolute;left:84px;right:84px;top:340px;height:600px;border-radius:44px;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));border:1.5px solid rgba(255,255,255,.16);box-shadow:0 40px 120px rgba(0,0,0,.45);overflow:hidden}
-.card .k{position:absolute;left:56px;top:50px;font:500 30px 'IBM Plex Mono';letter-spacing:.2em;color:rgba(255,255,255,.7)}
+.card .k{display:none;position:absolute;left:56px;top:50px;font:500 30px 'IBM Plex Mono';letter-spacing:.2em;color:rgba(255,255,255,.7)}
 .card .r{position:absolute;left:48px;top:100px;font:900 250px/1 'Inter Tight';letter-spacing:-.045em;color:var(--a)}
 .card svg{position:absolute;left:0;bottom:0;width:100%;height:230px}
-.baslik{position:absolute;left:84px;width:520px;top:1010px;text-shadow:0 6px 30px rgba(0,0,0,.6);font:800 82px/1.03 'Inter Tight';letter-spacing:-.015em}
+.baslik{position:absolute;left:84px;width:560px;top:1000px;text-shadow:0 6px 30px rgba(0,0,0,.6);font:900 116px/.98 'Inter Tight';letter-spacing:-.02em;text-transform:uppercase}
 .foto{position:absolute;left:50%;transform:translateX(-18%);bottom:200px;height:900px;filter:saturate(.9);-webkit-mask-image:linear-gradient(#000 72%,transparent 96%)}
 .imza{position:absolute;left:84px;bottom:262px;font:500 26px 'IBM Plex Mono';letter-spacing:.2em;color:rgba(255,255,255,.6)}
 """}
