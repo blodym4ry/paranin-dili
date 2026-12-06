@@ -1,6 +1,6 @@
 {
  "hafta": "8–14 Aralık 2026 · haftada 4 video (Pzt/Çar/Cum/Paz 19:45)",
- "durum": "TASLAK — konular kanıtla seçildi (YouTube Shorts son 30 gün + Instagram rakip çarpanı + kendi geçmişimiz). Ata onayı bekliyor.",
+ "durum": "Kancalar Claude onaylı (6 Ara). Senaryolar taslak; HeyGen planı bekleniyor. AI etiketi YOK.",
  "kurallar": [
   "Konu kapısı (Ata 6 Ara: '1000–3000 izlenen video yapmayacağız'): konu ancak şu üçü birden varsa girer: (1) izleyicinin cebine/haklarına doğrudan dokunuyor, (2) son 30 günde aynı konuda en az bir Türkçe Short/Reel 10 bin+ izlenmiş ya da rakipte 3x+ çarpan, (3) bizim açımız rakiplerden farklı (doymuş konuda aynı başlığı tekrar etmek yok).",
   "Kanca puanı: tools/hookscore_tr.py ile en az 75 (STRONG). Altındaki kanca kullanılmaz.",
@@ -90,11 +90,13 @@
     "MKK (Webrazzi Tem 2026): ~3,2 mn aktif bakiyeli yatırımcı"
    ],
    "deneme_kancalari": [
+    "Amerikan istihbaratı bir uyarı yayınladı, Bitcoin bir günde yüzde on düştü. Ama asıl soru şu: kuantum bilgisayar Bitcoin’i gerçekten kırabilir mi?",
     "Bitcoin'i bir haftada yüzde on altı düşüren şey fiyat değil, bir şifre uyarısıydı.",
     "Bitcoin'i zirvede alan biri, bugün parasının yüzde elli sekizini kaybetti."
    ],
    "durum": "senaryo taslak",
-   "akg_kanca": "Amerikan istihbaratı bir uyarı yayınladı, Bitcoin bir günde yüzde on düştü. Ama asıl soru şu: kuantum bilgisayar Bitcoin’i gerçekten kırabilir mi?"
+   "akg_kanca": "Amerikan istihbaratı bir uyarı yayınladı, Bitcoin bir günde yüzde on düştü. Ama asıl soru şu: kuantum bilgisayar Bitcoin’i gerçekten kırabilir mi?",
+   "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
   },
   {
    "tarih": "2026-12-10",
@@ -124,11 +126,13 @@
     "ÜRETİM GÜNÜ: 9 Ara toplantısından çıkan haber (Türk-İş katıldı mı, takvim) ilk cümleye eklenebilir"
    ],
    "deneme_kancalari": [
+    "Asgari ücrete bu yıl yüzde yirmi yedi zam geldi, fiyatlar yüzde otuz arttı. Yani zam aldın ama fakirleştin. Neden hep böyle oluyor?",
     "Asgari ücretle çalışıyorsan, zam ne olursa olsun Ocak'ta kaybedeceğin parayı şimdiden söyleyebilirim.",
     "Asgari ücrete yüzde otuz zam gelse, eline tam olarak kaç lira geçer?"
    ],
    "durum": "senaryo taslak",
-   "akg_kanca": "Asgari ücrete her yıl zam geliyor, ama asgari ücretli her yıl daha fakir. Neden?"
+   "akg_kanca": "Asgari ücrete bu yıl yüzde yirmi yedi zam geldi, fiyatlar yüzde otuz arttı. Yani zam aldın ama fakirleştin. Neden hep böyle oluyor?",
+   "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
   },
   {
    "tarih": "2026-12-12",
@@ -144,7 +148,7 @@
     "İşten çıkarılırsan, patronun söylemediği üç para var.",
     "İşe girişinin üzerinden bir yıl geçmeden çıkarıldın mı? Bu iki parayı iste."
    ],
-   "senaryo": "Bir yılın dolmadan işten çıkarıldıysan, tazminatın yok sanıyorsun. Yanılıyorsun.\nEvet, kıdem tazminatı için en az bir yıl çalışmış olman gerekiyor. Ama masada iki para daha var ve çoğu kişi ikisini de istemiyor.\nBirincisi ihbar. İşveren seni önceden haber vermeden çıkarırsa, haber vermesi gereken sürenin maaşını öder. Altı aydan az çalıştıysan iki hafta, bir buçuk yıla kadar dört hafta.\nPeki ikinci para?\nİşsizlik maaşı. Bu iş yerinde kaç ay çalıştığına bakılmaz. Son üç yılda toplam altı yüz gün primin varsa ve son dört ay kesintisiz çalıştıysan alırsın. Bu yıl en az on üç bin yüz on bir, en fazla yirmi altı bin iki yüz yirmi üç lira, altı aydan on aya kadar.\nAsıl önemlisi şu: işten çıkış kodun. İstifa gibi gösterilirsen işsizlik maaşı yanar.\nÇıkış belgeni imzalamadan önce e-Devlet'te işten ayrılış nedenine bak.\nBunu, işten çıkarılma korkusu yaşayan arkadaşına gönder.",
+   "senaryo": "Bir yılın dolmadan işten çıkarıldıysan, tazminatın yok sanıyorsun. Yanılıyorsun.\nEvet, kıdem tazminatı için en az bir yıl çalışmış olman gerekiyor. Ama masada iki para daha var ve bunları senin istemen gerekiyor.\nBirincisi ihbar. İşveren seni önceden haber vermeden çıkarırsa, haber vermesi gereken sürenin maaşını öder. Altı aydan az çalıştıysan iki hafta, bir buçuk yıla kadar dört hafta.\nPeki ikinci para?\nİşsizlik maaşı. Bu iş yerinde kaç ay çalıştığına bakılmaz. Son üç yılda toplam altı yüz gün primin varsa ve son dört ay kesintisiz çalıştıysan alırsın. Bu yıl en az on üç bin yüz on bir, en fazla yirmi altı bin iki yüz yirmi üç lira, altı aydan on aya kadar.\nAsıl önemlisi şu: işten çıkış kodun. İstifa gibi gösterilirsen işsizlik maaşı yanar.\nÇıkış belgeni imzalamadan önce e-Devlet'te işten ayrılış nedenine bak.\nBunu, işten çıkarılma korkusu yaşayan arkadaşına gönder.",
    "telaffuz": [
     "e-Devlet: 'e devlet'",
     "İŞKUR geçmiyor"
@@ -158,11 +162,13 @@
     "ÜRETİM GÜNÜ: 'son 120 gün kesintisiz' şartını İŞKUR sayfasından teyit et; çıkış kodu ifadesini avukat diliyle sadeleştir. Hukuki tavsiye değildir notu."
    ],
    "deneme_kancalari": [
+    "Patronun seni bir yıl dolmadan çıkardı, \"hiçbir hakkın yok\" dedi. Yanlış. Masada iki para var.",
     "İşten çıkarılırsan, patronun söylemediği üç para var.",
     "İşe girişinin üzerinden bir yıl geçmeden çıkarıldın mı? Bu iki parayı iste."
    ],
    "durum": "senaryo taslak",
-   "akg_kanca": "Patronun seni bir yıl dolmadan çıkardı, \"hiçbir hakkın yok\" dedi. Yanlış. Çoğu kişi iki parayı hiç istemeden bırakıyor."
+   "akg_kanca": "Patronun seni bir yıl dolmadan çıkardı, \"hiçbir hakkın yok\" dedi. Yanlış. Masada iki para var.",
+   "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
   },
   {
    "tarih": "2026-12-14",
@@ -193,11 +199,13 @@
     "Hesap: 10.000 × %3,25 = 325; × %3,08 = 308; 308 × 1,30 = 400,4"
    ],
    "deneme_kancalari": [
+    "Bankalar kredi kartı faizini düşürdü. Ama on bin lira borcun varsa ayda sadece on yedi lira kazanıyorsun. Peki asıl tuzak nerede?",
     "Kart borcun varsa bu ay faizin düştü. Ama on bin lira borçta kazancın sadece on yedi lira.",
     "Kredi kartı faizi otuz yedi ay sonra ilk kez düştü. Asıl soru: sen fark edecek misin?"
    ],
    "durum": "senaryo taslak",
-   "akg_kanca": "Bankalar kredi kartı faizini düşürdü. Ama on bin lira borcun varsa ayda sadece on yedi lira kazanıyorsun. Peki asıl tuzak nerede?"
+   "akg_kanca": "Bankalar kredi kartı faizini düşürdü. Ama on bin lira borcun varsa ayda sadece on yedi lira kazanıyorsun. Peki asıl tuzak nerede?",
+   "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
   }
  ],
  "elenenler": [

@@ -12,7 +12,7 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 - **Uzunluk:** 40–50 sn. Kanca ≤3 sn, her 2–3 sn'de görüntü değişimi, 20–25. saniyede yeniden kanca.
 - **Özgünlük:** başkasının klibini/postunu düzenlemeden koymak yok (aggregator cezası). Haber görüntüsü kullanılıyorsa üstüne bizim anlatım + grafik + kesim.
 - **Kapak (Ata 6 Ara):** kit/kapak_v2.py — terminal / stüdyo / veri kartı stilleri KARIŞIK kullanılır; kapakta tek dev rakam + en fazla 3 kelime büyük yazı, emoji/sticker yok, üstte 'PARANIN DİLİ' + konu etiketi, konu rengi (kripto kırmızı, maaş/emekli altın, banka mavi, haklar yeşil, fatura turuncu).
-- **Yayın öncesi kontrol listesi:** ilk kare hareketli + dev yazı · konuşma ≤0,1 sn · yüz ilk 3 sn'de · kanca puanı ≥75 · 40–50 sn · gönderme cümlesi · son cümle ilk cümleye bağlanıyor · altyazı güvenli alanda · telaffuz kontrol · kapak · AI etiketi kararı uygulandı.
+- **Yayın öncesi kontrol listesi:** ilk kare hareketli + dev yazı · konuşma ≤0,1 sn · yüz ilk 3 sn'de · kanca puanı ≥75 · 40–50 sn · gönderme cümlesi · son cümle ilk cümleye bağlanıyor · altyazı güvenli alanda · telaffuz kontrol · kapak · AI etiketi YOK (Ata 6 Ara tekrar teyit: koymuyoruz).
 
 ## VİRAL SİSTEM v2 — 6 Ara 2026 (Ata: "hiçbiri viral olmadı, sistemi geliştirelim"). Çelişkide bu bölüm §1–§2'nin önüne geçer.
 Kanıt: Kasım 51 ana video medyan ~2.3 bin, 3 sn tutma ort. %48, ortalama izlenme ~12 sn, paylaşım çoğunda 0–5; 83 denemenin 19'u "daha önce paylaştınız" kopyası sayılıp ~0 izlendi. Panel: dashboard/ (baslat.bat → http://localhost:8787), veri: tools/dashboard_data.py.
@@ -331,3 +331,4 @@ Kaynak: @abdulkadrgenc'in 8 videosu (2 videonun tam metni + kareler, 3 videonun 
 - **Görsel:** ilk karede yüz + konu (avatar konunun fotoğrafının önünde). B-roll 2–4 sn'de bir: gerçek görüntü, haber ekran görüntüsü (bulanık zemin), bayraklı grafik yarışı, düz ikon animasyonu, gerçek infografik. Ortada tek büyük anahtar kelime (renkli rakam). Yüz toplam ~%25.
 - **Süre:** AKG 2,5–3 dk tutuyor çünkü her 10 sn yeni soru açıyor. Bizde ortalama izlenme 12 sn; önce 60–90 sn "hikaye" formatını 1 videoda dene, 3 sn tutma ≥%60 ve ortalama izlenme ≥25 sn ise uzat.
 - **Yapma:** büyük harf tık tuzağı ("DOLAR 60!", "EMEKLİYE DEV MÜJDE"). @selcukgecer 812B abone ama medyan 21B izlenme.
+- **Kararlar (Ata 6 Ara 21:39):** AI etiketi koymuyoruz. Kanca onayını Claude verir (Ata'ya sormadan). Kendi çekim sonra; şimdilik HeyGen avatar. Üretim, Ata HeyGen planını aldığını haber verince başlar.
