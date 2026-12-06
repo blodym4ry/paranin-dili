@@ -320,3 +320,14 @@ Her zamanki onay kuralları geçerli: kredi harcamak ve zamanlamak için Ata'nı
 3. **Format denemesi:** Tutan konuyu başka şablonla (ör. masa üstü ↔ optik form ↔ yüzsüz) yeniden kur, deneme olarak çık.
 **Ata yokken (29 Eki'den ~30 gün):** asıl videolar normal Reels; ek olarak 2. yöntem (eski kazananların versiyonları) deneme + otomatik paylaşım AÇIK (Ata dokunmuyor).
 **Doğrulandı (23 Eki):** Metricool `instagramData` alanı `"shareTrialAutomatically": true|false` (getScheduledPosts'ta TRIAL_REEL gönderilerde görünüyor). Ata'nın kararı: dokunmayacak → deneme reels'ler `shareTrialAutomatically: true`. Mevcut 2 TRIAL_REEL (26 Eki Efsane Cuma, 8 Kas sel) `false` ile kurulu — düzeltmek için Ata'nın açık onayı gerek.
+
+## AKG FORMÜLÜ (6 Ara, Ata: "Abdulkadir ne yapıyor, A'dan Z'ye incele ve uygula")
+Kaynak: @abdulkadrgenc'in 8 videosu (2 videonun tam metni + kareler, 3 videonun açılışı). Ayrıntı ve rakip tablosu panelde (Strateji sekmesi), veri `dashboard/data/strateji.json` → `akg`, `rakip_yt`.
+- **Konu:** bilinen bir isim (marka, ülke, gündelik ürün) + şaşırtıcı gelişme + "neden?". Tek kitleye değil herkese. Sonunda mutlaka Türkiye'ye ve izleyicinin cebine bağla.
+- **Kanca (0–3 sn):** isim + iddia + "ama" kırılması ya da açık soru ("olumlu mu olumsuz mu?"). Cevap videonun sonunda.
+- **Gövde:** her 10–15 sn'de yeni bir "neden". İzleyicinin itirazını sen söyle ("E bunun neresi kötü?", "…diyenler olacak, anlatayım"). Her büyük rakamı Türk referansına çevir (ev sayısı, banka piyasa değeri, maaş). Bir somut mini örnek ekle (buzdolabı 30→39 bin).
+- **Dil:** sohbet. "Bakın", "E kardeşim", "Yani". Okuma metni gibi yazma.
+- **Kapanış:** vurucu tek cümle. CTA kısa kalsın ("Bunu, … arkadaşına gönder" kuralı devam).
+- **Görsel:** ilk karede yüz + konu (avatar konunun fotoğrafının önünde). B-roll 2–4 sn'de bir: gerçek görüntü, haber ekran görüntüsü (bulanık zemin), bayraklı grafik yarışı, düz ikon animasyonu, gerçek infografik. Ortada tek büyük anahtar kelime (renkli rakam). Yüz toplam ~%25.
+- **Süre:** AKG 2,5–3 dk tutuyor çünkü her 10 sn yeni soru açıyor. Bizde ortalama izlenme 12 sn; önce 60–90 sn "hikaye" formatını 1 videoda dene, 3 sn tutma ≥%60 ve ortalama izlenme ≥25 sn ise uzat.
+- **Yapma:** büyük harf tık tuzağı ("DOLAR 60!", "EMEKLİYE DEV MÜJDE"). @selcukgecer 812B abone ama medyan 21B izlenme.

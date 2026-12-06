@@ -1,51 +1,324 @@
 {
  "nisler": [
-  {"nis":"Para hakları / geri al","kanit":"Bizde: doğalgaz limiti 507 bin izlenme (kanalın 1 numarası). Rakipte: kredi sigortası iadesi 2,8x, HGS iadesi; YouTube'da 'bir yılı dolmadan çıkarılan işçinin hakkı' 1 günde 142 bin.","alt":["Fatura tuzakları (doğalgaz, elektrik, internet)","İade hakları (aidat, sigorta, HGS, cayma bedeli)","İşçi hakları (kıdem, ihbar, işsizlik maaşı, fazla mesai)","e-Devlet'te unutulan para / devlet destekleri","Kiracı hakları (kira artışı, depozito, tahliye)"],"oncelik":"1 — çekirdek"},
-  {"nis":"Maaş & emeklilik","kanit":"Bizde: emekli zammı 11,9 bin, asgari ücret 9,8 bin + ayın en çok paylaşılanı. Rakipte: kademeli emeklilik 26,6x, emekli tablosu 17,4x.","alt":["Asgari ücret ve zam hesapları","Emekli zammı / promosyon / bayram ikramiyesi","Vergi dilimi, bordro okuma","Memur maaşı","BES ve emeklilik planı"],"oncelik":"1 — çekirdek (Aralık–Ocak zam sezonu)"},
-  {"nis":"Kripto","kanit":"Bizde: Binance 19 bin, 57 sn ortalama izlenme (en uzun izlenen). YouTube'da bu hafta Bitcoin Short'ları 15–42 bin.","alt":["Gündem çöküş/rekor anları","Güvenlik (hack, dolandırıcılık, cüzdan)","Kaldıraç ve tasfiye dersleri","Türkiye kripto vergisi / düzenleme"],"oncelik":"2 — gündem varken"},
-  {"nis":"Yatırım (altın, gümüş, döviz, borsa)","kanit":"Bizde: altın/gümüş rasyosu 55,7 bin (2. en iyi), ons altın 10 bin, gümüş 6,2 bin.","alt":["'10 yıl önce X'e koysaydın' hesapları","Altın alırken makas/işçilik tuzakları","Mevduat vs altın vs dolar karneleri","Temettü ve halka arz"],"oncelik":"2"},
-  {"nis":"Banka & borç","kanit":"Bizde: asgari ödeme 6 bin + 27 paylaşım. YouTube: kart faizi indirimi 45 bin.","alt":["Kredi kartı faiz/asgari ödeme","Kredi notu","Kredi çekmeden önce hesap","Banka ücretleri"],"oncelik":"2"},
-  {"nis":"Ekonomi hikâyesi ('X neden Y?')","kanit":"Rakipte: Abdulkadir Genç 'Japonlar neden böyle giyiniyor?' 20,5 mn, 'Faizler neden bu kadar yüksek?' 17,5 mn, zeytinyağı 3 mn.","alt":["Şirketlerin parası (Sabancı, Koç, BİM neden…)","Ülkeler karşılaştırması (Türkiye neden … daha pahalı)","Ünlülerin parası (MrBeast, Musk)","Tarihten para dersleri"],"oncelik":"2 — haftada 1 deneme"},
-  {"nis":"Teknoloji & para (yeni konumlanma)","kanit":"Bizde: Martı robotaksi 18,5 bin; iPhone vergi 18 paylaşım. Ata'nın yol haritası: finans + yaşam + teknoloji + yapay zekâ.","alt":["Ürün fiyat fişi (vergi payı)","Parasına değer mi","Yapay zekâ ile para/iş","Araba fiyatları ve ÖTV"],"oncelik":"3 — marka iş birlikleri için"}
+  {
+   "nis": "Para hakları / geri al",
+   "kanit": "Bizde: doğalgaz limiti 507 bin izlenme (kanalın 1 numarası). Rakipte: kredi sigortası iadesi 2,8x, HGS iadesi; YouTube'da 'bir yılı dolmadan çıkarılan işçinin hakkı' 1 günde 142 bin.",
+   "alt": [
+    "Fatura tuzakları (doğalgaz, elektrik, internet)",
+    "İade hakları (aidat, sigorta, HGS, cayma bedeli)",
+    "İşçi hakları (kıdem, ihbar, işsizlik maaşı, fazla mesai)",
+    "e-Devlet'te unutulan para / devlet destekleri",
+    "Kiracı hakları (kira artışı, depozito, tahliye)"
+   ],
+   "oncelik": "1 — çekirdek"
+  },
+  {
+   "nis": "Maaş & emeklilik",
+   "kanit": "Bizde: emekli zammı 11,9 bin, asgari ücret 9,8 bin + ayın en çok paylaşılanı. Rakipte: kademeli emeklilik 26,6x, emekli tablosu 17,4x.",
+   "alt": [
+    "Asgari ücret ve zam hesapları",
+    "Emekli zammı / promosyon / bayram ikramiyesi",
+    "Vergi dilimi, bordro okuma",
+    "Memur maaşı",
+    "BES ve emeklilik planı"
+   ],
+   "oncelik": "1 — çekirdek (Aralık–Ocak zam sezonu)"
+  },
+  {
+   "nis": "Kripto",
+   "kanit": "Bizde: Binance 19 bin, 57 sn ortalama izlenme (en uzun izlenen). YouTube'da bu hafta Bitcoin Short'ları 15–42 bin.",
+   "alt": [
+    "Gündem çöküş/rekor anları",
+    "Güvenlik (hack, dolandırıcılık, cüzdan)",
+    "Kaldıraç ve tasfiye dersleri",
+    "Türkiye kripto vergisi / düzenleme"
+   ],
+   "oncelik": "2 — gündem varken"
+  },
+  {
+   "nis": "Yatırım (altın, gümüş, döviz, borsa)",
+   "kanit": "Bizde: altın/gümüş rasyosu 55,7 bin (2. en iyi), ons altın 10 bin, gümüş 6,2 bin.",
+   "alt": [
+    "'10 yıl önce X'e koysaydın' hesapları",
+    "Altın alırken makas/işçilik tuzakları",
+    "Mevduat vs altın vs dolar karneleri",
+    "Temettü ve halka arz"
+   ],
+   "oncelik": "2"
+  },
+  {
+   "nis": "Banka & borç",
+   "kanit": "Bizde: asgari ödeme 6 bin + 27 paylaşım. YouTube: kart faizi indirimi 45 bin.",
+   "alt": [
+    "Kredi kartı faiz/asgari ödeme",
+    "Kredi notu",
+    "Kredi çekmeden önce hesap",
+    "Banka ücretleri"
+   ],
+   "oncelik": "2"
+  },
+  {
+   "nis": "Ekonomi hikâyesi ('X neden Y?')",
+   "kanit": "Rakipte: Abdulkadir Genç 'Japonlar neden böyle giyiniyor?' 20,5 mn, 'Faizler neden bu kadar yüksek?' 17,5 mn, zeytinyağı 3 mn.",
+   "alt": [
+    "Şirketlerin parası (Sabancı, Koç, BİM neden…)",
+    "Ülkeler karşılaştırması (Türkiye neden … daha pahalı)",
+    "Ünlülerin parası (MrBeast, Musk)",
+    "Tarihten para dersleri"
+   ],
+   "oncelik": "2 — haftada 1 deneme"
+  },
+  {
+   "nis": "Teknoloji & para (yeni konumlanma)",
+   "kanit": "Bizde: Martı robotaksi 18,5 bin; iPhone vergi 18 paylaşım. Ata'nın yol haritası: finans + yaşam + teknoloji + yapay zekâ.",
+   "alt": [
+    "Ürün fiyat fişi (vergi payı)",
+    "Parasına değer mi",
+    "Yapay zekâ ile para/iş",
+    "Araba fiyatları ve ÖTV"
+   ],
+   "oncelik": "3 — marka iş birlikleri için"
+  }
  ],
  "kitleler": [
-  {"ad":"Emekli ve emekli yakını","yas":"45–70 + çocukları 25–40","acı":"Maaş yetmiyor, zammın hesabını bilmiyor","icerik":"Emekli zammı, promosyon, haklar","kanca":"'Emekliysen…' / 'Annen baban emekliyse…'","gonder":"Çocuk anne-babasına gönderir"},
-  {"ad":"Asgari ücretli / genç çalışan","yas":"20–35","acı":"Zam gelince bile fakirleşiyor, haklarını bilmiyor","icerik":"Asgari ücret, işçi hakları, vergi dilimi, kira","kanca":"'Asgari ücretle çalışıyorsan…' / 'İşten çıkarılırsan…'","gonder":"İş arkadaşına gönderir"},
-  {"ad":"Genç yatırımcı / kripto","yas":"18–32","acı":"Parasını eritmek istemiyor, hızlı kazanmak istiyor","icerik":"Kripto, altın-gümüş, borsa, karneler","kanca":"'Bitcoin tutuyorsan…' / '10 yıl önce…'","gonder":"Yatırım grubuna gönderir"},
-  {"ad":"Kiracı / ev almak isteyen genç aile","yas":"25–40","acı":"Kira, ev hayali uzaklaşıyor","icerik":"Kira artışı, konut kredisi, ev alma hesabı","kanca":"'Kiracıysan…' / 'Ev almak istiyorsan…'","gonder":"Eşine/ev arkadaşına gönderir"},
-  {"ad":"Kart borçlusu","yas":"25–45","acı":"Borçtan çıkamıyor","icerik":"Kart faizi, asgari ödeme, kredi notu, yapılandırma","kanca":"'Kart borcun varsa…'","gonder":"Borçlu arkadaşına gönderir (sessizce)"},
-  {"ad":"Girişimci / esnaf","yas":"25–45","acı":"Vergi, maliyet, nakit akışı","icerik":"Şirket vergisi, POS komisyonu, fiyatlama, girişim hikâyeleri","kanca":"'İşletmen varsa…'","gonder":"Ortağına gönderir — Ata'nın ileride satacağı hizmetin kitlesi"}
+  {
+   "ad": "Emekli ve emekli yakını",
+   "yas": "45–70 + çocukları 25–40",
+   "acı": "Maaş yetmiyor, zammın hesabını bilmiyor",
+   "icerik": "Emekli zammı, promosyon, haklar",
+   "kanca": "'Emekliysen…' / 'Annen baban emekliyse…'",
+   "gonder": "Çocuk anne-babasına gönderir"
+  },
+  {
+   "ad": "Asgari ücretli / genç çalışan",
+   "yas": "20–35",
+   "acı": "Zam gelince bile fakirleşiyor, haklarını bilmiyor",
+   "icerik": "Asgari ücret, işçi hakları, vergi dilimi, kira",
+   "kanca": "'Asgari ücretle çalışıyorsan…' / 'İşten çıkarılırsan…'",
+   "gonder": "İş arkadaşına gönderir"
+  },
+  {
+   "ad": "Genç yatırımcı / kripto",
+   "yas": "18–32",
+   "acı": "Parasını eritmek istemiyor, hızlı kazanmak istiyor",
+   "icerik": "Kripto, altın-gümüş, borsa, karneler",
+   "kanca": "'Bitcoin tutuyorsan…' / '10 yıl önce…'",
+   "gonder": "Yatırım grubuna gönderir"
+  },
+  {
+   "ad": "Kiracı / ev almak isteyen genç aile",
+   "yas": "25–40",
+   "acı": "Kira, ev hayali uzaklaşıyor",
+   "icerik": "Kira artışı, konut kredisi, ev alma hesabı",
+   "kanca": "'Kiracıysan…' / 'Ev almak istiyorsan…'",
+   "gonder": "Eşine/ev arkadaşına gönderir"
+  },
+  {
+   "ad": "Kart borçlusu",
+   "yas": "25–45",
+   "acı": "Borçtan çıkamıyor",
+   "icerik": "Kart faizi, asgari ödeme, kredi notu, yapılandırma",
+   "kanca": "'Kart borcun varsa…'",
+   "gonder": "Borçlu arkadaşına gönderir (sessizce)"
+  },
+  {
+   "ad": "Girişimci / esnaf",
+   "yas": "25–45",
+   "acı": "Vergi, maliyet, nakit akışı",
+   "icerik": "Şirket vergisi, POS komisyonu, fiyatlama, girişim hikâyeleri",
+   "kanca": "'İşletmen varsa…'",
+   "gonder": "Ortağına gönderir — Ata'nın ileride satacağı hizmetin kitlesi"
+  }
  ],
  "deneme_kitle": "Deneme Reels takip etmeyenlere gider ve kitle seçilemez; ama kanca kime seslenirse Instagram ilk izleyenlerin tepkisine göre o kitleyi bulur. Bu yüzden her videonun 8 denemesinden 2'si 'kitle çağrısı' kancası olur: aynı video, farklı kitleye seslenen ilk cümle (ör. kart faizi videosu → T-A 'Kart borcun varsa…' / T-B 'Emekli annenin kartı varsa…'). 48 saat sonra hangi kitlenin daha çok izleyip gönderdiği panelde görünür; kazanan kitle sonraki videoların ana kancası olur.",
  "anahtar_kelime": {
-  "mantik":"Videonun sonunda + açıklamada + sabit yorumda: 'Yorumlara HAK yaz, kontrol listesini DM'den göndereyim.' Yorum sayısını artırır (keşfet sinyali), DM konuşması başlatır, takip etme sebebi verir.",
-  "kural":["Ana çağrı hâlâ 'arkadaşına gönder' — gönderme, beğeni ve yorumdan ağır. Anahtar kelime ikinci çağrı: ekranda yazı + açıklama + sabit yorum; sesli söyleme haftada 1–2 videoda.","Sistem kurulmadan videoda söz verme: cevapsız kalan DM güven kaybettirir. Otomasyon hazır olana kadar sadece açıklamada ve elle cevap verilebilecek videolarda.","Gönderilen şey gerçekten değerli olmalı: 1 sayfalık PDF / kontrol listesi / hesap tablosu. Boş içerik = Instagram'ın 'etkileşim tuzağı' sayabileceği davranış.","Takip şartı: mesajda 'Takip edersen sonraki listeyi de gönderirim' gibi teşvik; takibi zorla kontrol eden akış Instagram API'sinin izin verdiği ölçüde (teknik adımda doğrulanacak)."],
-  "ornekler":[["BITCOIN","Kriptonu korumak için 5 kontrol (kaldıraç, cüzdan, borsa, vergi, dolandırıcılık)"],["ASGARI","Ocak 2027 maaş hesap tablosu (zam senaryolarına göre net)"],["HAK","İşten çıkarılırsan kontrol listesi (kıdem, ihbar, işsizlik maaşı, çıkış kodu)"],["KART","Kart borcundan çıkış planı (faiz hesabı + ödeme sırası)"],["EMEKLI","Ocak zammı hesaplayıcı (maaşını yaz, zammını gör)"]]
+  "mantik": "Videonun sonunda + açıklamada + sabit yorumda: 'Yorumlara HAK yaz, kontrol listesini DM'den göndereyim.' Yorum sayısını artırır (keşfet sinyali), DM konuşması başlatır, takip etme sebebi verir.",
+  "kural": [
+   "Ana çağrı hâlâ 'arkadaşına gönder' — gönderme, beğeni ve yorumdan ağır. Anahtar kelime ikinci çağrı: ekranda yazı + açıklama + sabit yorum; sesli söyleme haftada 1–2 videoda.",
+   "Sistem kurulmadan videoda söz verme: cevapsız kalan DM güven kaybettirir. Otomasyon hazır olana kadar sadece açıklamada ve elle cevap verilebilecek videolarda.",
+   "Gönderilen şey gerçekten değerli olmalı: 1 sayfalık PDF / kontrol listesi / hesap tablosu. Boş içerik = Instagram'ın 'etkileşim tuzağı' sayabileceği davranış.",
+   "Takip şartı: mesajda 'Takip edersen sonraki listeyi de gönderirim' gibi teşvik; takibi zorla kontrol eden akış Instagram API'sinin izin verdiği ölçüde (teknik adımda doğrulanacak)."
+  ],
+  "ornekler": [
+   [
+    "BITCOIN",
+    "Kriptonu korumak için 5 kontrol (kaldıraç, cüzdan, borsa, vergi, dolandırıcılık)"
+   ],
+   [
+    "ASGARI",
+    "Ocak 2027 maaş hesap tablosu (zam senaryolarına göre net)"
+   ],
+   [
+    "HAK",
+    "İşten çıkarılırsan kontrol listesi (kıdem, ihbar, işsizlik maaşı, çıkış kodu)"
+   ],
+   [
+    "KART",
+    "Kart borcundan çıkış planı (faiz hesabı + ödeme sırası)"
+   ],
+   [
+    "EMEKLI",
+    "Ocak zammı hesaplayıcı (maaşını yaz, zammını gör)"
+   ]
+  ]
  },
  "otomasyon": {
-  "nasil":"Kendi sistemimiz: Meta'nın resmi Instagram API'si + webhook. Biri anahtar kelimeyi yorumlayınca sistem saniyeler içinde DM atar, isteğe bağlı yoruma da cevap yazar; her şey panelde listelenir.",
-  "kurallar":["Resmi kural: yorum yapan kişiye yorumdan sonraki 7 gün içinde YALNIZCA 1 özel cevap atılabilir; kişi cevap verirse 24 saat boyunca sohbet açılır.","Takip eden kişinin DM'i gelen kutusuna, takip etmeyenin 'istekler' klasörüne düşer — mesajda 'takip edersen gelen kutuna düşer' demek takibi de artırır.","Kendi hesabımız için Meta uygulaması kurulur (iş hesabı + Facebook sayfası bağlantısı). Şifre paylaşılmaz; Ata bir kez Meta'nın kendi ekranında onay verir.","Sürekli açık küçük bir sunucu gerekir (ücretsiz katmanlı barındırma yeterli)."],
-  "adimlar":["1. Meta geliştirici uygulaması + izinler (Ata onayıyla)","2. Webhook sunucusu (yorum olayını dinler)","3. Anahtar kelime → içerik eşleme tablosu panelde","4. PDF/kontrol listesi kütüphanesi","5. Panelde: kim yazdı, DM gitti mi, takip etti mi, kaç kişi"]
+  "nasil": "Kendi sistemimiz: Meta'nın resmi Instagram API'si + webhook. Biri anahtar kelimeyi yorumlayınca sistem saniyeler içinde DM atar, isteğe bağlı yoruma da cevap yazar; her şey panelde listelenir.",
+  "kurallar": [
+   "Resmi kural: yorum yapan kişiye yorumdan sonraki 7 gün içinde YALNIZCA 1 özel cevap atılabilir; kişi cevap verirse 24 saat boyunca sohbet açılır.",
+   "Takip eden kişinin DM'i gelen kutusuna, takip etmeyenin 'istekler' klasörüne düşer — mesajda 'takip edersen gelen kutuna düşer' demek takibi de artırır.",
+   "Kendi hesabımız için Meta uygulaması kurulur (iş hesabı + Facebook sayfası bağlantısı). Şifre paylaşılmaz; Ata bir kez Meta'nın kendi ekranında onay verir.",
+   "Sürekli açık küçük bir sunucu gerekir (ücretsiz katmanlı barındırma yeterli)."
+  ],
+  "adimlar": [
+   "1. Meta geliştirici uygulaması + izinler (Ata onayıyla)",
+   "2. Webhook sunucusu (yorum olayını dinler)",
+   "3. Anahtar kelime → içerik eşleme tablosu panelde",
+   "4. PDF/kontrol listesi kütüphanesi",
+   "5. Panelde: kim yazdı, DM gitti mi, takip etti mi, kaç kişi"
+  ]
  },
  "kendi_cekim": {
-  "neden":"İlk 3 saniyede gerçek insan ve gerçek ses tutmayı artırıyor; Instagram 'ham, gerçek' içeriği ödüllendiriyor; AI etiketi riski ortadan kalkıyor; HeyGen maliyeti sıfırlanıyor.",
-  "nasil":["Telefon, dikey 4K 30 fps, göz hizasında, pencere ışığı karşıda; yaka mikrofonu (en önemli yatırım)","Haftada 1 çekim günü: 4 video × (3 farklı kanca + gövde) = ~40 dk","Teleprompter uygulaması; her kancayı 3 kez farklı enerjiyle çek → deneme varyasyonları gerçek çekimden çıkar (kopya sorunu biter)","Ham dosyaları klasöre at → ben kesip (sessizlik, tekrar), altyazı, grafik, B-roll, kapak, 8 deneme varyasyonu üretirim","Editing skill'leri tam bu iş için: kişiyi kesip arkasına grafik koyma, bölünmüş ekran, açıklama paneli"],
-  "gecis":"Ocak'a kadar HeyGen; Ocak'ta önce sadece kancalar gerçek çekim (avatar + gerçek karışık), sonra tamamen gerçek."
+  "neden": "İlk 3 saniyede gerçek insan ve gerçek ses tutmayı artırıyor; Instagram 'ham, gerçek' içeriği ödüllendiriyor; AI etiketi riski ortadan kalkıyor; HeyGen maliyeti sıfırlanıyor.",
+  "nasil": [
+   "Telefon, dikey 4K 30 fps, göz hizasında, pencere ışığı karşıda; yaka mikrofonu (en önemli yatırım)",
+   "Haftada 1 çekim günü: 4 video × (3 farklı kanca + gövde) = ~40 dk",
+   "Teleprompter uygulaması; her kancayı 3 kez farklı enerjiyle çek → deneme varyasyonları gerçek çekimden çıkar (kopya sorunu biter)",
+   "Ham dosyaları klasöre at → ben kesip (sessizlik, tekrar), altyazı, grafik, B-roll, kapak, 8 deneme varyasyonu üretirim",
+   "Editing skill'leri tam bu iş için: kişiyi kesip arkasına grafik koyma, bölünmüş ekran, açıklama paneli"
+  ],
+  "gecis": "Ocak'a kadar HeyGen; Ocak'ta önce sadece kancalar gerçek çekim (avatar + gerçek karışık), sonra tamamen gerçek."
  },
  "basarili_hesaplar": [
-  ["Abdulkadir Genç (1,2 mn)","Her büyük videosu 'X neden Y?' sorusu; hikâye anlatımı; röportaj/konuk (Metin 20 yaşında…); aynı videonun 2–3 deneme kopyası; marka iş birlikleri."],
-  ["Emre Bayır (344 bin)","Kişisel deney/simülasyon ('2+1 ev aldım ve 1.250.000₺ arttırdım' 18x); teknoloji ipuçlarıyla karışık finans; yorum-anahtar kelime (547 beğeniye 1.292 yorum)."],
-  ["Özgür Erdursun (152 bin)","Tek alanda uzman (SGK); gündemi aynı gün veriyor; seri başlıklar; Instagram'dan YouTube'a yönlendirme."],
-  ["EconomIcon (262 bin)","Haber + 'Siz ne düşünüyorsunuz?' kapanışı → 2.000+ yorum; günde birden fazla paylaşım."],
-  ["Temettü Hocam (336 bin)","'Para geri al' rehberleri (HGS, sigorta iadesi) + yorum-anahtar kelime ile danışmanlık."]
+  [
+   "Abdulkadir Genç (1,2 mn)",
+   "Her büyük videosu 'X neden Y?' sorusu; hikâye anlatımı; röportaj/konuk (Metin 20 yaşında…); aynı videonun 2–3 deneme kopyası; marka iş birlikleri."
+  ],
+  [
+   "Emre Bayır (344 bin)",
+   "Kişisel deney/simülasyon ('2+1 ev aldım ve 1.250.000₺ arttırdım' 18x); teknoloji ipuçlarıyla karışık finans; yorum-anahtar kelime (547 beğeniye 1.292 yorum)."
+  ],
+  [
+   "Özgür Erdursun (152 bin)",
+   "Tek alanda uzman (SGK); gündemi aynı gün veriyor; seri başlıklar; Instagram'dan YouTube'a yönlendirme."
+  ],
+  [
+   "EconomIcon (262 bin)",
+   "Haber + 'Siz ne düşünüyorsunuz?' kapanışı → 2.000+ yorum; günde birden fazla paylaşım."
+  ],
+  [
+   "Temettü Hocam (336 bin)",
+   "'Para geri al' rehberleri (HGS, sigorta iadesi) + yorum-anahtar kelime ile danışmanlık."
+  ]
  ],
  "eksikler": [
-  ["Ortak paylaşım (Collab)","Başka bir hesapla ortak Reels iki hesabın kitlesine birden gider. Ayda 1–2 collab: uzman röportajı, rakip olmayan komşu niş (hukuk, emlak, teknoloji)."],
-  ["Seri formatı","'Paranı Geri Al #1, #2…' gibi seriler izleyiciyi profile ve bir sonraki bölüme çeker; takip sebebi yaratır."],
-  ["İlk saat yorum yönetimi","İlk 60 dakikada gelen yorumlara cevap + sabit yorum; sohbeti başlatan soru."],
-  ["Hikâyeler (Stories)","Videoyu hikâyede anket/soru ile yeniden paylaşmak takipçiyi videoya geri getirir; DM başlatır."],
-  ["Profil","Biyografi: kime, ne vaat ediyor, tek bağlantı (ileride kendi ürünün). Öne çıkanlar: Haklar · Maaş · Yatırım · Kripto. /ig-profile skill'i ile puanlanacak."],
-  ["Karusel","Aynı bilginin kaydedilebilir karusel versiyonu kaydetme sinyali getirir; videonun 'kaydet' karşılığı. Haftada 1."],
-  ["TikTok/YouTube'a özel kanca","Aynı video ama platforma göre ilk cümle ve başlık; YouTube'da başlık araması önemli."]
+  [
+   "Ortak paylaşım (Collab)",
+   "Başka bir hesapla ortak Reels iki hesabın kitlesine birden gider. Ayda 1–2 collab: uzman röportajı, rakip olmayan komşu niş (hukuk, emlak, teknoloji)."
+  ],
+  [
+   "Seri formatı",
+   "'Paranı Geri Al #1, #2…' gibi seriler izleyiciyi profile ve bir sonraki bölüme çeker; takip sebebi yaratır."
+  ],
+  [
+   "İlk saat yorum yönetimi",
+   "İlk 60 dakikada gelen yorumlara cevap + sabit yorum; sohbeti başlatan soru."
+  ],
+  [
+   "Hikâyeler (Stories)",
+   "Videoyu hikâyede anket/soru ile yeniden paylaşmak takipçiyi videoya geri getirir; DM başlatır."
+  ],
+  [
+   "Profil",
+   "Biyografi: kime, ne vaat ediyor, tek bağlantı (ileride kendi ürünün). Öne çıkanlar: Haklar · Maaş · Yatırım · Kripto. /ig-profile skill'i ile puanlanacak."
+  ],
+  [
+   "Karusel",
+   "Aynı bilginin kaydedilebilir karusel versiyonu kaydetme sinyali getirir; videonun 'kaydet' karşılığı. Haftada 1."
+  ],
+  [
+   "TikTok/YouTube'a özel kanca",
+   "Aynı video ama platforma göre ilk cümle ve başlık; YouTube'da başlık araması önemli."
+  ]
+ ],
+ "akg": {
+  "ozet": "Abdulkadir Genç (@abdulkadrgenc): YouTube 295B abone, son 48 shorts medyanı 601B izlenme (aboneliğin 2 katı). IG’de aynı videolar 1–20 Mn. Biz 40–50 sn haber+rakam yapıyoruz; o 2,5–3 dk (144–177 sn) \"neden\" hikayesi anlatıyor.",
+  "konu": [
+   "Herkesin bildiği bir isim + şaşırtıcı bir gelişme: BİM banka açıyor, Volkswagen batıyor, Elon Musk uçan araba yapıyor.",
+   "Soru başlık: \"X neden Y?\" / \"X olsa ne olur?\" / \"X ile ayda ne kadar kazanılır?\". 14 videonun 12’si soru başlık.",
+   "Konu emekli/asgari gibi tek kitleye değil herkese. Merak ekonomisi: marka, ülke, gündelik ürün (ekmek, zeytinyağı, çakmak).",
+   "Her hikaye sonunda Türkiye’ye ve izleyicinin cebine bağlanıyor (VW → Bursa/Kocaeli yan sanayisi; BİM → yastık altı 640 mlr $)."
+  ],
+  "senaryo": [
+   "0–3 sn: isim + iddia + \"ama\" kırılması. \"BİM banka açıyor, ama normal bir banka değil.\" / \"Volkswagen batıyor… ve bu bizi etkileyecek. Olumlu mu olumsuz mu?\" Cevap videonun sonunda.",
+   "İzleyicinin itirazını kendisi söylüyor: \"E hani Almanya çok medeniydi?\", \"E bunun neresi kötü?\", \"İyi de Abdulkadir…\", \"Ha bazıları bunu eleştirir.\" Dolubatarya da aynısı: \"…diyenler olacaktır. Anlatayım.\"",
+   "Büyük rakamı Türk referansına çeviriyor: 7 mlr € = İş Bankası + Akbank + Halkbank piyasa değerinden fazla; 10 mn TL = İstanbul’da 1,5 ev; günde 6,5 mn ziyaret = yılda 2 milyar.",
+   "Somut mini örnek: 30 bin TL buzdolabı → bankaya 39 bin geri ödeme; ekmeği 9’a alıp 13’e satan 20 yaşındaki Metin.",
+   "Her 10–15 sn yeni bir \"neden\": sebep → kural → kuralın bozulması → sonuç. Hep bir sonraki soruyu açıyor.",
+   "Sohbet dili: \"Arkadaşlar bakın\", \"E kardeşim\", \"Yani bir taşla iki kuş\". Okuma metni gibi değil.",
+   "Kapanış CTA değil, vurucu bir cümle: \"Asıl rakip yastığınızın altındaki altınlar.\" Takip/yorum çağrısı yok."
+  ],
+  "gorsel": [
+   "İlk kare: kendisi (yeşil perde kesimi) konunun fotoğrafının önünde, mesela BİM Katılım Bankası tabelası. Yüz + konu aynı karede.",
+   "Ev stüdyosu: raf, kask, kahve ekipmanı, elde mikrofon, gözlük. Güvenilir \"arkadaş\" görüntüsü. Yüz toplam sürenin ~%25’i.",
+   "B-roll 2–4 sn’de bir değişiyor: drone/stok görüntü, gerçek ürün çekimi (yuan banknotları), arşiv görüntüsü (Tofaş hattı), bulanık zemin üstünde Google/haber ekran görüntüsü, gerçek infografik.",
+   "Veri animasyonu: bayraklı çizgi grafik yarışı (yıl sayacı 2000→2026), düz ikon animasyonu (banka, para, ok, buzdolabı).",
+   "Ortada büyük anahtar kelime: beyaz \"Volkswagen\", kırmızı \"ÇİN\", yeşil \"10X / 640 MİLYAR $\". Altta 2 satır altyazı.",
+   "Müzik alçak; ses net. Avatar/AI yok, gerçek kişi."
+  ],
+  "dagitim": [
+   "Aynı videoyu deneme kopyası olarak tekrar paylaşıyor (aynı başlık, düşük izlenmeli kopyalar görülüyor).",
+   "Marka işbirlikleri #işbirliği etiketiyle (Deniz Portföy, Bybit, Teklifimgelsin)."
+  ]
+ },
+ "rakip_yt": [
+  [
+   "abdulkadrgenc",
+   "295B",
+   "601B",
+   "2,0x",
+   "Ekonomi \"neden\" hikayesi, 2,5–3 dk, yüz + yoğun B-roll",
+   "ÖRNEK AL"
+  ],
+  [
+   "dinlesenebilgi",
+   "102B",
+   "287B",
+   "2,8x",
+   "Teknoloji haberi \"Bu adam X’i 10.000 kez katladı. Sonu…\"",
+   "Kanca kalıbı al"
+  ],
+  [
+   "dolubatarya",
+   "256B",
+   "185B",
+   "0,7x",
+   "Otomotiv ekonomisi: \"Togg’un sahibi niye değişti?\" Haber + \"diyenler olacaktır, anlatayım\"",
+   "Konu + itiraz kalıbı"
+  ],
+  [
+   "yusufipk",
+   "235B",
+   "183B",
+   "0,8x",
+   "\"Kartuşlar neden pahalı?\" gündelik ürün neden-sonuç",
+   "Konu kalıbı"
+  ],
+  [
+   "yatirim101",
+   "400B+",
+   "107B",
+   "0,27x",
+   "\"Zenginler neden basit giyinir?\" \"Kafe ekonomisi\"",
+   "Başlık kalıbı"
+  ],
+  [
+   "selcukgecer",
+   "812B",
+   "21B",
+   "0,03x",
+   "\"DOLAR 60\", \"EMEKLİYE DEV MÜJDE\" büyük harf tık tuzağı",
+   "YAPMA: abone çok, izlenme yok"
+  ]
  ]
 }

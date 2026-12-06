@@ -57,7 +57,7 @@ plan(){const p=D.plan;$('#app').innerHTML=`<div class="card" style="margin-botto
 <div class="lbl">Neden bu konu</div><div>${esc(g.neden)}</div>
 <div class="lbl">Kanıt</div><div>${esc(g.kanit)}</div>
 <div class="lbl">Stil</div><div>${esc(g.stil)}</div>
-<div class="lbl">Kanca seçenekleri</div><ol class="hooks">${g.kancalar.map(h=>`<li>${esc(h)}</li>`).join('')}</ol>
+${g.akg_kanca?`<div class="lbl">AKG kancası (öneri)</div><p><b>${esc(g.akg_kanca)}</b></p>`:''}<div class="lbl">Kanca seçenekleri</div><ol class="hooks">${g.kancalar.map(h=>`<li>${esc(h)}</li>`).join('')}</ol>
 <details><summary>Senaryo</summary><pre>${esc(g.senaryo)}</pre></details>
 <details><summary>Kaynaklar · telaffuz</summary><ul>${g.kaynaklar.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><div class="lbl">Telaffuz</div><ul>${(g.telaffuz||[]).map(k=>`<li>${esc(k)}</li>`).join('')}</ul></details>
 </div>`).join('')}</div>`},
@@ -102,6 +102,8 @@ $('#app').innerHTML=`<div class="card" style="margin-bottom:14px;overflow:auto">
 <div class="lbl">Örnekler</div>${tbl(['Kelime','Gönderilecek'],S.anahtar_kelime.ornekler.map(o=>[`<b>${o[0]}</b>`,esc(o[1])]))}</div>
 <div class="card"><h3>Kendi otomasyonumuz (ManyChat yerine)</h3><p>${esc(S.otomasyon.nasil)}</p><ul>${S.otomasyon.kurallar.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><div class="lbl">Adımlar</div><ul>${S.otomasyon.adimlar.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>
 <div class="card"><h3>Kendi çekimine geçiş</h3><p>${esc(S.kendi_cekim.neden)}</p><ul>${S.kendi_cekim.nasil.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><div class="lbl">Geçiş</div><p>${esc(S.kendi_cekim.gecis)}</p></div>
+${S.akg?`<div class="card"><h3>AKG formülü · Abdulkadir Genç A–Z</h3><p>${esc(S.akg.ozet)}</p>${[['Konu seçimi','konu'],['Senaryo','senaryo'],['Görsel / kurgu','gorsel'],['Dağıtım','dagitim']].map(([t,k])=>`<h4>${t}</h4><ul>${S.akg[k].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('')}</div>`:''}
+${S.rakip_yt?`<div class="card"><h3>Benzer hesaplar (YouTube Shorts, son 48 video medyanı ÷ abone)</h3>${tbl(['Hesap','Abone','Medyan','Oran','Ne yapıyor','Bize'],S.rakip_yt.map(r=>[`<b>@${esc(r[0])}</b>`,r[1],r[2],`<b>${r[3]}</b>`,esc(r[4]),esc(r[5])]))}</div>`:''}
 <div class="card"><h3>Başarılı hesaplar ne yapıyor</h3>${tbl(['Hesap','Yöntem'],S.basarili_hesaplar.map(r=>[`<b>${esc(r[0])}</b>`,esc(r[1])]))}</div>
 <div class="card"><h3>Henüz yapmadığımız güçlü yöntemler</h3>${tbl(['Yöntem','Neden'],S.eksikler.map(r=>[`<b>${esc(r[0])}</b>`,esc(r[1])]))}</div></div>`},
 ders(){$('#app').innerHTML=`<div class="grid">
