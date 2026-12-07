@@ -1,0 +1,6 @@
+- i10x.ai (6 Ara 2026) Bitcoin quantum sell-off analizi: 2 Ara kapanış 58.868 $ → 5 Ara kapanış 43.018 $ (-%26,9); NSA uyarısı günü -%1,3; 4 Ara 20:54 "OpenAI P=BQP'yi istihbarata bildirdi" paylaşımı, ~4 saatte 42.000 $ altı; 5 Ara Mark Chen yalanlaması; 3 Ara 9 Bitcoin Core katkıcısı "somut saldırıdan haberdar değiliz", Ocak 2027 sonuna PQ önerileri. https://i10x.ai/news/analysis-bitcoin-quantum-sell-off-ai-cryptanalysis-secp256k1
+- Wikipedia Post-quantum cryptography: 2 Ara 2026 NSA "immediately accelerate", öncü AI şirketlerinin açıkladığı keşifler. https://en.wikipedia.org/wiki/Post-quantum_cryptography
+- CoinDesk 5 Ara: OpenAI/Anthropic ortak açıklaması "aren't an immediate threat to the public"; Shkreli iddiası yalanlandı. https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat
+- Diken / Mynet 7 Ara: 40.952,89 $ dip (Ocak 2024'ten beri en düşük), 7 Ara ~48.100 $, 24 saatte +%10 üstü. https://www.diken.com.tr/sifre-panigiyle-sert-dusen-bitcoin-toparlaniyor/
+- Kaldıraç/tasfiye zinciri: Adam Back (i10x), Glassnode "en büyük zorla satış dalgası" (BitMine haberi, spreely).
+- MKK (Webrazzi Tem 2026): ~3,2 mn aktif bakiyeli kripto yatırımcısı.
