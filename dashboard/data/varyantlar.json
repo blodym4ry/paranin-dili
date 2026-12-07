@@ -65,6 +65,46 @@
     "sure": 54.3,
     "fark": "Kişisel 'sen' kancası, d2",
     "kapak": "btc_t7"
+   },
+   "deneme/btc_FV_H1": {
+    "ad": "Full Visual · H1",
+    "saat": "15 Ara 21:45 (deneme)",
+    "kanca": "Bitcoin'in şifresi kırılmadı, ama Bitcoin üç günde yüzde yirmi yedi düştü.",
+    "sure": 64.3,
+    "fark": "Sunucusuz tam animasyon (Keyframes). Kilit önde, arkada grafik çöküyor",
+    "kapak": "btc_fv"
+   },
+   "deneme/btc_FV_H2": {
+    "ad": "Full Visual · H2",
+    "saat": "H1 sonucuna göre",
+    "kanca": "Bitcoin'in şifresi kırılmadı, ama Bitcoin üç günde yüzde yirmi yedi düştü.",
+    "sure": 64.3,
+    "fark": "Sunucusuz tam animasyon (Keyframes). Telefonda borsa ekranı, kilit yeşil kalıyor",
+    "kapak": "btc_fv"
+   },
+   "deneme/btc_FV_H3": {
+    "ad": "Full Visual · H3",
+    "saat": "H1 sonucuna göre",
+    "kanca": "Bitcoin'in şifresi kırılmadı, ama Bitcoin üç günde yüzde yirmi yedi düştü.",
+    "sure": 64.3,
+    "fark": "Sunucusuz tam animasyon (Keyframes). Gizli anahtar akıyor, kilit sağlam",
+    "kapak": "btc_fv"
+   },
+   "deneme/btc_FV_H4": {
+    "ad": "Full Visual · H4",
+    "saat": "H1 sonucuna göre",
+    "kanca": "Bitcoin'in şifresi kırılmadı, ama Bitcoin üç günde yüzde yirmi yedi düştü.",
+    "sure": 64.3,
+    "fark": "Sunucusuz tam animasyon (Keyframes). Pozisyon taşları devriliyor, kilit dimdik",
+    "kapak": "btc_fv"
+   },
+   "deneme/btc_FV_H5": {
+    "ad": "Full Visual · H5",
+    "saat": "H1 sonucuna göre",
+    "kanca": "Bitcoin'in şifresi kırılmadı, ama Bitcoin üç günde yüzde yirmi yedi düştü.",
+    "sure": 64.3,
+    "fark": "Sunucusuz tam animasyon (Keyframes). Dev fiyat sayacı ekranı dolduruyor",
+    "kapak": "btc_fv"
    }
   }
  },
