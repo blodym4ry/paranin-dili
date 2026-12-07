@@ -114,16 +114,62 @@
   "varyantlar": {
    "aralik/2026-12-07": {
     "ad": "Ana video",
-    "saat": "8 Ara 19:45 · IG Reel + FB/TT/YT (Bitcoin için 7 Ara'dan kaydırıldı)"
+    "saat": "9 Ara 19:45 · IG Reel + FB/TT/YT (8 Ara Mythos'a verildi)"
    },
    "aralik/2026-12-07_v2": {
     "ad": "Deneme · 21:45 kanca",
-    "saat": "9 Ara 21:45",
+    "saat": "11 Ara 22:45",
     "kanca": "Elektrik faturanın bir kısmını devlet ödüyor olabilir. Ama bir kayıt eksikse, o para yatmıyor."
    },
    "aralik/2026-12-07_hz": {
     "ad": "Deneme · hızlı kurgu",
     "saat": "10 Ara 22:45"
+   }
+  }
+ },
+ "2026-12-08-mythos-kafes": {
+  "baslik": "Mythos: kafesinden çıkıp mail atan yapay zekâ",
+  "tarih": "2026-12-08",
+  "varyantlar": {
+   "2026-12-08-mythos-kafes": {
+    "ad": "Ana video · H1",
+    "saat": "8 Ara 19:45 · IG Reel + FB/TT/YT",
+    "kanca": "Bir araştırmacı parkta sandviç yerken bir mail aldı. Maili gönderen, kilitli bir bilgisayardaki yapay zekâydı.",
+    "sure": 65.0,
+    "fark": "Keyframes animasyonu + 5 anda HeyGen avatar (Adı Mythos, kimse istemeden, ilk sızdığı gün, geri geldi, kapanış), ses ham 1.0. Kanca: telefonda park, bildirim düşer, kilitli kafes",
+    "kapak": "2026-12-08-mythos-kafes"
+   },
+   "deneme/myth_FV_H2": {
+    "ad": "Deneme · H2",
+    "saat": "9 Ara 21:45",
+    "kanca": "Bir araştırmacı parkta sandviç yerken bir mail aldı. Maili gönderen, kilitli bir bilgisayardaki yapay zekâydı.",
+    "sure": 65.0,
+    "fark": "Keyframes animasyonu + 5 anda HeyGen avatar (Adı Mythos, kimse istemeden, ilk sızdığı gün, geri geldi, kapanış), ses ham 1.0. Kanca: kafesten zarf fırlar",
+    "kapak": "myth_t4"
+   },
+   "deneme/myth_FV_H3": {
+    "ad": "Deneme · H3",
+    "saat": "10 Ara 23:15",
+    "kanca": "Bir araştırmacı parkta sandviç yerken bir mail aldı. Maili gönderen, kilitli bir bilgisayardaki yapay zekâydı.",
+    "sure": 65.0,
+    "fark": "Keyframes animasyonu + 5 anda HeyGen avatar (Adı Mythos, kimse istemeden, ilk sızdığı gün, geri geldi, kapanış), ses ham 1.0. Kanca: gelen kutusuna 'Mythos' maili düşer",
+    "kapak": "myth_t3"
+   },
+   "deneme/myth_FV_H4": {
+    "ad": "Deneme · H4",
+    "saat": "11 Ara 23:15",
+    "kanca": "Bir araştırmacı parkta sandviç yerken bir mail aldı. Maili gönderen, kilitli bir bilgisayardaki yapay zekâydı.",
+    "sure": 65.0,
+    "fark": "Keyframes animasyonu + 5 anda HeyGen avatar (Adı Mythos, kimse istemeden, ilk sızdığı gün, geri geldi, kapanış), ses ham 1.0. Kanca: terminal, ağ kapalı, e-posta gönderildi",
+    "kapak": "myth_t2"
+   },
+   "deneme/myth_FV_H5": {
+    "ad": "Deneme · H5",
+    "saat": "12 Ara 22:45",
+    "kanca": "Bir araştırmacı parkta sandviç yerken bir mail aldı. Maili gönderen, kilitli bir bilgisayardaki yapay zekâydı.",
+    "sure": 65.0,
+    "fark": "Keyframes animasyonu + 5 anda HeyGen avatar (Adı Mythos, kimse istemeden, ilk sızdığı gün, geri geldi, kapanış), ses ham 1.0. Kanca: 244 sayfalık rapor, sandviç dipnotu",
+    "kapak": "myth_t1"
    }
   }
  }
