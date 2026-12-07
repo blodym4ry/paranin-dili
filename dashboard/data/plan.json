@@ -63,7 +63,7 @@
  "ayna_notu": "Kurallar (araştırma 6 Ara): günde EN FAZLA 5 deneme (çoğu hesapta sınır ~5; aşılırsa deneme özelliği 30 güne kadar kapanabiliyor). Aynı videonun iki versiyonu aynı gün art arda verilmez; haftada 4 video × 8 deneme = 32 deneme, günde 4–5'e yayılır. Sadece yazı/altyazı değiştirmek kopya sayılıyor: her denemede ses (kanca) + ilk 3 sn görüntü + uzunluk/sıra'dan en az ikisi değişir, üstüne tools/deneme_donustur.py. Ayna kullanılmıyor (Türkçe yazı ters döner).",
  "gunler": [
   {
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-07",
    "gun": "Pazartesi",
    "slug": "2026-12-08-bitcoin-nsa-uyarisi",
    "konu": "Amerikan istihbaratı tek bir uyarı yaptı, Bitcoin bir günde %10 düştü",
@@ -76,7 +76,7 @@
     "Bitcoin'i bir haftada yüzde on altı düşüren şey fiyat değil, bir şifre uyarısıydı.",
     "Bitcoin'i zirvede alan biri, bugün parasının yüzde elli sekizini kaybetti."
    ],
-   "senaryo": "Amerikan istihbaratı tek bir uyarı yaptı, Bitcoin bir günde yüzde on düştü. Ve uyarıda Bitcoin kelimesi bile geçmiyordu.\nTürkiye'de üç milyondan fazla kişinin hesabında kripto var. O yüzden bu uyarının ne dediğini ve ne demediğini anlatacağım.\nİki Aralık'ta Amerikan Ulusal Güvenlik Ajansı, devlet sistemlerine şifrelerini kuantum bilgisayarlara dayanıklı hale getirmeyi hızlandırın dedi. Ertesi gün Bitcoin yüzde on düştü. Şubat'tan beri en sert günlük düşüş.\nPeki Bitcoin'in şifresi kırıldı mı?\nHayır. Bugüne kadar Bitcoin'e karşı çalışan bir kuantum saldırısı gösterilmedi. Piyasa bir ihtimale fiyat biçti. Ama bu korku, zaten yorgun bir piyasaya geldi. Bitcoin şu an zirvesinin yüzde elli sekiz altında.\nAsıl önemlisi şu: kayıpların çoğu düşüşten değil, kaldıraçtan geldi. Dört Aralık'ta tek günde bir milyar dolardan fazla pozisyon zorla kapatıldı.\nElinde kripto varsa iki soruya cevap ver: kaldıraç kullanıyor muyum, ve bu paraya bir yıl içinde ihtiyacım var mı?\nBunu, Bitcoin'i zirvede alan arkadaşına gönder.",
+   "senaryo": "Bitcoin üç günde yüzde yirmi yedi düştü. Ve sebebi bir hack değil, bir şifre uyarısıydı.\nBugün yüzde on geri döndü. Peki tehlike geçti mi? Sırayla anlatayım.\nİki Aralık'ta Amerikan Ulusal Güvenlik Ajansı, devlet şifrelerini kuantuma dayanıklı hale getirmeyi hızlandırın dedi. Piyasa o gün kıpırdamadı bile.\nAsıl çöküşü bir paylaşım başlattı. OpenAI'ın şifreleri kırabilecek bir buluşu istihbarata bildirdiği iddia edildi. Dört saatte Bitcoin kırk iki bin doların altına indi. Ertesi sabah OpenAI iddiayı yalanladı.\nPeki Bitcoin'in şifresi kırıldı mı? Hayır. Bitcoin geliştiricileri, somut bir saldırı görmediklerini açıkladı.\nAsıl önemlisi şu. Düşüşü bu kadar sert yapan korku değil, kaldıraçtı. Borçla açılan pozisyonlar zorla kapatıldı, her kapanış fiyatı daha da aşağı itti.\nElinde kripto varsa kendine sor. Kaldıraç kullanıyor muyum? Bu paraya bir yıl içinde ihtiyacım var mı?\nBunu, Bitcoin düşünce panikleyen arkadaşına gönder. Çünkü bir sonraki düşüş de bir paylaşımla başlayabilir.\n",
    "telaffuz": [
     "NSA söylenmiyor: 'Amerikan Ulusal Güvenlik Ajansı'",
     "kuantum: yazıldığı gibi",
@@ -94,7 +94,7 @@
     "Bitcoin'i bir haftada yüzde on altı düşüren şey fiyat değil, bir şifre uyarısıydı.",
     "Bitcoin'i zirvede alan biri, bugün parasının yüzde elli sekizini kaybetti."
    ],
-   "durum": "senaryo taslak",
+   "durum": "ZAMANLANDI: ana 7 Ara 19:45 (IG+FB/TT/YT); denemeler T1 8 Ara 21:45, T2 9 Ara 22:45, T3 10 Ara, T4 11 Ara, T5 12 Ara, T6 13 Ara, T7 14 Ara 21:45. Video: public/2026-12-07-bitcoin-sifre-panigi.mp4",
    "akg_kanca": "Amerikan istihbaratı bir uyarı yayınladı, Bitcoin bir günde yüzde on düştü. Ama asıl soru şu: kuantum bilgisayar Bitcoin’i gerçekten kırabilir mi?",
    "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
   },
