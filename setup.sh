@@ -29,3 +29,6 @@ echo SETUP_OK
 
 # instagram-agent-skill (MIT, Jake Schincariol) — 6 Ara 2026 incelendi: ağ yok, şifre yok. Kalıcı kopya kit/skills/.
 mkdir -p ~/.claude/skills && cp -rn "$(dirname "$0")"/kit/skills/ig-* ~/.claude/skills/ 2>/dev/null || true
+# Ootto claude-content-skills (MIT) — 7 Ara 2026 incelendi: install.sh sadece kopyalıyor; mine_hooks.py yerel CSV okur, ağ yok.
+# KULLANIM SINIRI: agent-reach'in cookie/login/pipx kurulum adımları ve comment-responder'ın otomatik yorum+DM'i Ata onayı olmadan ÇALIŞTIRILMAZ.
+mkdir -p ~/.claude/skills && cp -rn "$(dirname "$0")"/kit/skills/ootto/*/ ~/.claude/skills/ 2>/dev/null || true
