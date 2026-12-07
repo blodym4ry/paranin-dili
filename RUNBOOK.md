@@ -4,6 +4,8 @@ Bu dosya, Ata yokken zamanlanmış bir oturumun **tek bir videoyu baştan sona**
 Her oturum hafızasız başlar: sadece bu repo, `config.json`, `queue.md` ve `log.md` vardır. Sırayla uygula.
 Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz. Geri alınamaz bir risk varsa durdur.
 
+## ÖNCELİK SIRASI (Ata 7 Ara 13:39 — kesin): 1) video kalitesi → 2) algoritmik izletme taktikleri (tutma, tekrar izleme, gönderme) → 3) her videonun ~20 deneme hali (trial reel) → 4) takipçi artışı → 5) DM otomasyonu. Sıradaki iş bir önceki oturmadan başlamaz.
+
 ## KALİTE STANDARDI — 6 Ara 2026 araştırması (Ata: "çok izlenen, kaliteli videolar; yanlış bir şey yapmayalım")
 - **Instagram neye bakıyor (Mosseri, 2026):** 1) izlenme süresi / tamamlama, 2) erişim başına gönderme (DM), 3) erişim başına beğeni. Gönderme, beğeniden kat kat ağır. Her senaryoda "bunu kime gönderirim" anı olmalı.
 - **YAPAY ZEKÂ ETİKETİ RİSKİ (2 Ara 2026):** Instagram, gerçek sanılabilecek AI içeriği etiketsiz paylaşanları öneri akışından (takip etmeyenlere gösterim) çıkarıyor; tekrar edenlerde hesap düzeyinde. Etiket dağıtımı etkilemiyor. HeyGen avatar + AI ses bu kapsama girebilir. Karar Ata'da (eski kural: etiket kapalı). Karar gelene kadar yeni üretimde sor.
