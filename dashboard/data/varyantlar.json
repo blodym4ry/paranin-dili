@@ -1,0 +1,90 @@
+{
+ "2026-12-07-bitcoin-sifre-panigi": {
+  "baslik": "Bitcoin 3 günde %27 düştü: şifre paniği",
+  "tarih": "2026-12-07",
+  "varyantlar": {
+   "ana": {
+    "ad": "Ana video",
+    "saat": "7 Ara 19:45 · IG Reel + FB/TT/YT",
+    "kanca": "Bitcoin üç günde yüzde yirmi yedi düştü. Ve sebebi bir hack değil, bir şifre uyarısıydı.",
+    "sure": 58.8,
+    "fark": "Ana kurgu (panel + HEP VARIM + gerçek görsel)"
+   },
+   "deneme/btc_T1": {
+    "ad": "T1 · Kanca B (AKG)",
+    "saat": "8 Ara 21:45",
+    "kanca": "Amerikan istihbaratı bir uyarı yayınladı, Bitcoin üç günde yüzde yirmi yedi düştü. Ama asıl soru şu: Bitcoin'in şifresi gerçekten kırılabilir mi?",
+    "sure": 59.2,
+    "fark": "Yeni sesli kanca + üst başlık, d1 (sıcak ton, %6 zoom, %4 hız)",
+    "kapak": "btc_t1"
+   },
+   "deneme/btc_T2": {
+    "ad": "T2 · Soru kancası",
+    "saat": "9 Ara 22:45",
+    "kanca": "Bitcoin'in şifresi kırıldı mı? Üç günde yüzde yirmi yedi düşüşün gerçek sebebi bu.",
+    "sure": 54.9,
+    "fark": "Soru kancası (puan 83), d2 (soğuk ton, %8 zoom, %6 hız)",
+    "kapak": "btc_t2"
+   },
+   "deneme/btc_T3": {
+    "ad": "T3 · Dev rakam açılışı",
+    "saat": "10 Ara 21:45",
+    "kanca": "Yüzde yirmi yedi. Bitcoin'in üç günde kaybettiği bu. Sebebi bir hack değil, bir şifre uyarısı.",
+    "sure": 58.0,
+    "fark": "Ekranda dev -%27 ile açılış, d3",
+    "kapak": "btc_t3"
+   },
+   "deneme/btc_T4": {
+    "ad": "T4 · Kısa (23 sn)",
+    "saat": "11 Ara 21:45",
+    "kanca": "Bitcoin üç günde yüzde yirmi yedi düştü. Ve sebebi bir hack değil, bir şifre uyarısıydı.",
+    "sure": 22.7,
+    "fark": "Kanca + paylaşım hikâyesi + CTA, d2",
+    "kapak": "btc_t4"
+   },
+   "deneme/btc_T5": {
+    "ad": "T5 · Ters sıra",
+    "saat": "12 Ara 21:45",
+    "kanca": "Bitcoin'i kırk iki bin doların altına indiren şey, tek bir sosyal medya paylaşımıydı.",
+    "sure": 41.6,
+    "fark": "En şaşırtıcı bilgiyle açılış, NSA bölümü yok, d1",
+    "kapak": "btc_t5"
+   },
+   "deneme/btc_T6": {
+    "ad": "T6 · Cevapla açılış",
+    "saat": "13 Ara 21:45",
+    "kanca": "Peki Bitcoin'in şifresi kırıldı mı? Hayır.",
+    "sure": 52.0,
+    "fark": "Sonuçtan başlayan sıra, d3",
+    "kapak": "btc_t6"
+   },
+   "deneme/btc_T7": {
+    "ad": "T7 · Kişisel kanca",
+    "saat": "14 Ara 21:45",
+    "kanca": "Bitcoin'de üç günde yüzde yirmi yedi kaybettin. Bugün yüzde on geri geldi. Şimdi ne yapmalısın?",
+    "sure": 54.3,
+    "fark": "Kişisel 'sen' kancası, d2",
+    "kapak": "btc_t7"
+   }
+  }
+ },
+ "enerji-destegi-kis": {
+  "baslik": "Kış enerji desteği: elektrik ve doğalgazda hakkın var mı?",
+  "tarih": "2026-12-08",
+  "varyantlar": {
+   "aralik/2026-12-07": {
+    "ad": "Ana video",
+    "saat": "8 Ara 19:45 · IG Reel + FB/TT/YT (Bitcoin için 7 Ara'dan kaydırıldı)"
+   },
+   "aralik/2026-12-07_v2": {
+    "ad": "Deneme · 21:45 kanca",
+    "saat": "9 Ara 21:45",
+    "kanca": "Elektrik faturanın bir kısmını devlet ödüyor olabilir. Ama bir kayıt eksikse, o para yatmıyor."
+   },
+   "aralik/2026-12-07_hz": {
+    "ad": "Deneme · hızlı kurgu",
+    "saat": "10 Ara 22:45"
+   }
+  }
+ }
+}

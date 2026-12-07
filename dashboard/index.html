@@ -31,6 +31,9 @@ th{color:var(--mu);font-weight:500;background:var(--card)}td.n{text-align:right;
 .tri b{display:block;font-size:12px;margin-bottom:2px}
 .ins li{margin:6px 0}a{color:var(--blue);text-decoration:none}
 select.st{background:#0f1216;color:var(--tx);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:11px;padding:2px}
+.vrow{display:flex;flex-wrap:wrap;gap:12px;padding:6px 2px 10px}.vc{flex:0 0 210px;background:#0f1216;border:1px solid var(--line);border-radius:12px;padding:8px}
+.vc video{width:100%;aspect-ratio:9/16;border-radius:8px;background:#000;display:block}.vc .vt{font-weight:600;font-size:12.5px;margin-top:6px}.vc .vs{color:var(--mu);font-size:11.5px}
+.vc .vk{font-size:12px;margin-top:4px;color:var(--tx);opacity:.9}.vc.ana{border-color:var(--gold)}.vhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 @media(max-width:700px){.grid{grid-template-columns:1fr}.tri{grid-template-columns:1fr}main{padding:14px}}
 </style>
 </head>
@@ -43,13 +46,21 @@ select.st{background:#0f1216;color:var(--tx);border:1px solid var(--line);border
 const D=window.PD||{reels:[],rakip:[],plan:{gunler:[]}};
 const $=s=>document.querySelector(s), fmt=n=>(n||0).toLocaleString('tr-TR');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const TABS=[['plan','Haftalık Plan'],['deneme','Deneme Reels Paneli'],['gecmis','Geçmiş Reels · Viral Skor'],['rakip','Rakip Radarı'],['strateji','Strateji'],['ders','Öğrenilenler']];
-let cur=store.get('tab','plan');
+const TABS=[['videolar','Videolar · Tüm Varyantlar'],['plan','Haftalık Plan'],['deneme','Deneme Reels Paneli'],['gecmis','Geçmiş Reels · Viral Skor'],['rakip','Rakip Radarı'],['strateji','Strateji'],['ders','Öğrenilenler']];
+let cur=store.get('tab','videolar');
 function tabs(){$('#tabs').innerHTML=TABS.map(([k,t])=>`<button class="${k==cur?'on':''}" onclick="go('${k}')">${t}</button>`).join('');$('#meta').textContent='Veri: '+D.olusturma}
 function go(k){cur=k;store.set('tab',k);tabs();R[k]()}
 const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const durumChip=d=>`<span class="chip ${/taslak/.test(d)?'warn':/onay|hazır|zaman/.test(d)?'ok':'bad'}">${esc(d)}</span>`;
 const R={
+videolar(){const V=D.videolar||[];const q=store.get('vq','');
+$('#app').innerHTML=`<div class="filters"><input id="vq" placeholder="Video ara (bitcoin, emekli…)" value="${esc(q)}" style="min-width:260px"><span class="chip">${V.length} video · ${V.reduce((a,v)=>a+v.varyantlar.length,0)} dosya</span><span class="chip">Videolar tıklayınca yüklenir (GitHub)</span></div><div id="vl"></div>`;
+const draw=()=>{const s=($('#vq').value||'').toLowerCase();store.set('vq',$('#vq').value);
+$('#vl').innerHTML=V.filter(v=>!s||(v.slug+' '+v.baslik).toLowerCase().includes(s)).slice(0,40).map(v=>`<div class="card" style="margin-bottom:14px"><div class="vhead"><div class="day">${v.tarih?v.tarih.slice(5).split('-').reverse().join('.'):'tarihsiz'}</div><h3>${esc(v.baslik)}</h3><span class="chip">${v.varyantlar.length} varyant</span><span class="chip">${esc(v.slug)}</span></div>
+<div class="vrow">${v.varyantlar.map(x=>`<div class="vc ${/^Ana/.test(x.ad)?'ana':''}"><video controls preload="none" playsinline ${x.kapak_url?`poster="${x.kapak_url}"`:''} src="${x.url}"></video>
+<div class="vt">${esc(x.ad)}</div>${x.saat?`<div class="vs">🕘 ${esc(x.saat)}</div>`:''}${x.sure?`<div class="vs">${x.sure} sn</div>`:''}${x.fark?`<div class="vs">${esc(x.fark)}</div>`:''}${x.kanca?`<div class="vk">“${esc(x.kanca)}”</div>`:''}<div class="vs"><a href="${x.url}" target="_blank">indir / aç</a></div></div>`).join('')}</div></div>`).join('');
+document.querySelectorAll('#vl video').forEach(el=>el.addEventListener('play',()=>document.querySelectorAll('#vl video').forEach(o=>{if(o!==el)o.pause()})));};
+$('#vq').oninput=draw;draw();},
 plan(){const p=D.plan;$('#app').innerHTML=`<div class="card" style="margin-bottom:14px"><div class="day">${esc(p.hafta)}</div><h3>${esc(p.durum)}</h3>
 <div class="lbl">Sistem kuralları</div><ul>${(p.kurallar||[]).map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>
 <div class="grid">${p.gunler.map(g=>`<div class="card"><div class="day">${g.gun} · ${g.tarih.slice(5).split('-').reverse().join('.')} · 19:45</div>
