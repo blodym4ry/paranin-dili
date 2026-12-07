@@ -6,6 +6,8 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 
 ## ÖNCELİK SIRASI (Ata 7 Ara 13:39 — kesin): 1) video kalitesi → 2) algoritmik izletme taktikleri (tutma, tekrar izleme, gönderme) → 3) her videonun ~20 deneme hali (trial reel) → 4) takipçi artışı → 5) DM otomasyonu. Sıradaki iş bir önceki oturmadan başlamaz.
 
+- **DENEME KAPASİTESİ (Ata 7 Ara 13:40: "daha çok takipçi/izlenme/etkileşim getirecekse yapalım" → karar Claude'da):** haftanın en güçlü 1–2 videosu 20 deneme, diğerleri 6–8. 20'nin ~6'sı yeni sesli kanca (HeyGen ~6 kredi/kanca), ~14'ü kredisiz kurgu farkı (ilk kare, uzunluk, sahne sırası, müzik, kapak, hız/renk; tools/deneme_kanca.py + deneme_donustur.py). Hesap toplamı: 1. hafta günde 2–3 deneme, 2. hafta 4, sonra en fazla 5. Aynı videonun iki versiyonu aynı gün yok. "Daha önce paylaştınız" uyarısı görülürse o tür değişikliği bırak.
+
 ## KALİTE STANDARDI — 6 Ara 2026 araştırması (Ata: "çok izlenen, kaliteli videolar; yanlış bir şey yapmayalım")
 - **Instagram neye bakıyor (Mosseri, 2026):** 1) izlenme süresi / tamamlama, 2) erişim başına gönderme (DM), 3) erişim başına beğeni. Gönderme, beğeniden kat kat ağır. Her senaryoda "bunu kime gönderirim" anı olmalı.
 - **YAPAY ZEKÂ ETİKETİ RİSKİ (2 Ara 2026):** Instagram, gerçek sanılabilecek AI içeriği etiketsiz paylaşanları öneri akışından (takip etmeyenlere gösterim) çıkarıyor; tekrar edenlerde hesap düzeyinde. Etiket dağıtımı etkilemiyor. HeyGen avatar + AI ses bu kapsama girebilir. Karar Ata'da (eski kural: etiket kapalı). Karar gelene kadar yeni üretimde sor.
