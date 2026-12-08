@@ -1,6 +1,6 @@
 {
  "hafta": "9–22 Aralık 2026 · her gün ana video (IG deneme olarak) + 4 deneme, farklı kanca + farklı stil",
- "durum": "2 günde 1 ana video (Ata, 8 Ara 17:05). IG deneme: 24 saatte en fazla 5, sabit saatler 18:45–22:45.",
+ "durum": "2 günde 1 ana video (Ata, 8 Ara 17:05). IG deneme: 24 saatte en fazla 5, sabit saatler 18:45–22:45. Her ana videoya en az 5 deneme (Ata 8 Ara 18:02).",
  "kurallar": [
   "Konu kapısı (Ata 6 Ara: '1000–3000 izlenen video yapmayacağız'): konu ancak şu üçü birden varsa girer: (1) izleyicinin cebine/haklarına doğrudan dokunuyor, (2) son 30 günde aynı konuda en az bir Türkçe Short/Reel 10 bin+ izlenmiş ya da rakipte 3x+ çarpan, (3) bizim açımız rakiplerden farklı (doymuş konuda aynı başlığı tekrar etmek yok).",
   "Kanca puanı: tools/hookscore_tr.py ile en az 75 (STRONG). Altındaki kanca kullanılmaz.",

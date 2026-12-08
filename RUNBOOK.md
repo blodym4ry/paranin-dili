@@ -359,3 +359,4 @@ Kaynak: @abdulkadrgenc'in 8 videosu (2 videonun tam metni + kareler, 3 videonun 
 - Kopya sayılmamak için: aynı konudan aynı gün mümkünse en fazla 2–3 deneme, benzer kancalar farklı günlere, aralarında ≥24 saat tercih edilir. İlk 7 sn görüntü + ses tamamen farklı; gövde de farklı (başka stil render, başka kurgu/süre, başka müzik). Sadece üst yazı/kanca metni değişen versiyon ATILMAZ.
 - Eski reeli aynen deneme olarak tekrar atma.
 - Takvim kontrolü: her planlamadan önce getScheduledPosts ile 24 saatlik pencerede TRIAL_REEL sayısını say (draft hariç).
+- **Varyasyon sayısı (Ata 8 Ara 18:02):** 14 Ara'dan itibaren her ana videoya EN AZ 5 deneme (ana + ≥5 = ≥6 IG deneme / konu, 2 güne yayılır, günde ≤3 aynı konu). Her deneme farklı kanca + farklı kesim/süre + farklı stil (kısa kesim, yüzle açılış, gerçek B-roll + üst başlık, haber, sinema/neon UI). 24 saatte toplam 5 limiti geçilmez.
