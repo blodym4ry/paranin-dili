@@ -46,6 +46,6 @@ else:
     fc += [f"[v2][hero]overlay=210:510:enable='{en(hero)}'[v3]", f"[v3][5:v]overlay=202:502:enable='{en(hero)}'[v]"]
 cmd = ['ffmpeg', '-loglevel', 'error', '-y', '-i', fv, '-i', av, '-loop', '1', '-i', f'{T}/pipmask.png', '-loop', '1', '-i', f'{T}/pipring.png',
        '-loop', '1', '-i', f'{T}/heromask.png', '-loop', '1', '-i', f'{T}/heroframe.png', '-filter_complex', ';'.join(fc),
-       '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-profile:v', 'high', '-preset', 'medium', '-b:v', '9M', '-maxrate', '14M', '-bufsize', '18M',
+       '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-profile:v', 'high', '-preset', 'medium', '-b:v', '7.5M', '-maxrate', '10M', '-bufsize', '18M',
        '-g', '15', '-bf', '2', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'copy', '-shortest', '-movflags', '+faststart', out]
 subprocess.run(cmd, check=True); print('ok', out)
