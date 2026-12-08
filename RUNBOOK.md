@@ -361,3 +361,9 @@ Kaynak: @abdulkadrgenc'in 8 videosu (2 videonun tam metni + kareler, 3 videonun 
 - Takvim kontrolü: her planlamadan önce getScheduledPosts ile 24 saatlik pencerede TRIAL_REEL sayısını say (draft hariç).
 - **Varyasyon sayısı (Ata 8 Ara 18:02):** 14 Ara'dan itibaren her ana videoya EN AZ 5 deneme (ana + ≥5 = ≥6 IG deneme / konu, 2 güne yayılır, günde ≤3 aynı konu). Her deneme farklı kanca + farklı kesim/süre + farklı stil (kısa kesim, yüzle açılış, gerçek B-roll + üst başlık, haber, sinema/neon UI). 24 saatte toplam 5 limiti geçilmez.
 - **STİL ÇEŞİTLİLİĞİ (Ata 8 Ara 19:44, "bu varyasyonların hepsi aynı animasyon stili"):** Renk filtresi/kesim/müzik farkı STİL DEĞİLDİR. Her konunun 6 versiyonu 6 AYRI görsel dilde: 1) FV çizgi animasyon (ana) 2) Neon arayüz simülasyonu (telefon/banka ekranı, glow) 3) Gerçek görüntü + üst başlık (Pexels foto/B-roll tam ekran) 4) Konuşan kafa (avatar tam ekran + dev rakam + kelime altyazı) 5) Haber (son dakika bandı, manşet kartı, resmi tablo) 6) Açık zemin / beyaz tahta. Şablonlar tek kez kurulur, her konuda tekrar kullanılır.
+- **SİNEMATİK KURGU (Ata 8 Ara 19:48):**
+  - Kanca çok kaliteli olmalı (hookscore ≥75 hedef; merak boşluğu + izleyicinin kendi parası/pozisyonu).
+  - Kancadan sonra 1–2 sn NEFES: ses susar, düşük drone/riser + yavaş kamera itmesi / karartma / tek dev kelime. Sonra video EN CAN ALICI yerden devam eder (kronolojik giriş yok, en çarpıcı rakam/sahne ile).
+  - Hafif sinematik hava: yavaş kamera hareketleri, derinlik bulanıklığı, film grain + vinyet, ışık süpürmesi, bas vuruşlu ses tasarımı.
+  - TEMPO: yazılar/animasyonlar okunabilir hızda. Her rakam/kart ekranda en az ~1,5 sn kalır; aynı anda tek yeni öğe; sayaçlar ≥0,8 sn; altyazı bloğu cümle bitmeden kaybolmaz.
+  - Ses: klon düz okuyor → HeyGen pitchVariance (tonlama) + [pause] denemesi; Ata'nın seçtiği ayar kullanılır.
