@@ -23,6 +23,8 @@ EMO = [  # (kök listesi, emoji)
     (('saat', 'dakika', 'zaman'), '⏱️'), (('devlet',), '🏛️'), (('market',), '🛒'), (('kredi', 'borç'), '🧨'),
 ]
 POS = [(140, 300), (640, 300), (140, 1180), (640, 1180)]   # sol-üst, sağ-üst (sağ 230px boş), sol-alt, sağ-alt — güvenli alan
+SAFE = os.environ.get('HIZLI_SAFE') == '1'   # HEP VARIM avatarlı videolar: sol-alt PIP'e, alt altyazıya emoji yok
+if SAFE: POS = []   # FV altyazısı üstte, çizimler ortada, PIP sol altta: emojiye güvenli boş yer yok
 
 
 def sh(c): subprocess.run(c, check=True)
@@ -160,6 +162,13 @@ def main(src, out, seed=7, baslik=None, stil='meme'):
         a, b = max(0, s - PAD), min(D, e + PAD)
         if iv and a - iv[-1][1] < GAP: iv[-1][1] = max(iv[-1][1], b)
         else: iv.append([a, b])
+    # HIZLI_NOCUT="a-b,c-d": bu aralıklardaki sessizlikler kesilmez (ör. karakter ekranda ≥3 sn kalsın)
+    for nc in filter(None, os.environ.get('HIZLI_NOCUT', '').split(',')):
+        na, nb = map(float, nc.split('-')); mm = []
+        for a, b in iv:
+            if mm and a < nb and mm[-1][1] > na: mm[-1][1] = max(mm[-1][1], b)
+            else: mm.append([a, b])
+        iv = mm
     iv[0][0] = 0.0                       # ilk kare (FULLOPEN / kanca) korunur
     iv[-1][1] = D                        # son (CTA kartı) korunur
     # çok kısa parçaları komşuya kat
@@ -188,7 +197,7 @@ def main(src, out, seed=7, baslik=None, stil='meme'):
             if len(txt) > 9: continue
             p = os.path.join(tmp, f'r{len(pops)}'); rakam_seq(txt, p)
             pops.append((ns, p, (160, 1080))); last = ns; continue
-        if not ST['emoji']: continue
+        if not ST['emoji'] or not POS: continue
         if ns is None or ns - last < 2.6 or ns < (2.6 if baslik else 1.6) or ns > total - 1.5: continue
         ch = None
         if w.endswith('?'): ch = '🤔'
@@ -201,6 +210,7 @@ def main(src, out, seed=7, baslik=None, stil='meme'):
         pops.append((ns, p, POS[pi % len(POS)])); pi += 1; last = ns
     # 4) parçaları tek tek kodla (aynı girdiyi 50 kez trim etmek RAM'i patlatıyor) → concat
     Z = [1.0, 1.07, 1.04, 1.10]
+    if SAFE: Z = [1.0, 1.05, 1.03, 1.06]   # PIP halkası + altyazı güvenli alanda kalsın
     segs = []
     def enc(t0, t1, zz, fin, fout, flash=False):
         w = int(1080 * zz) // 2 * 2; h = int(1920 * zz) // 2 * 2

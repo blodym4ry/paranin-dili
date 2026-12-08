@@ -11,6 +11,8 @@ Profiller (hepsi yeniden kodlar, metadata'yı siler, ilk kareyi değiştirir):
   d3  kısa versiyon: --kes ile parça seç (örn. 0-8.5,21-34) + %5 yakınlaştırma + %3 hız
 Ayna (hflip) YOK: ekrandaki Türkçe yazı ters döner.
 Kural: yeni kanca sesi / yeni ilk 3 sn / yeni müzik bu araçtan ÖNCE kurguda yapılır; bu araç son katmandır."""
+import sys
+sys.exit('deneme_donustur.py YASAK (Ata 8 Ara): konuşma hızını değiştiriyor. tools/deneme_kurgu.py veya tools/hizli.py kullan.')
 import argparse, subprocess, tempfile, os, json
 
 P = {

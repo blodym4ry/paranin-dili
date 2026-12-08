@@ -118,7 +118,7 @@ for base, vs in vids.items():
         if cv and cv in covers: v['kapak_url'] = RAW + 'public/covers/' + cv + '.jpg'
         v.setdefault('ad', v.get('tur', ''))
     vs.sort(key=lambda v: (0 if v['ad'].startswith('Ana') else 1, v['yol']))
-    videolar.append({'slug': base, 'baslik': m.get('baslik') or baslik(base), 'tarih': m.get('tarih') or (dm.group(1) if dm else tarihler.get(base, '')), 'varyantlar': vs})
+    videolar.append({'slug': base, 'analiz': m.get('analiz', ''), 'baslik': m.get('baslik') or baslik(base), 'tarih': m.get('tarih') or (dm.group(1) if dm else tarihler.get(base, '')), 'varyantlar': vs})
 videolar.sort(key=lambda x: x['tarih'] or '0', reverse=True)
 out['videolar'] = videolar
 

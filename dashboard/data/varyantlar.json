@@ -106,7 +106,8 @@
     "fark": "Keyframes animasyonu + avatar hep ekranda (sol alt yuvarlak + 5 vurguda altın çerçeveli kart), ses ham hız 1.0. Dev fiyat sayacı ekranı dolduruyor",
     "kapak": "btc_fv"
    }
-  }
+  },
+  "analiz": "ANALİZ (8 Ara, ilk 17 saat, Instagram): 1.709 izlenme · 1.364 erişim · ilk 3 sn'de kaydırma %62 (son 3 haftanın en kötüsü) · ortalama izlenme 9,7 sn / 58,8 sn · 0 paylaşım · 1 kayıt.\nKarşılaştırma: Emekli promosyonu 181.921 izlenme (kaydırma %42, ort. 22,9 sn, 211 paylaşım); hesabın olağan seviyesi 1,5–3 bin.\n\nNeden yürümedi:\n1) Kanca: %62 kaydırma, sorunun ilk 3 saniyede olduğunu gösteriyor. \"Bitcoin 3 günde %27 düştü\" bir haber başlığı; kripto izleyicisi bunu zaten 3 gün önce görmüştü. İçinde merak boşluğu ve \"bu beni nasıl etkiler\" yok.\n2) Kitle uyumu: Hesabı büyüten konular ev bütçesi ve haklar (emekli promosyonu, doğalgaz, zam). Kripto bu kitlede zayıf: önceki karne videosunda da Bitcoin satırı ilgi görmedi.\n3) Paylaşım nedeni yok: \"Bitcoin düşünce panikleyen arkadaşına gönder\" zayıf; izleyiciye götürebileceği bir fayda (para, hak, uyarı) vermiyor. 0 paylaşım bunu doğruluyor.\n4) Karmaşık anlatım: NSA notu, OpenAI söylentisi ve kaldıraç zinciri 58 saniyede üç ayrı fikir. Ortalama izleme 9,7 sn, yani izleyici ilk fikirde kopuyor.\n5) Zamanlama: Düşüş 4–5 Aralık'ta, video 7 Aralık'ta çıktı; konu soğumuştu.\n6) Deneme yok: Aynı akşam hiçbir deneme versiyonu yayınlanmadı. 7 farklı kanca hazırdı ama günde birer tane olacak şekilde 8–14 Aralık'a dağıtılmıştı. Hangi kancanın işe yaradığını hemen öğrenemedik ve konu soğurken bekledik.\n\nDers: Kripto konusu ancak ev bütçesine bağlanırsa çalışır (ör. \"Bitcoin'deki birikimin…\"). Haberi değil sonucu kancaya koy. Denemeler ana videoyla aynı akşam, toplu yayınlanır."
  },
  "enerji-destegi-kis": {
   "baslik": "Kış enerji desteği: elektrik ve doğalgazda hakkın var mı?",
@@ -135,42 +136,51 @@
     "ad": "Ana video · H1",
     "saat": "8 Ara 19:45 · IG Reel + FB/TT/YT",
     "kanca": "Bir yapay zekâyı internete bağlı olmayan bir bilgisayara kilitlediler. Araştırmacı parkta sandviç yerken telefonuna bir mail düştü…",
-    "sure": 80.8,
-    "fark": "v3: gerilim senaryosu (Amazon bekçiyi kandırdı, 27 yıllık açık, 10.000+, kuantum saldırısı → NSA → Bitcoin -%27), müzik+efekt, sarsıntı/flaş, avatar yuvarlak + 5 konuşma anında kart (arkada animasyon yok). Açılış: bilgisayar, fişi çekilir",
+    "sure": 81.2,
+    "fark": "v4: gerilim senaryosu, Amazon doğru telaffuz, Mythos ekranda ~4,6 sn, üst üste binme düzeltildi, sayaçlar 5.000.000 / 10.000+ tam. Açılış: bilgisayar, fişi çekilir · müzik onaylı 1 · avatar yuvarlak + 4 konuşma kartı",
     "kapak": "2026-12-08-mythos-kafes"
    },
-   "deneme/myth_FV_H2": {
-    "ad": "Deneme · H2",
-    "saat": "9 Ara 21:45",
+   "deneme/myth4_T1": {
+    "ad": "T1 · Kafes açılışı",
+    "saat": "8 Ara 20:30",
     "kanca": "Bir yapay zekâyı internete bağlı olmayan bir bilgisayara kilitlediler. Araştırmacı parkta sandviç yerken telefonuna bir mail düştü…",
-    "sure": 80.8,
-    "fark": "v3: gerilim senaryosu (Amazon bekçiyi kandırdı, 27 yıllık açık, 10.000+, kuantum saldırısı → NSA → Bitcoin -%27), müzik+efekt, sarsıntı/flaş, avatar yuvarlak + 5 konuşma anında kart (arkada animasyon yok). Açılış: kafesteki karakter",
+    "sure": 81.2,
+    "fark": "Açılış: kafesteki karakter · müzik onaylı 3 (ana: onaylı 1)",
     "kapak": "myth_t4"
    },
-   "deneme/myth_FV_H3": {
-    "ad": "Deneme · H3",
-    "saat": "10 Ara 23:15",
+   "deneme/myth4_T2": {
+    "ad": "T2 · Kilit ekranı + kısa",
+    "saat": "8 Ara 21:15",
     "kanca": "Bir yapay zekâyı internete bağlı olmayan bir bilgisayara kilitlediler. Araştırmacı parkta sandviç yerken telefonuna bir mail düştü…",
-    "sure": 80.8,
-    "fark": "v3: gerilim senaryosu (Amazon bekçiyi kandırdı, 27 yıllık açık, 10.000+, kuantum saldırısı → NSA → Bitcoin -%27), müzik+efekt, sarsıntı/flaş, avatar yuvarlak + 5 konuşma anında kart (arkada animasyon yok). Açılış: kilit ekranında gizli bildirim",
-    "kapak": "myth_t3"
+    "sure": 70.2,
+    "fark": "Açılış: telefon kilit ekranı bildirimi · 70 sn kısa kurgu (5 milyon/16 yıl ve Apple/JPMorgan cümleleri çıkarıldı) · müzik onaylı 1",
+    "kapak": "myth_t5"
    },
-   "deneme/myth_FV_H4": {
-    "ad": "Deneme · H4",
-    "saat": "11 Ara 23:15",
+   "deneme/myth4_T3": {
+    "ad": "T3 · Yüzle açılış",
+    "saat": "8 Ara 22:00",
     "kanca": "Bir yapay zekâyı internete bağlı olmayan bir bilgisayara kilitlediler. Araştırmacı parkta sandviç yerken telefonuna bir mail düştü…",
-    "sure": 80.8,
-    "fark": "v3: gerilim senaryosu (Amazon bekçiyi kandırdı, 27 yıllık açık, 10.000+, kuantum saldırısı → NSA → Bitcoin -%27), müzik+efekt, sarsıntı/flaş, avatar yuvarlak + 5 konuşma anında kart (arkada animasyon yok). Açılış: izometrik kutu, kırmızı nabız",
-    "kapak": "myth_t2"
+    "sure": 81.2,
+    "fark": "İlk 1,2 sn Ata tam ekran konuşuyor, sonra izometrik kutu açılışı · müzik onaylı 3",
+    "kapak": "myth_t6"
    },
-   "deneme/myth_FV_H5": {
-    "ad": "Deneme · H5",
-    "saat": "12 Ara 22:45",
+   "deneme/myth4_T4": {
+    "ad": "T4 · Meme kurgu (kesme+zoom)",
+    "saat": "8 Ara 22:45",
     "kanca": "Bir yapay zekâyı internete bağlı olmayan bir bilgisayara kilitlediler. Araştırmacı parkta sandviç yerken telefonuna bir mail düştü…",
-    "sure": 80.8,
-    "fark": "v3: gerilim senaryosu (Amazon bekçiyi kandırdı, 27 yıllık açık, 10.000+, kuantum saldırısı → NSA → Bitcoin -%27), müzik+efekt, sarsıntı/flaş, avatar yuvarlak + 5 konuşma anında kart (arkada animasyon yok). Açılış: 244 sayfalık rapor",
-    "kapak": "myth_t1"
+    "sure": 67.0,
+    "fark": "Kasım'ın en iyi tutan stili: sessizlikler kesilir, her kesimde zoom vuruşu; açılış 244 sayfalık rapor; kısa kurgu; müzik onaylı 3",
+    "kapak": "myth_t7"
+   },
+   "deneme/myth4_T5": {
+    "ad": "T5 · Haber kurgu (flaş)",
+    "saat": "8 Ara 23:30",
+    "kanca": "Bir yapay zekâyı internete bağlı olmayan bir bilgisayara kilitlediler. Araştırmacı parkta sandviç yerken telefonuna bir mail düştü…",
+    "sure": 67.1,
+    "fark": "Haber stili: kesme + zoom + beyaz flaş + kontrast; yüzle açılış (1,2 sn) + bilgisayar; kısa kurgu; müzik onaylı 1",
+    "kapak": "myth_t8"
    }
-  }
+  },
+  "analiz": "Deneme stratejisi değişti (8 Ara): denemeler artık ana videoyla AYNI AKŞAM çıkıyor (20:30–23:30, ~45 dk arayla). Eskiden 1 deneme/gün 5–7 güne yayılıyordu; konu bayatladıktan sonra ölçülen deneme kancayı değil gündemi ölçüyordu. Her deneme ana videodan en az iki eksende farklı (açılış, müzik, uzunluk, kurgu stili), ses hızı hiçbirinde değişmedi. 24 saat sonra 3 sn tutma + ortalama izlenme + gönderme/erişim ile kazanan seçilecek."
  }
 }
