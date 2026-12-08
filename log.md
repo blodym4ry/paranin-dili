@@ -79,3 +79,4 @@
 
 - 2026-12-08 17:20: Deneme limiti araştırıldı (resmi limit yok, pratik ~5/gün, kopya kısıtlaması var). Kural: max 3 deneme/24s, aynı konu max 2/gün. Mythos 20:30→9 Ara 20:00, 22:00→11 Ara 22:00; enerji 20:30→11 Ara 20:15.
 - 2026-12-08 17:22: Ata limiti 5/24s yaptı. Eldeki tüm varyasyonlar açıldı (BTC şifre 6 draft dahil). IG deneme: 8 Ara 5, 9 Ara 5, 10 Ara 3, 11 Ara 2. Saatler 18:45–22:45 sabit.
+- 2026-12-08 17:30: BTC şifre denemeleri (hızlandırılmış ses) tekrar TASLAK (459394842/860/877/892/914/932). IG deneme: 8 Ara 3, 9 Ara 3, 10 Ara 2, 11 Ara 1.
