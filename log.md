@@ -86,3 +86,4 @@
 - 2026-12-08 19:45: Ata: varyasyonlar aynı stil → 6 ayrı stil kuralı. Ev T2–T5 yeni stillerle yeniden yapılacak, asgari denemeleri de.
 - 2026-12-08 19:50: Ata: sinematik hava, kancadan sonra 1–2 sn sessizlik, yavaş tempo, daha az düz ses. 3 ses örneği gönderildi (A şu an, B pitchVariance 1.4, C 1.7+[pause]).
 - 2026-12-08 19:52: Ses standardı: pitchVariance 1.7 + duraklara +0,50 sn.
+- 2026-12-08 21:55: Ata onayı: günde 6 deneme ile limit testi.
