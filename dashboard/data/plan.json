@@ -1,6 +1,6 @@
 {
- "hafta": "8–14 Aralık 2026 · haftada 4 video (Pzt/Çar/Cum/Paz 19:45)",
- "durum": "Kancalar Claude onaylı (6 Ara). Senaryolar taslak; HeyGen planı bekleniyor. AI etiketi YOK.",
+ "hafta": "9–22 Aralık 2026 · her gün ana video (IG deneme olarak) + 4 deneme, farklı kanca + farklı stil",
+ "durum": "2 günde 1 ana video (Ata, 8 Ara 17:05). IG deneme: 24 saatte en fazla 5, sabit saatler 18:45–22:45.",
  "kurallar": [
   "Konu kapısı (Ata 6 Ara: '1000–3000 izlenen video yapmayacağız'): konu ancak şu üçü birden varsa girer: (1) izleyicinin cebine/haklarına doğrudan dokunuyor, (2) son 30 günde aynı konuda en az bir Türkçe Short/Reel 10 bin+ izlenmiş ya da rakipte 3x+ çarpan, (3) bizim açımız rakiplerden farklı (doymuş konuda aynı başlığı tekrar etmek yok).",
   "Kanca puanı: tools/hookscore_tr.py ile en az 75 (STRONG). Altındaki kanca kullanılmaz.",
@@ -63,167 +63,138 @@
  "ayna_notu": "Kurallar (araştırma 6 Ara): günde EN FAZLA 5 deneme (çoğu hesapta sınır ~5; aşılırsa deneme özelliği 30 güne kadar kapanabiliyor). Aynı videonun iki versiyonu aynı gün art arda verilmez; haftada 4 video × 8 deneme = 32 deneme, günde 4–5'e yayılır. Sadece yazı/altyazı değiştirmek kopya sayılıyor: her denemede ses (kanca) + ilk 3 sn görüntü + uzunluk/sıra'dan en az ikisi değişir, üstüne tools/deneme_donustur.py. Ayna kullanılmıyor (Türkçe yazı ters döner).",
  "gunler": [
   {
-   "tarih": "2026-12-07",
-   "gun": "Pazartesi",
-   "slug": "2026-12-08-bitcoin-nsa-uyarisi",
-   "konu": "Amerikan istihbaratı tek bir uyarı yaptı, Bitcoin bir günde %10 düştü",
-   "neden": "Bitcoin'i düşüren şey bu kez fiyat değil 'şifre korkusu' (NSA 2 Ara uyarısı). Türkçe Short'larda en çok izlenen açı tam bu: 'korkulan şey fiyat değil, kilit' 42 bin, 'siber güvenlik korkusu' 25 bin, 'CEO'nun gizli brifing mesajı' 21 bin (2–3 günde). Kişisel kayıp hikâyesi 'Bitcoin'de o parayı kaybettim' 15 bin.",
-   "kanit": "YouTube Shorts (son 3 gün): 42 bin / 25 bin / 21 bin / 15 bin. Kendi geçmişimiz: Binance hack 19.264 izlenme, 57 sn ortalama izlenme (kanalın en uzun izlenen videosu). Kategori: kripto = kanalın çekirdeği.",
-   "stil": "Haber manşet + 'gizli belge' estetiği: NSA uyarısı ekran görüntüsü, kırmızı çöküş grafiği, kilit/anahtar görseli. Avatar: giriş 2 cümle + kapanış.",
-   "kanca_puani": 83,
-   "kancalar": [
-    "Amerikan istihbaratı tek bir uyarı yaptı, Bitcoin bir günde yüzde on düştü.",
-    "Bitcoin'i bir haftada yüzde on altı düşüren şey fiyat değil, bir şifre uyarısıydı.",
-    "Bitcoin'i zirvede alan biri, bugün parasının yüzde elli sekizini kaybetti."
-   ],
-   "senaryo": "Bitcoin üç günde yüzde yirmi yedi düştü. Ve sebebi bir hack değil, bir şifre uyarısıydı.\nBugün yüzde on geri döndü. Peki tehlike geçti mi? Sırayla anlatayım.\nİki Aralık'ta Amerikan Ulusal Güvenlik Ajansı, devlet şifrelerini kuantuma dayanıklı hale getirmeyi hızlandırın dedi. Piyasa o gün kıpırdamadı bile.\nAsıl çöküşü bir paylaşım başlattı. OpenAI'ın şifreleri kırabilecek bir buluşu istihbarata bildirdiği iddia edildi. Dört saatte Bitcoin kırk iki bin doların altına indi. Ertesi sabah OpenAI iddiayı yalanladı.\nPeki Bitcoin'in şifresi kırıldı mı? Hayır. Bitcoin geliştiricileri, somut bir saldırı görmediklerini açıkladı.\nAsıl önemlisi şu. Düşüşü bu kadar sert yapan korku değil, kaldıraçtı. Borçla açılan pozisyonlar zorla kapatıldı, her kapanış fiyatı daha da aşağı itti.\nElinde kripto varsa kendine sor. Kaldıraç kullanıyor muyum? Bu paraya bir yıl içinde ihtiyacım var mı?\nBunu, Bitcoin düşünce panikleyen arkadaşına gönder. Çünkü bir sonraki düşüş de bir paylaşımla başlayabilir.\n",
-   "telaffuz": [
-    "NSA söylenmiyor: 'Amerikan Ulusal Güvenlik Ajansı'",
-    "kuantum: yazıldığı gibi",
-    "kaldıraç: yazıldığı gibi"
-   ],
-   "kaynaklar": [
-    "Cryptonews 2 Ara 2026: NSA, CISA ve ONCD kuantum sonrası şifrelemeye hızlı geçiş çağrısı",
-    "StablecoinInsider: 3 Ara günlük -%10,4 (58.857 → 52.753 $), Şubat'tan beri en büyük günlük düşüş; kapanış zirvenin (126.296 $) %58,2 altında",
-    "Blockonomi: Bitcoin'e karşı pratik bir kuantum saldırısı gösterilmedi",
-    "Mynet 4 Ara: 49.308 $ dip, 1 mr $+ tasfiye",
-    "MKK (Webrazzi Tem 2026): ~3,2 mn aktif bakiyeli yatırımcı"
-   ],
-   "deneme_kancalari": [
-    "Amerikan istihbaratı bir uyarı yayınladı, Bitcoin bir günde yüzde on düştü. Ama asıl soru şu: kuantum bilgisayar Bitcoin’i gerçekten kırabilir mi?",
-    "Bitcoin'i bir haftada yüzde on altı düşüren şey fiyat değil, bir şifre uyarısıydı.",
-    "Bitcoin'i zirvede alan biri, bugün parasının yüzde elli sekizini kaybetti."
-   ],
-   "durum": "ZAMANLANDI: ana 7 Ara 19:45 (IG+FB/TT/YT); denemeler T1 8 Ara 21:45, T2 9 Ara 22:45, T3 10 Ara, T4 11 Ara, T5 12 Ara, T6 13 Ara, T7 14 Ara 21:45. Video: public/2026-12-07-bitcoin-sifre-panigi.mp4",
-   "akg_kanca": "Amerikan istihbaratı bir uyarı yayınladı, Bitcoin bir günde yüzde on düştü. Ama asıl soru şu: kuantum bilgisayar Bitcoin’i gerçekten kırabilir mi?",
-   "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
-  },
-  {
-   "tarih": "2026-12-10",
-   "gun": "Çarşamba",
-   "slug": "2026-12-10-asgari-ucret-zam-tuzagi",
-   "konu": "Asgari ücrete %30 zam gelse bile sadece geçen yılın kaybını geri alırsın",
-   "neden": "9 Ara'da komisyon toplandı; hafta boyu Türkiye'nin 1 numaralı para konusu. Talep çok yüksek ama 'kaç olacak' başlıkları doymuş — bizim açımız 'zam ≠ kazanç' hesabı + Ocak fiyat dalgası.",
-   "kanit": "YouTube Shorts: '2027 asgari ücret tahmini' 52 bin, Özgür Erdursun 18 bin, Fatih Erbakan 60 bin önerisi 10 bin. Instagram: Türk-İş toplantı videosu 1.102 yorum (4,3x). Kendi geçmişimiz: 12 Kas asgari ücret videosu 9.783 izlenme, ayın en çok paylaşılanı (62).",
-   "stil": "Kinetik rakamlar (siyah-altın imza stil): 28.075 → %25/%30/%35 sayaçları, sonra 'erime' animasyonu. Avatar giriş + kapanış.",
-   "kanca_puani": 78.7,
-   "kancalar": [
-    "Asgari ücrete yüzde otuz zam gelse bile, sen sadece geçen yılın kaybını geri alırsın.",
-    "Asgari ücretle çalışıyorsan, zam ne olursa olsun Ocak'ta kaybedeceğin parayı şimdiden söyleyebilirim.",
-    "Asgari ücrete yüzde otuz zam gelse, eline tam olarak kaç lira geçer?"
-   ],
-   "senaryo": "Asgari ücrete yüzde otuz zam gelse bile, sen sadece geçen yılın kaybını geri alırsın.\nKomisyon bu hafta toplandı ve yeni rakam yıl bitmeden açıklanacak. Sana şimdiden üç ihtimali ve asıl hesabı göstereceğim.\nBugün net asgari ücret yirmi sekiz bin yetmiş beş lira. Yüzde yirmi beş zam gelirse otuz beş bin doksan dört. Yüzde otuz gelirse otuz altı bin dört yüz doksan sekiz. Yüzde otuz beş gelirse otuz yedi bin dokuz yüz iki.\nPeki neden yüzde otuz yetmiyor?\nÇünkü geçen yıl zam yüzde yirmi yediydi, Kasım'da yıllık enflasyon yüzde otuzu geçti. Yüzde otuz zam, sadece aradaki farkı kapatır. Yeni yıla sıfırdan başlarsın.\nAsıl önemlisi şu: her Ocak fiyatlar da zamla aynı ayda artıyor. Geçen Ocak aylık enflasyon yüzde dört virgül seksen dörttü.\nZam açıklandığında rakama değil, Ocak'taki ilk market fişine bak.\nBunu, asgari ücretle çalışan arkadaşına gönder.",
-   "telaffuz": [
-    "virgül seksen dört"
-   ],
-   "kaynaklar": [
-    "Diken/Hisse.net: komisyon ilk toplantı 9 Ara 2026, 4 toplantı, karar 31 Aralık'a kadar",
-    "Diken: net asgari ücret 28.075,50 TL",
-    "Para Ajansı: 2026 zammı %27",
-    "Timeturk 3 Ara 2026: Kasım yıllık TÜFE %30,08",
-    "TÜİK Ocak 2026 aylık TÜFE %4,84",
-    "Hesap: 28.075,5 × 1,25 / 1,30 / 1,35",
-    "ÜRETİM GÜNÜ: 9 Ara toplantısından çıkan haber (Türk-İş katıldı mı, takvim) ilk cümleye eklenebilir"
-   ],
-   "deneme_kancalari": [
-    "Asgari ücrete bu yıl yüzde yirmi yedi zam geldi, fiyatlar yüzde otuz arttı. Yani zam aldın ama fakirleştin. Neden hep böyle oluyor?",
-    "Asgari ücretle çalışıyorsan, zam ne olursa olsun Ocak'ta kaybedeceğin parayı şimdiden söyleyebilirim.",
-    "Asgari ücrete yüzde otuz zam gelse, eline tam olarak kaç lira geçer?"
-   ],
-   "durum": "senaryo taslak",
-   "akg_kanca": "Asgari ücrete bu yıl yüzde yirmi yedi zam geldi, fiyatlar yüzde otuz arttı. Yani zam aldın ama fakirleştin. Neden hep böyle oluyor?",
-   "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
-  },
-  {
    "tarih": "2026-12-12",
-   "gun": "Cuma",
-   "slug": "2026-12-12-bir-yil-dolmadan-isten-cikarilirsan",
-   "konu": "Bir yılın dolmadan işten çıkarıldıysan tazminatın yok sanıyorsun: iki para var",
-   "neden": "İşçi hakları Short'ları şu an patlıyor: '1 Yılı Dolmadan Çıkarılan İşçinin Hakkı' 1 günde 142 bin. Rakipte 'işten çıkarma dalgası' 3,7x. Herkesin işi var, herkes paylaşır.",
-   "kanit": "YouTube Shorts: 142 bin (1 gün), 'Kıdem tazminatında bilinmeyen hak' 5,6 bin. Instagram: @economicontr işten çıkarma dalgası 5.035 beğeni (3,7x).",
-   "stil": "Panel/koyu tema, 3 'para kartı': kıdem (kilitli), ihbar (açılıyor), işsizlik maaşı (açılıyor). Takvim şeridi: 6 ay / 1,5 yıl / 3 yıl.",
-   "kanca_puani": 76.4,
-   "kancalar": [
-    "Bir yılın dolmadan işten çıkarıldıysan, tazminatın yok sanıyorsun. Yanılıyorsun.",
-    "İşten çıkarılırsan, patronun söylemediği üç para var.",
-    "İşe girişinin üzerinden bir yıl geçmeden çıkarıldın mı? Bu iki parayı iste."
-   ],
-   "senaryo": "Bir yılın dolmadan işten çıkarıldıysan, tazminatın yok sanıyorsun. Yanılıyorsun.\nEvet, kıdem tazminatı için en az bir yıl çalışmış olman gerekiyor. Ama masada iki para daha var ve bunları senin istemen gerekiyor.\nBirincisi ihbar. İşveren seni önceden haber vermeden çıkarırsa, haber vermesi gereken sürenin maaşını öder. Altı aydan az çalıştıysan iki hafta, bir buçuk yıla kadar dört hafta.\nPeki ikinci para?\nİşsizlik maaşı. Bu iş yerinde kaç ay çalıştığına bakılmaz. Son üç yılda toplam altı yüz gün primin varsa ve son dört ay kesintisiz çalıştıysan alırsın. Bu yıl en az on üç bin yüz on bir, en fazla yirmi altı bin iki yüz yirmi üç lira, altı aydan on aya kadar.\nAsıl önemlisi şu: işten çıkış kodun. İstifa gibi gösterilirsen işsizlik maaşı yanar.\nÇıkış belgeni imzalamadan önce e-Devlet'te işten ayrılış nedenine bak.\nBunu, işten çıkarılma korkusu yaşayan arkadaşına gönder.",
-   "telaffuz": [
-    "e-Devlet: 'e devlet'",
-    "İŞKUR geçmiyor"
-   ],
-   "kaynaklar": [
-    "Eleman.net: kıdem için aynı işverende en az 1 yıl",
-    "4857 sayılı İş Kanunu md. 17: bildirim süreleri (0–6 ay 2 hafta, 6 ay–1,5 yıl 4 hafta, 1,5–3 yıl 6 hafta, 3 yıl+ 8 hafta)",
-    "Ekonomi Gazetesi / Milli Gazete: 2026 işsizlik ödeneği net 13.111,72 – 26.223,44 TL",
-    "CNN Türk / SecretCV: son 3 yılda 600 gün prim şartı; istifa edenler alamaz",
-    "Ensonhaber: 600 gün 6 ay, 900 gün 8 ay, 1080 gün 10 ay",
-    "ÜRETİM GÜNÜ: 'son 120 gün kesintisiz' şartını İŞKUR sayfasından teyit et; çıkış kodu ifadesini avukat diliyle sadeleştir. Hukuki tavsiye değildir notu."
-   ],
-   "deneme_kancalari": [
-    "Patronun seni bir yıl dolmadan çıkardı, \"hiçbir hakkın yok\" dedi. Yanlış. Masada iki para var.",
-    "İşten çıkarılırsan, patronun söylemediği üç para var.",
-    "İşe girişinin üzerinden bir yıl geçmeden çıkarıldın mı? Bu iki parayı iste."
-   ],
-   "durum": "senaryo taslak",
-   "akg_kanca": "Patronun seni bir yıl dolmadan çıkardı, \"hiçbir hakkın yok\" dedi. Yanlış. Masada iki para var.",
-   "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
+   "gun": "Cumartesi",
+   "slug": "2026-12-12-asgari-ucret-zam-tuzagi",
+   "konu": "Asgari ücrete %30 zam bile sadece başa baş: 3 senaryo + Ocak tuzağı",
+   "viral_puan": 80,
+   "kanit": "Kendi geçmişimiz: 12 Kas asgari ücret videosu 9.783 izlenme, ayın en çok paylaşılanı. Türk-İş toplantı videosu 1.102 yorum (4,3x). Emre'nin 3 senaryo formatı (2,2 Mn).",
+   "stil": "Kinetik rakam (siyah-altın) + avatar PIP; denemeler: market fişi, eşit barlar, erime",
+   "durum": "üretimde"
   },
   {
    "tarih": "2026-12-14",
+   "gun": "Pazartesi",
+   "slug": "2026-12-14-ev-kredisiz-simulasyon",
+   "konu": "100 evden 83'ü kredisiz satılıyor: maaşla ev almak mı, kirada kalıp biriktirmek mi? 10 yıllık simülasyon",
+   "viral_puan": 88,
+   "kanit": "Emre Bayır '2+1 ev aldım, 1,25 Mn arttırdım' 2,7 Mn (11x). Yatırım 101 'Maaşla Ev Alma Devri Kapandı' 350 B. TÜİK Ağustos: ipotekli satış payı %17,4; KFE reel -%6,5.",
+   "stil": "Emre tarzı neon UI simülasyon (banka ekranı, akış kartları) + gerçek konut B-roll",
+   "durum": "plan"
+  },
+  {
+   "tarih": "2026-12-16",
+   "gun": "Çarşamba",
+   "slug": "2026-12-16-kredi-sigorta-iadesi",
+   "konu": "Krediyi erken kapattıysan bankada senin paran kalmış olabilir: hayat sigortası prim iadesi",
+   "viral_puan": 85,
+   "kanit": "Temettü Hocam 'Bankadan bu parayı geri alabilirsiniz' 1,4 Mn (6x). 'Para geri al' konuları en geniş kitleye gidiyor.",
+   "stil": "İlk 3 sn kanıt: gerçek sigorta poliçesi/ekstre örneği (temsili, isimsiz) + adım adım başvuru UI",
+   "durum": "plan"
+  },
+  {
+   "tarih": "2026-12-18",
+   "gun": "Cuma",
+   "slug": "2026-12-18-btc-zirveden-dongu",
+   "konu": "Bitcoin zirveden ciddi düştü: önceki iki döngüde aynı noktadan sonra ne oldu (pozisyonun için)",
+   "viral_puan": 78,
+   "kanit": "CoinForge 'Bitcoin 2021 ile aynı' 1,1 Mn (~200x). Ata: kripto kitlesine de ulaşmalıyız. 7 Ara BTC dersi: kanca haber değil, izleyicinin pozisyonu.",
+   "stil": "2018 / 2022 / bugün yan yana grafik (gerçek fiyat verisi), FV çizgi",
+   "durum": "plan"
+  },
+  {
+   "tarih": "2026-12-20",
    "gun": "Pazar",
-   "slug": "2026-12-14-kart-faizi-dustu",
-   "konu": "Kart faizi 37 ay sonra düştü: 10 bin lira borçta fark sadece 17 lira",
-   "neden": "'Kredi kartı faizinde 3 yıl sonra ilk indirim' Short'u 45 bin, haber videoları 30 bin. Herkesin kartı var. Bizim açımız ters köşe: indirim neredeyse hiçbir şey, asıl maliyet başka yerde.",
-   "kanit": "YouTube: 45 bin (Short), TGRT 30 bin, CNN Türk 29 bin (son 2 hafta). Kendi geçmişimiz: 'Bankanın en sevdiği müşteri asgari ödeyen' 5.951 izlenme + 27 paylaşım (kart konusu bizde paylaşılıyor).",
-   "stil": "Ekstre/kart yakın çekim, '−17 TL' dev rakam, sonra vergi katmanları (faiz + %15 + %15) yığılıyor. Mavi-mor.",
-   "kanca_puani": 76.6,
-   "kancalar": [
-    "Kredi kartı faizi düştü diye sevinme. On bin lira borçta fark sadece on yedi lira.",
-    "Kart borcun varsa bu ay faizin düştü. Ama on bin lira borçta kazancın sadece on yedi lira.",
-    "Kredi kartı faizi otuz yedi ay sonra ilk kez düştü. Asıl soru: sen fark edecek misin?"
-   ],
-   "senaryo": "Kredi kartı faizi düştü diye sevinme. On bin lira borçta fark sadece on yedi lira.\nMerkez Bankası kart faizinin tavanını otuz yedi ay sonra ilk kez indirdi. Ama sana bu indirimin neden cebine yansımayacağını göstereceğim.\nOtuz bin liranın altındaki borçta aylık faiz tavanı yüzde üç virgül yirmi beşten üç virgül sekize indi. On bin lirada ayda üç yüz yirmi beş lira yerine üç yüz sekiz lira.\nPeki asıl maliyet nerede?\nFaizin üstüne yüzde on beş vergi, yüzde on beş fon kesiliyor. Yani o üç yüz sekiz lira aslında dört yüz liraya yakın. Asgari ödeme oranı ise hiç değişmedi.\nAsıl önemlisi şu: borcun yüz seksen bini geçerse tavan yüzde dört virgül sekize çıkıyor. Nakit avans da aynı yerde.\nEkstrende dönem borcuna bak. Otuz binin altında tut ve tamamını öde. İndirim değil, bu kazandırır.\nBunu, kart borcunu asgariyle çeviren arkadaşına gönder.",
-   "telaffuz": [
-    "üç virgül yirmi beş",
-    "üç virgül sekiz (yazı: 3,08 → 'üç virgül sıfır sekiz' değil, 'üç virgül sekiz' de; ekranda %3,08)",
-    "dört virgül sekiz (ekranda %4,08)"
-   ],
-   "kaynaklar": [
-    "CNBC-e 30 Kas 2026: referans oran %3,11 → %2,94, 37 ay sonra ilk indirim, 1 Aralık'tan itibaren",
-    "Diken: 30 bin TL altı akdi faiz %3,25 → %3,08",
-    "Milli Gazete / Borsagündem: 180 bin TL üstü %4,08; nakit avans ve KMH %4,25 → %4,08",
-    "Habergazetesi: asgari ödeme oranları değişmedi",
-    "KKDF %15 + BSMV %15 (kendi 5 Kas videomuzun kaynağı)",
-    "Hesap: 10.000 × %3,25 = 325; × %3,08 = 308; 308 × 1,30 = 400,4"
-   ],
-   "deneme_kancalari": [
-    "Bankalar kredi kartı faizini düşürdü. Ama on bin lira borcun varsa ayda sadece on yedi lira kazanıyorsun. Peki asıl tuzak nerede?",
-    "Kart borcun varsa bu ay faizin düştü. Ama on bin lira borçta kazancın sadece on yedi lira.",
-    "Kredi kartı faizi otuz yedi ay sonra ilk kez düştü. Asıl soru: sen fark edecek misin?"
-   ],
-   "durum": "senaryo taslak",
-   "akg_kanca": "Bankalar kredi kartı faizini düşürdü. Ama on bin lira borcun varsa ayda sadece on yedi lira kazanıyorsun. Peki asıl tuzak nerede?",
-   "kanca_onay": "Claude onayı 6 Ara: ana kanca mevcut 1. kanca (zaten AKG kalıbında: iddia + kırılma). AKG kancası deneme T1."
+   "slug": "2026-12-20-1-milyon-simulasyon",
+   "konu": "1 milyon lira: mevduatta, altında, dolarda, borsada — 1 yıl önce koysaydın bugün ne kadar?",
+   "viral_puan": 86,
+   "kanit": "Emre Bayır '1 milyon lira ile ne yapılabilir' 2,2 Mn (9x). Geçmişe dönük gerçek veri = tavsiye değil, hesap.",
+   "stil": "4 kulvarlı yarış animasyonu + sonuçta kırmızı/yeşil; neon UI",
+   "durum": "plan"
+  },
+  {
+   "tarih": "2026-12-22",
+   "gun": "Salı",
+   "slug": "2026-12-22-dogalgaz-limit-fatura",
+   "konu": "Doğalgazda ilinin aylık limitini 1 metreküp aşarsan faturan neden ikiye katlanabilir",
+   "viral_puan": 84,
+   "kanit": "Kübra 'Doğalgazda 1 metreküp deyip geçmeyin' 2,3 Mn (28x), 27 B yorum. 10 Ara enerji videosundan farklı açı: limit + fatura hesabı, destek değil.",
+   "stil": "Kübra tarzı gerçek B-roll (sayaç, ocak alevi, karlı sokak) + üst başlık + fatura kartı",
+   "durum": "plan"
+  },
+  {
+   "tarih": "2026-12-24",
+   "gun": "Perşembe",
+   "slug": "2026-12-24-stablecoin-turkiye",
+   "konu": "Türkiye stablecoin talebinde dünyada ilk sıralarda: ABD'nin yeni dolar kuralı 18 Ocak'ta senin USDT'ne ne yapar",
+   "viral_puan": 74,
+   "kanit": "Yatırım 101 'Dolar Reset 2.0' 581 B. GENIUS Act 18 Ocak 2027'de (ya da kurallardan 120 gün sonra) yürürlüğe giriyor. Kripto + herkes kesişimi.",
+   "stil": "Haber flaş + harita/sıralama grafiği",
+   "durum": "plan"
+  },
+  {
+   "tarih": "2026-12-26",
+   "gun": "Cumartesi",
+   "slug": "2026-12-26-para-pahalandi-2013",
+   "konu": "Dünyada para 2008'den beri en pahalı: 2013'te aynı şey olunca Türkiye'de dolar ne yaptı",
+   "viral_puan": 70,
+   "kanit": "Yatırım 101 '2013 Hatası Geri Dönüyor' 727 B (kanalın en iyisi). Soyut konu → kanca kişisel etkiye (kur, kredi faizi) bağlanacak.",
+   "stil": "Zaman çizelgesi 2013 ↔ 2026, gerçek manşet görselleri",
+   "durum": "plan"
+  },
+  {
+   "tarih": "2026-12-28",
+   "gun": "Pazartesi",
+   "slug": "2026-12-28-asgari-net-hesap",
+   "konu": "Yeni asgari ücret açıklandıysa: eline geçen net, Ocak'taki fiyatlara karşı gerçek artış (yedek: kredi kartı asgari ödeme tuzağı)",
+   "viral_puan": 82,
+   "kanit": "Karar 31 Ara'ya kadar; açıklandığı hafta en çok aranan konu. Kendi asgari videomuz ayın en iyisiydi. Açıklanmazsa yedek konu girer.",
+   "stil": "12 Ara videosunun devamı: aynı stil, yeni rakam",
+   "durum": "koşullu"
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "slug": "2026-12-30-1-ocak-degisiklikler",
+   "konu": "1 Ocak'ta cebine dokunan her şey: harçlar, köprü-otoyol, vergi, ceza ve aidat zamları tek videoda",
+   "viral_puan": 76,
+   "kanit": "Yıl sonu 'ne değişiyor' içerikleri her yıl patlıyor; yeniden değerleme oranı Kasım'da belli. Tek tek harç videosu yerine toplu liste.",
+   "stil": "Takvim yaprağı geçişleri + kalem kalem fiyat etiketleri",
+   "durum": "plan"
   }
  ],
  "elenenler": [
   {
-   "konu": "Emekli zammı %9,48",
-   "neden": "YouTube'da son 2 günde aynı başlıklı 15+ Short; en iyisi 18 bin. Doymuş, bizim açımız farklı değil. Ocak başında Aralık enflasyonu açıklanınca farklı açıyla dönebilir."
+   "konu": "Kredi kartı 3 kartla 40 gün faizsiz erteleme",
+   "neden": "Temettü'de sadece 1,3x; düşük viral puan (58)."
   },
   {
-   "konu": "200 TL ilk çıktığında",
-   "neden": "Instagram'da 5,7x ama YouTube'da bu hafta en iyisi 1,4 bin. Zayıf."
+   "konu": "Harçlar 1 Ocak'ta zamlanıyor (tek başına)",
+   "neden": "Düşük puan (60); 30 Ara '1 Ocak değişiklikleri' videosunun içine alındı."
   },
   {
-   "konu": "Kredi sigortası iadesi",
-   "neden": "En iyi örnek 5,1 bin (YouTube), rakipte 2,8x. Yedekte."
+   "konu": "Bir yılın dolmadan işten çıkarıldıysan",
+   "neden": "Kanıt yok, dar kitle (55)."
   },
   {
-   "konu": "Aynı araba neden pahalı / Tesla zammı",
-   "neden": "Tesla 754 bin TL zam Short'u 27 bin, MrBeast vergisi 16,3x — güçlü ama zirvesi 2–3 Ara'daydı. Yedek #1: yeni bir araba zammı haberi gelirse girer."
+   "konu": "Kripto borsası batarsa paran",
+   "neden": "Güncel bir olay yok, kanıt zayıf (57)."
+  },
+  {
+   "konu": "Emekli Ocak zammı formülü",
+   "neden": "Doymuş: aynı başlıklı 15+ Short, en iyisi 18 bin (55). Aralık enflasyonu açıklanınca farklı açıyla dönebilir."
+  },
+  {
+   "konu": "Kazanan kanca ikinci turu",
+   "neden": "Ayrı video değil; kazanan denemeler zaten 'Herkesle paylaş' ile ana akışa giriyor."
+  },
+  {
+   "konu": "Avrupa korumacılığı → Türkiye ihracatı",
+   "neden": "Yatırım 101'de bile 81 B (kanalın en düşüğü), bireysel cebe bağı zayıf (52)."
+  },
+  {
+   "konu": "'Türkiye ters yöne gidiyor'",
+   "neden": "Videonun açıklaması/transkripti yok, konu doğrulanamadı."
   }
  ]
 }
