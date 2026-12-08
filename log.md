@@ -88,3 +88,12 @@
 - 2026-12-08 19:52: Ses standardı: pitchVariance 1.7 + duraklara +0,50 sn.
 - 2026-12-08 21:55: Ata onayı: günde 6 deneme ile limit testi.
 | 2026-12-08 | 2026-12-09-btc-2021-dongu | atamert studio cap fit (yeni look, hareket=less) | ANA bölünmüş ekran (üst avatar kartı, alt 2021 vs 2025-26 haftalık mum) · T1 pixel · T2 gazete · T3 çizgi roman · T4 neon · T5 beyaz tahta | 65.5 · 67.3 · 67.8 · 68.4 · 67.8 · 67.3 | ana + 5 kanca | 94/83/79/84/82/76 | IG ana 459776534 (9 Ara 17:45) · FB/TT/YT 459776549 (9 Ara 19:45) · T1 459794378 (9 Ara 18:45) · T2 459794418 (9 Ara 20:45) · T3 459794462 (10 Ara 17:45) · T4 459794536 (10 Ara 18:45) · T5 459794572 (10 Ara 20:45) | Ses standardı: pitch 1.7 + duraklara +0,5 sn + kanca sonrası 1,2 sn nefes. Veri Binance. 18 Ara BTC konusu bununla yer değiştirdi. |
+
+## 8 Ara 23:35 — Doğalgaz 1 m³ ana video hazır (11 Ara 19:45 hedefi)
+- Kübra Gökdemir formatı birebir: konuşan kafa + büyük başlık, B-roll + sağ üst yuvarlak PIP, kademe barı, sayaç + fatura kartları, "Senin şehrinde Aralık sınırı kaç?" yorum tetikleyici.
+- Look: Person in navy turtleneck glasses (HeyGen 6bbb78e4…, motion less). Ses: pitchVariance 1.7 + nefes (74,0 sn).
+- Rakamlar: İst. 259→4.637 TL / 260→6.950 TL (+2.313); Ank. 420→4.462 / 421→7.578 (+3.115). Kartta "Yaklaşık, vergiler dahil" notu.
+- Görseller: Pexels foto (video indirme bu oturumda tarayıcıdan cihaza inmedi; fotoğraflar JS köprüsüyle alındı, Ken Burns).
+- Ana kanca Kübra'nın birebir kancası (hookscore_tr 49,8 < 75) — Ata "aynısını yapalım" dediği için korundu; denemeler ≥79 kancalarla.
+- Deneme kancaları (puan): Komşun senden fazla gaz yaktı… (88), Sayacına bak… (85,6), Ankara'da 421 m³… (83), Faturan iki kat geldiyse… (83), Kombiyi kısarak değil… (83).
+- Repo: public/2026-12-11-dogalgaz-1m3.mp4 (commit 7482da6), cihaz: workspace/output/dogalgaz-1m3/. Henüz zamanlanmadı.
