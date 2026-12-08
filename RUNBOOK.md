@@ -367,3 +367,4 @@ Kaynak: @abdulkadrgenc'in 8 videosu (2 videonun tam metni + kareler, 3 videonun 
   - Hafif sinematik hava: yavaş kamera hareketleri, derinlik bulanıklığı, film grain + vinyet, ışık süpürmesi, bas vuruşlu ses tasarımı.
   - TEMPO: yazılar/animasyonlar okunabilir hızda. Her rakam/kart ekranda en az ~1,5 sn kalır; aynı anda tek yeni öğe; sayaçlar ≥0,8 sn; altyazı bloğu cümle bitmeden kaybolmaz.
   - Ses: klon düz okuyor → HeyGen pitchVariance (tonlama) + [pause] denemesi; Ata'nın seçtiği ayar kullanılır.
+- **SES AYARI (Ata 8 Ara 19:52):** HeyGen create_speech: pitchVariance 1.7, speed 1.0, seed sabit. Metinde vurgu yerlerinde "..." ve [pause]. Kurguda cümle sonları / "..." duraklarına +0,50 sn yumuşak geçişli sessizlik eklenir (ses hızına/kelimelere dokunulmaz). Kancadan sonraki "nefes" ayrıca 1–1,5 sn. pitchVariance 1.4 "absürt" bulundu, kullanılmaz.
