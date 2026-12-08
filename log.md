@@ -87,3 +87,4 @@
 - 2026-12-08 19:50: Ata: sinematik hava, kancadan sonra 1–2 sn sessizlik, yavaş tempo, daha az düz ses. 3 ses örneği gönderildi (A şu an, B pitchVariance 1.4, C 1.7+[pause]).
 - 2026-12-08 19:52: Ses standardı: pitchVariance 1.7 + duraklara +0,50 sn.
 - 2026-12-08 21:55: Ata onayı: günde 6 deneme ile limit testi.
+| 2026-12-08 | 2026-12-09-btc-2021-dongu | atamert studio cap fit (yeni look, hareket=less) | ANA bölünmüş ekran (üst avatar kartı, alt 2021 vs 2025-26 haftalık mum) · T1 pixel · T2 gazete · T3 çizgi roman · T4 neon · T5 beyaz tahta | 65.5 · 67.3 · 67.8 · 68.4 · 67.8 · 67.3 | ana + 5 kanca | 94/83/79/84/82/76 | IG ana 459776534 (9 Ara 17:45) · FB/TT/YT 459776549 (9 Ara 19:45) · T1 459794378 (9 Ara 18:45) · T2 459794418 (9 Ara 20:45) · T3 459794462 (10 Ara 17:45) · T4 459794536 (10 Ara 18:45) · T5 459794572 (10 Ara 20:45) | Ses standardı: pitch 1.7 + duraklara +0,5 sn + kanca sonrası 1,2 sn nefes. Veri Binance. 18 Ara BTC konusu bununla yer değiştirdi. |
