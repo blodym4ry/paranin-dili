@@ -140,6 +140,7 @@ def frame(t, fr):
     t0, t1, kind, arg, tits, cy = s
     if kind == 'face':
         arr = face(fr, t, t0, t1); g = np.linspace(0, 1, H)[:, None, None]; arr = arr * (1 - 0.6 * np.clip((g - 0.45) / 0.3, 0, 1))
+    elif STIL == 'kafa': arr = np.asarray(Image.fromarray(face(fr, t, t0, t1, 1.0, 1.04).astype(np.uint8)).filter(ImageFilter.GaussianBlur(16))).astype(np.float32) * 0.4
     else: arr = R.video(arg, t, t0, t1, blur=16, dark=0.68)
     arr = TR.bg_style(arr, STIL, t)
     img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert('RGBA')
@@ -152,6 +153,7 @@ def frame(t, fr):
     if kind == 'hesap': hesap(ov, t, t0)
     if kind == 'adim': adim(ov, t, t0)
     if kind == 'avantaj': liste(ov, t, [(t0 + .1, 'Ücretsiz', G_, '✓'), (t0 + 1.4, 'Avukat gerekmez', G_, '✓'), (t0 + 3.3, '10 yıl geriye dönük', AUR, '✓')], 760)
+    if STIL == 'pixel': ov = TR.pixel_layer(ov)
     if STIL == 'neon': img.alpha_composite(ov.filter(ImageFilter.GaussianBlur(10)))
     img.alpha_composite(ov)
     cur = None
