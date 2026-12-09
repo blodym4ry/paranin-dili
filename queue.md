@@ -8,6 +8,19 @@ Kanıt = rakip reelin kendi hesap medyanına göre kaç kat izlendiği (outlier)
 - [x] 2026-10-20 2026-11-09-ara-secim-borsa — Seçimden 1 yıl sonra borsa: ABD ara seçim serisi (1946'dan beri) + BIST seçim sonrası verisi (doğrula; tutmuyorsa sadece ABD) — hook 82 — kanıt 1660x — ZAMANLI: seçim 3 Kas, 9 Kas slotu — V9 İ8 E7 T7 — REEL
 - [>] ŞU AN (Ata 23 Eki): "Bir sonraki zenginleşme tarihi" — seçim ekonomisi döngüsü (kaynak: Yatırım 101 Shorts u8tRCB5b-g0, 659 B izlenme). Açı: kaynağa yakın, garanti/tavsiye dili yok. Lacivert balıkçı yaka, karanlık hip-hop, masa üstü dosya. — REEL
 - [x] 2026-12-09 2026-12-16-kredi-sigorta-iadesi — Krediyi erken kapattıysan hayat sigortası prim iadesi (plan.json 16 Ara konusu; otomatik oturum) — REEL
+<!-- 9 Ara 2026 — Ata'nın gönderdiği "patlamış" reeller (kendi hesap ortalamasının katları; refs/ata_linkleri_2026-12-09.md). Bu blok aşağıdaki eski listelerin ÖNÜNDE. Konu aynı, senaryo/rakam/kurgu bizim; rakamlar üretim günü resmi kaynaktan doğrulanır. -->
+- [~] 2026-12-09 2026-12-banka-iade — Kart aidatı + dosya masrafı iadesi (ana video hazır, Ata onayı bekliyor; öneri 16 Ara 19:45) — REEL
+- [ ] 1. Kart borcunu 1 gün geç ödersen neden ~850 TL faiz (caglasekerc DfcQQhisJPC, 3,3 Mn, 7,8x) — senaryo hazır: videos/2026-12-kart-1-gun — REEL
+- [ ] 2. Kart limitin arttı, asgari ödemen arttı — BDDK 19.11.2026 limit kademesi %20/%30/%40 (caglasekerc DgsYqAOiG5U, 8 Ara, 1,6 Mn bir günde, 3,8x) — EN TAZE — REEL
+- [ ] 3. Altını olan herkese tuzak kuruluyor + Merkez Bankası altın almayı durdurdu (oguzhan.guzelkaralar Df5D9Ktx1ME 4,8 Mn 7,8x; caglasekerc DgNfAiNs5Ty 1,3 Mn 3,1x) — tek videoda birleşik — REEL
+- [ ] 4. İstifa edersen 446 bin TL fark: kıdem + işsizlik maaşı (caglasekerc DfXaQ5DsKKu, 1,0 Mn, 2,4x) — 2026 kıdem tavanı ve işsizlik ödeneği doğrula — REEL
+- [ ] 5. 1 milyon lira ile ne yapılabilir? (eemrebayirrr DgCIPxxox7i 2,2 Mn + Dejzlq-ItB4 2,1 Mn, ~7x) — simülasyon formatı, kendi rakamlarımız — REEL
+- [ ] 6. Bileziği bozmuyoruz ama maaşı harcıyoruz: zihinsel muhasebe (caglasekerc DfCzbUoMvRn, 2,5 Mn, 6x) — REEL
+- [ ] 7. Elinde dolar varsa: ABD borcu / Trump (oguzhan.guzelkaralar DfnDDAbRvj7, 2,1 Mn, 3,4x) — güncel açıklamayla — REEL
+- [ ] 8. Dolar 70 liraya sıçrayacak mı? Banka tahminleri (oguzhan.guzelkaralar DgX8MSaxmUo, 1,3 Mn, 2,1x) — tahmin dili yok, kurum tahminlerini kaynakla göster — REEL
+- [ ] 9. Alışverişi hesap kesimden 1 gün önce yaptın, 40 gün yerine 10 gün vade (caglasekerc Df7ceemsBHh, 422 B) — kart-1-gün videosunun denemesine de uygun — REEL
+- [ ] 10. Ev almak için beklemek risk mi? / Konutta yeni döngü (halimeyilmaztr DeHBOF-O4CR 484 B; oguzhan.guzelkaralar DgiQe2NgMIh 414 B) — birleşik, TCMB konut fiyat endeksiyle — REEL
+- [~] Greencard başvurusu (eemrebayirrr Derh3dNIl-g) — niş dışı, atlandı
 - [ ] SIRADAKİ (Ata 23 Eki, "bitince bu videoya geç"): "Türkiye'de beyaz yakalı çağı sona erdi" (kaynak: Yatırım 101 Shorts dLpER7ZRxYg, 237 B izlenme, 17 Tem 2026). Kaynak iddiaları: maaş enflasyon altında, esnaf fiyat ayarlama esnekliğiyle sınıf atladı, diploma değer kaybetti, yapay zekâ beyaz yakayı siliyor; çıkış: varlığa dönüştür, YZ öğren, beceri. DİKKAT: alan-disi videosuyla (diploma) çakışmayan açı seç; tüm rakamları doğrula. — REEL
 - [ ] ÜÇÜNCÜ (Ata 23 Eki, "sırayla hepsini yap"): "Zenginler neden basit giyinir?" (kaynak: Yatırım 101 Shorts ibPzy4VTSiM, 669 B izlenme, 21 Ağu 2026). Kaynak iddiaları: Zuckerberg/Jobs/Buffett aynı kıyafet-ev; sosyolojide sinyal teorisi — yaygınlaşan statü sinyali değersizleşir; logolu çanta/saat/araba taksitle alınabiliyor. Rakamları doğrula (Buffett'ın 1958 evi vb.). — REEL
 - [ ] SONRAKİ 4 KONU (Ata 23 Eki 02:42, sırayla; beyaz yakalı ve zenginler-basit-giyinir videolarından sonra): Instagram gönderileri — içerikleri okunup doğrulanacak, bizim tarzımızla anlatılacak:
