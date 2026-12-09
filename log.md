@@ -119,3 +119,7 @@
 - İskelet peter.visuals formülüyle aynı (zaten RUNBOOK'ta). Yeni: SÖZ zorunlu (ilk 10 sn'yi o tutar) + mikro döngü, açık döngü = ikinci kanca (soru değil beklenti büyüten cümle), tek istekli CTA, bölüm ilerleme çubuğu (deneme).
 - RUNBOOK §2 Kilit satırı "Kilit = SÖZ, zorunlu" oldu; formül bölümüne Honia maddeleri eklendi.
 - Türkiye ters yöne: ana videoya söz eki klibi, B bölümünden yorum sorusu çıkarıldı (tek istek), 5 deneme kancası ≥75 + söz cümleleri NOTES.md'de.
+
+## 2026-12-09 15:20 — Rakip çarpan tablosu + scsosyalmedya analizi
+- 23 hesap tarandı (11 yeni): refs/rakip_carpan_2026-12-09.md. Öneri: Bitcoin 2021 kopyası mı (kripto ana) / banka kesintisini geri al / kart 1 gün gecikme.
+- scsosyalmedya reel'i (DgfFGWGRoAi) döküldü: 4 viral tetik + kanıt kancası → RUNBOOK'a konu kartı "tetik" alanı.
