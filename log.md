@@ -123,3 +123,8 @@
 ## 2026-12-09 15:20 — Rakip çarpan tablosu + scsosyalmedya analizi
 - 23 hesap tarandı (11 yeni): refs/rakip_carpan_2026-12-09.md. Öneri: Bitcoin 2021 kopyası mı (kripto ana) / banka kesintisini geri al / kart 1 gün gecikme.
 - scsosyalmedya reel'i (DgfFGWGRoAi) döküldü: 4 viral tetik + kanıt kancası → RUNBOOK'a konu kartı "tetik" alanı.
+
+## 2026-12-09 19:50 — İLK VİRAL: Mythos ana kurgu (deneme, DgsdvFQIoK5)
+- Ata: ~43.000 izlenme. Sayfada 767 beğeni, 18 yorum, 18 repost, 904 gönderme (Metricool verisi gecikmeli: 4.782). Diğer 2 Mythos denemesi tek haneli etkileşim.
+- Ders: yapay zekâ hikâyesi + Keyframes FV kurgu + HEP VARIM PIP formatı tuttu. Kazanan Ata tarafından "Herkesle paylaş" yapılacak.
+- Bitcoin-2022 senaryosu ÜRETİLMEDİ (btc-2021-dongu ile aynı konu, log kontrolü atlanmıştı). Sıra: banka iade → kart 1 gün → 3. konu.
