@@ -97,3 +97,12 @@
 - Ana kanca Kübra'nın birebir kancası (hookscore_tr 49,8 < 75) — Ata "aynısını yapalım" dediği için korundu; denemeler ≥79 kancalarla.
 - Deneme kancaları (puan): Komşun senden fazla gaz yaktı… (88), Sayacına bak… (85,6), Ankara'da 421 m³… (83), Faturan iki kat geldiyse… (83), Kombiyi kısarak değil… (83).
 - Repo: public/2026-12-11-dogalgaz-1m3.mp4 (commit 7482da6), cihaz: workspace/output/dogalgaz-1m3/. Henüz zamanlanmadı.
+
+## 9 Ara 04:05 — Doğalgaz 1 m³: ana v2 + 5 deneme zamanlandı
+- Ana v2: Chrome ile Pexels VİDEO B-roll (12 klip) + Ankara düzeltmesi. İlk taslaktaki 4.462/7.578 TL BOTAŞ vergisiz toptan fiyatıydı → vergiler dahil perakende (~17,5 / 26-27 TL/m³): 420 m³ ≈ 7.350 TL, 421 m³ ≈ 11.150 TL, fark ≈ +3.800 TL. Ankara cümlesi yeni TTS + yeni HeyGen klibi ile değiştirildi (av_v2, 73,1 sn).
+- Denemeler (farklı kanca + farklı gövde sırası + farklı stil):
+  T1 comic "Komşun 259, sen 260" (88) · T2 haber "Ankara 421 vs 420, +3.800" (83) · T3 neon "Sayacına bak" (93,8) · T4 pixel "Faturan %50 fazla mı" (88) · T5 konuşan kafa "Kombiyi kısarak değil" (83).
+- Zamanlama (IG TRIAL_REEL): 11 Ara 17:45 T1, 18:45 T3, 19:45 ANA (+FB/TT/YT), 22:45 enerji (19:45'ten kaydırıldı). 12 Ara 17:45 T2, 18:45 T4, 19:45 asgari, 20:45 T5, 21:45 asgari T1. Günde ≤6, aynı konu ≤3.
+- Metricool: ana IG 460157357, FB/TT/YT 460157380; T1 460162993, T2 460163026, T3 460157410, T4 460157444, T5 460157477.
+- Enerji videosu (10 Ara) açıklaması: 198 m³ → "Nisan listesine göre ~200; BOTAŞ Kasım'da 259,35'e yükseltti" notu (yeni id 460116195 IG, 460116209 FB/TT/YT). Videonun sesindeki "yaklaşık iki yüz" değişmedi.
+- Repo: ana 3a40a88, T1-T2 2cb0bf5. Araştırma: research/yatirim101_turkiye_ters_yone_transkript.md (Ata'nın istediği transkript + doğrulama).
