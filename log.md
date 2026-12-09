@@ -128,3 +128,4 @@
 - Ata: ~43.000 izlenme. Sayfada 767 beğeni, 18 yorum, 18 repost, 904 gönderme (Metricool verisi gecikmeli: 4.782). Diğer 2 Mythos denemesi tek haneli etkileşim.
 - Ders: yapay zekâ hikâyesi + Keyframes FV kurgu + HEP VARIM PIP formatı tuttu. Kazanan Ata tarafından "Herkesle paylaş" yapılacak.
 - Bitcoin-2022 senaryosu ÜRETİLMEDİ (btc-2021-dongu ile aynı konu, log kontrolü atlanmıştı). Sıra: banka iade → kart 1 gün → 3. konu.
+- 2026-12-09 20:00: Ata: pitchVariance 1.7 ses "sürekli tize çıkıyor", duraklar eksik. Banka iade için A (pitch 1.0) / B (pitch 1.2 + expressiveness 0.8) örnekleri üretildi; iki nokta üst üste yerine nokta, duraklar whisper noktalamasıyla (+0,5 sn, kancadan sonra 1,2 sn). Ses onaylanmadan HeyGen avatar GÖNDERİLMEZ — 77d5baa5… (40 kredi) eski sesle erken gönderildi, kullanılmayacak.
