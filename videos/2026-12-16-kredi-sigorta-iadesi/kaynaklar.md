@@ -1,0 +1,12 @@
+# Kaynaklar — 2026-12-16 kredi sigorta iadesi
+- Bireysel Kredilerle Bağlantılı Sigortalar Uygulama Esasları Yönetmeliği (RG 13.03.2015/29294; değişiklik RG 29.12.2021/31704), konsolide metin: https://www.lexpera.com.tr/mevzuat/yonetmelikler/bireysel-kredilerle-baglantili-sigortalar-uygulama-esaslari-yonetmeligi-2
+  - m.10/2: "sigorta süresi kredi vadesine uyumlu olacak biçimde uzun süreli veya yenilemeli şekilde akdedilir"
+  - m.10/3: kredi vadeden önce ödenirse, "kredi kullananın kredi kuruluşu tarafından bilgilendirilmesi ve onayının alınması koşuluyla" poliçe devam eder / sonlandırılır / teminat ve süre revize edilir
+  - m.11/1: "gün esası üzerinden prim iadesi yapılarak veya ayrılma değeri ödenerek poliçe sonlandırılır"
+  - m.13/1: "Kredi kullananın sigorta şirketini seçme hakkı sınırlandırılamaz."
+  - m.9/1(ç): prim tek seferde ödenmiyorsa taksit dönemleri poliçede yazılır (peşin ya da taksitli prim mümkün)
+- Şikâyetvar, "Kredi Erken Kapama — Sigorta İadesi": 149 şikâyet, son kayıt 8 Aralık (2026): https://www.sikayetvar.com/kredi-erken-kapama/sigorta-iadesi
+- Samsun Haber, 13.11.2026, "Bankadan kredi çekenler dikkat! Sigorta paranızı geri alabilirsiniz" — "Ancak her kredi sigortasında otomatik iade yapılmıyor.": https://www.samsunhaber.com/bankadan-kredi-cekenler-dikkat-sigorta-paranizi-geri-alabilirsiniz
+- e-Devlet SBM hizmetleri: "Hayat Sigortası Poliçe ve Tazminat Bilgileri Sorgulama": https://www.turkiye.gov.tr/sigorta-bilgi-ve-gozetim-merkezi
+- Bigpara 28.03.2025, "Sigorta poliçeleri e-Devlet'te tek ekranda" (yaşayan ve sonlanmış poliçeler, kredi bağlantılı poliçede banka/şube bilgisi): https://bigpara.hurriyet.com.tr/haberler/genel-haberler/sigorta-policeleri-e-devlette-tek-ekranda_ID1609695/
+- Enuygun Finans rehberi (ikincil): https://www.enuygunfinans.com/finans-rehberi/kredi-hayat-sigortasi-iptali-ve-prim-iadesi-nasil-alinir/
