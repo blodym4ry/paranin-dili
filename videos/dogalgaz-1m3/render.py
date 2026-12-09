@@ -22,7 +22,7 @@ YEL, RED, GRN, WHT = (255, 212, 0), (255, 64, 52), (52, 210, 110), (255, 255, 25
 
 # ---------- kelimeler / altyazı ----------
 WORDS = []
-for ln in open(D + 'out/hg_words.txt'):
+for ln in open(D + 'out/hg_words_v2.txt'):
     p = ln.split()
     if len(p) >= 3: WORDS.append((p[0], float(p[1]), float(p[2])))
 GROUPS = []
@@ -83,6 +83,30 @@ def photo(pid, t, t0, t1, blur=0, dark=0.38):
     arr = np.asarray(cr).astype(np.float32) * (1 - dark)
     return arr
 
+# ---------- video B-roll ----------
+class Clip:
+    def __init__(s, vid, blur=0, ss=0.0):
+        vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
+        if blur: vf += f",gblur=sigma={blur}"
+        s.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-stream_loop', '-1', '-ss', str(ss), '-i', D + f'vid/{vid}.mp4', '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+        s.n = -1; s.last = None
+    def get(s, n):
+        while s.n < n:
+            b = s.p.stdout.read(W * H * 3)
+            if len(b) < W * H * 3: break
+            s.last = np.frombuffer(b, np.uint8).reshape(H, W, 3); s.n += 1
+        return s.last
+_cl = {}
+def video(vid, t, t0, t1, blur=0, dark=0.30, ss=0.0):
+    k = (vid, t0, blur)
+    if k not in _cl: _cl[k] = Clip(vid, blur, ss)
+    fr = _cl[k].get(int(round((t - t0) * FPS)))
+    x = (t - t0) / max(.1, t1 - t0); z = 1 + 0.05 * x
+    im = Image.fromarray(fr)
+    if z > 1.002:
+        cw, ch = int(W / z), int(H / z); im = im.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H), Image.BILINEAR)
+    return np.asarray(im).astype(np.float32) * (1 - dark)
+
 # ---------- avatar ----------
 class Av:
     def __init__(s, path):
@@ -123,12 +147,14 @@ def odo(dr, val, cx, cy, roll=0.0):
     for i, ch in enumerate(s):
         bx = x0 + i * (bw + 8)
         rr(dr, (bx, cy - bh / 2, bx + bw, cy + bh / 2), 10, (8, 8, 10, 255) if i < 4 else (150, 20, 16, 255))
-        dy = 0
         if i == 4 and roll > 0:
+            cell = Image.new('RGBA', (bw, bh), (150, 20, 16, 255)); cd = ImageDraw.Draw(cell)
             prev = str((int(ch) - 1) % 10)
-            dr.text((bx + bw / 2, cy - roll * bh), prev, font=F(INTER, 84), fill=WHT, anchor='mm')
-            dy = (1 - roll) * bh
-        dr.text((bx + bw / 2, cy + dy), ch, font=F(INTER, 84), fill=WHT, anchor='mm')
+            cd.text((bw / 2, bh / 2 - (1 - roll) * bh), prev, font=F(INTER, 84), fill=WHT, anchor='mm')
+            cd.text((bw / 2, bh / 2 + roll * bh), ch, font=F(INTER, 84), fill=WHT, anchor='mm')
+            dr._image.paste(cell, (int(bx), int(cy - bh / 2)))
+            continue
+        dr.text((bx + bw / 2, cy), ch, font=F(INTER, 84), fill=WHT, anchor='mm')
 
 def bill(dr, box, city, m3, tl, col, cnt=1.0, small=False):
     x0, y0, x1, y1 = box
@@ -188,25 +214,25 @@ def kademe(img, t):
 
 # ---------- sahneler ----------
 IST = ('İstanbul', 259, 4637, 260, 6950, 31.7, 33.4, 35.9, 38.3, 40.4, '2.313')
-ANK = ('Ankara', 420, 4462.5, 421, 7578, 45.7, 47.1, 49.7, 52.0, 53.75, '3.115')
+ANK = ('Ankara', 420, 7350, 421, 11150, 45.7, 47.1, 49.78, 52.12, 53.4, '3.800')
 SC = [
     (0.0, 4.62, 'face', None, [(0.0, [('Doğalgazda', WHT), ('1 metreküp şoku', YEL)]), (2.75, [('Bu ay faturan', WHT), ('+2.000 TL', RED, 1.25)])], 1180),
     (4.62, 5.85, 'nefes', None, [], 0),
-    (5.85, 7.65, 'photo', 7538139, [(5.85, [('Kombiyi neredeyse', WHT), ('hiç açmadım', YEL)])], 880),
-    (7.65, 10.2, 'photo', 6126281, [(7.65, [('ama fatura', WHT), ('ateş pahası', (255, 140, 40), 1.2)])], 880),
+    (5.85, 7.65, 'photo', 'v:7593918', [(5.85, [('Kombiyi neredeyse', WHT), ('hiç açmadım', YEL)])], 880),
+    (7.65, 10.2, 'photo', 'v:6831473', [(7.65, [('ama fatura', WHT), ('ateş pahası', (255, 140, 40), 1.2)])], 880),
     (10.2, 12.2, 'face', None, [(10.2, [('Sebebi büyük', WHT), ('ihtimalle bu', YEL)])], 1180),
-    (12.2, 15.3, 'photo', 16067732, [(12.2, [("Nisan'dan beri", WHT), ('kademeli tarife', YEL)])], 880),
+    (12.2, 15.3, 'photo', 'v:35841840', [(12.2, [("Nisan'dan beri", WHT), ('kademeli tarife', YEL)])], 880),
     (15.3, 18.6, 'photo', 16832204, [(15.3, [('Her il, her ay', WHT), ('bir tüketim sınırı', YEL)])], 880),
-    (18.6, 26.5, 'kademe', 37520689, [(18.6, [('Sınırı 1 m³', WHT), ('geçersen...', YEL)]), (21.6, [('Sadece fazlası', WHT), ('değil', RED)]), (23.8, [('Ayın tamamı', WHT), ('pahalı tarifeden', RED)])], 700),
-    (26.5, 31.65, 'photo', 30884951, [(26.5, [('Örnek:', WHT), ('İstanbul', YEL, 1.25)]), (28.5, [('Aralık sınırı', WHT), ('259 m³', YEL, 1.3)])], 880),
-    (31.65, 43.4, 'bill', (30884951, IST), [], 0),
-    (43.4, 45.65, 'photo', 30940304, [(43.4, [("Ankara'da", WHT), ('fark daha büyük', RED)])], 880),
-    (45.65, 55.5, 'bill', (30940304, ANK), [], 0),
-    (55.5, 57.8, 'face', None, [(55.5, [('Yetkililer:', WHT), ('Kural değişmeyecek', YEL)])], 1180),
-    (57.8, 61.8, 'photo', 5872386, [(57.8, [('Ayın ortasında', WHT), ('sayacına bak', YEL)])], 880),
-    (61.8, 66.45, 'photo', 37520689, [(61.8, [('Sınırın yarısını', WHT), ('geçtiysen', WHT), ('kombiyi ayarla', YEL)])], 880),
-    (66.45, 70.9, 'photo', 30884969, [(66.45, [('Senin şehrinde', WHT), ('Aralık sınırı kaç?', YEL)]), (69.2, [('Yorumlara', WHT), ('yaz', YEL, 1.3)])], 880),
-    (70.9, 99, 'face', None, [(70.9, [('Kombiyi açmaya korkan', WHT), ('arkadaşına gönder', YEL)])], 1180),
+    (18.6, 26.5, 'kademe', 'v:35667878', [(18.6, [('Sınırı 1 m³', WHT), ('geçersen...', YEL)]), (21.6, [('Sadece fazlası', WHT), ('değil', RED)]), (23.8, [('Ayın tamamı', WHT), ('pahalı tarifeden', RED)])], 700),
+    (26.5, 31.65, 'photo', 'v:35368102', [(26.5, [('Örnek:', WHT), ('İstanbul', YEL, 1.25)]), (28.5, [('Aralık sınırı', WHT), ('259 m³', YEL, 1.3)])], 880),
+    (31.65, 43.4, 'bill', ('v:35506326', IST), [], 0),
+    (43.4, 45.65, 'photo', 'v:34426353', [(43.4, [("Ankara'da", WHT), ('fark daha büyük', RED)])], 880),
+    (45.65, 55.0, 'bill', ('v:34426353', ANK), [], 0),
+    (55.0, 56.93, 'face', None, [(55.0, [('Yetkililer:', WHT), ('Kural değişmeyecek', YEL)])], 1180),
+    (56.93, 60.93, 'photo', 5872386, [(56.93, [('Ayın ortasında', WHT), ('sayacına bak', YEL)])], 880),
+    (60.93, 65.58, 'photo', 'v:6269000', [(60.93, [('Sınırın yarısını', WHT), ('geçtiysen', WHT), ('kombiyi ayarla', YEL)])], 880),
+    (65.58, 70.03, 'photo', 'v:35502214', [(65.58, [('Senin şehrinde', WHT), ('Aralık sınırı kaç?', YEL)]), (68.33, [('Yorumlara', WHT), ('yaz', YEL, 1.3)])], 880),
+    (70.03, 99, 'face', None, [(70.03, [('Kombiyi açmaya korkan', WHT), ('arkadaşına gönder', YEL)])], 1180),
 ]
 
 def frame(t, fr):
@@ -221,11 +247,11 @@ def frame(t, fr):
         base = Image.fromarray(face(fr, t, 0, 4.62 + 1.23, 0.07).astype(np.uint8)).filter(ImageFilter.GaussianBlur(10))
         arr = np.asarray(base).astype(np.float32) * lerp(0.35, 0.12, ease(x * 2))
     elif kind in ('photo',):
-        arr = photo(arg, t, t0, t1)
+        arr = video(arg[2:], t, t0, t1) if isinstance(arg, str) else photo(arg, t, t0, t1)
     elif kind == 'kademe':
-        arr = photo(arg, t, t0, t1, blur=14, dark=0.62)
+        arr = video(arg[2:], t, t0, t1, blur=14, dark=0.62) if isinstance(arg, str) else photo(arg, t, t0, t1, blur=14, dark=0.62)
     elif kind == 'bill':
-        arr = photo(arg[0], t, t0, t1, blur=16, dark=0.66)
+        arr = video(arg[0][2:], t, t0, t1, blur=16, dark=0.66, ss=3) if isinstance(arg[0], str) else photo(arg[0], t, t0, t1, blur=16, dark=0.66)
     img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert('RGBA')
     if kind == 'nefes':
         a = ease((t - t0 - 0.15) / 0.5)
@@ -254,7 +280,7 @@ def finish(img, n):
 
 if __name__ == '__main__':
     out = sys.argv[1]
-    av = Av(D + 'av/av.mp4')
+    av = Av(D + 'av/av_v2.mp4')
     if len(sys.argv) > 2 and sys.argv[2] == 'TEST':
         ts = [float(x) for x in sys.argv[3].split(',')]
         ims = []
@@ -264,9 +290,9 @@ if __name__ == '__main__':
         sh = Image.new('RGB', (270 * min(6, len(ims)), 480 * math.ceil(len(ims) / 6)))
         for k, im in enumerate(ims): sh.paste(im, ((k % 6) * 270, (k // 6) * 480))
         sh.save(out); sys.exit()
-    N = int(74.0 * FPS)
+    N = int(73.13 * FPS)
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                            '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+                            '-c:v', 'libx264', '-b:v', '7M', '-maxrate', '8M', '-bufsize', '14M', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     for n in range(N):
         t = n / FPS; fr = av.get(n)
         enc.stdin.write(finish(frame(t, fr), n).tobytes())
