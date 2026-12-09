@@ -113,3 +113,9 @@
 - Kontrol: içerik doğru (Yönetmelik m.10/2, m.10/3, m.11/1 lexpera alıntılarıyla örtüşüyor; Şikâyetvar 149; e-Devlet SBM sorgu adı doğru). Kanca 85,6, kapak var, AI etiketi kapalı, bozuk kare yok, 58,9 sn.
 - Görsel sorunlar: panel sahnelerinde (s3–s8, s11–s12) içerik sol üst ~%60'a sıkışmış, etiketler (KREDİ VADESİ, YÖNETMELİK m.10, ÖRNEK·12. AYDA KAPANDI, e-Devlet kutusu) telefonda okunamayacak kadar küçük, alt yarı boş. Deneme (5 varyasyon) üretilmemiş. Look eski olive_glasses (Ata itiraz etmedi).
 - 13:40 Ata: bu video için YENİ avatar üretmeden sadece kurgu stili değişen 3 varyasyon (yalnız bu video; sonrakiler playbook). Mevcut HeyGen fd64be0c (58,9 sn) + aynı ses, faster-whisper hizalama; render_ks.py (haber/neon/comic, büyütülmüş kartlar). Zamanlama IG TRIAL: 18 Ara 17:45 haber (460614502), 21:45 neon (460614565), 19 Ara 18:45 comic (460614623). Repo c21bff7. Not: kanca/ses aynı → kopya kısıtı riski, Ata kararı.
+
+## 2026-12-09 14:30 — Honia Kader script yapısı analizi (Ata isteği)
+- Reel DfzI2HWtCA7 sesi tarayıcıda kaydedildi, Whisper ile döküldü: refs/kaynak-videolar/honia_DfzI2HWtCA7_transkript.txt. Analiz: refs/honia-script-yapisi.md.
+- İskelet peter.visuals formülüyle aynı (zaten RUNBOOK'ta). Yeni: SÖZ zorunlu (ilk 10 sn'yi o tutar) + mikro döngü, açık döngü = ikinci kanca (soru değil beklenti büyüten cümle), tek istekli CTA, bölüm ilerleme çubuğu (deneme).
+- RUNBOOK §2 Kilit satırı "Kilit = SÖZ, zorunlu" oldu; formül bölümüne Honia maddeleri eklendi.
+- Türkiye ters yöne: ana videoya söz eki klibi, B bölümünden yorum sorusu çıkarıldı (tek istek), 5 deneme kancası ≥75 + söz cümleleri NOTES.md'de.

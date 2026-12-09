@@ -171,7 +171,7 @@ Ata: "Her video hem Reels hem deneme Reels… asıl olay varyasyon: hook, animas
 | Bölüm | Süre | Görevi | Avatar? |
 |---|---|---|---|
 | 1. Kanca | 0–3 sn | Selamsız, ilk kelimeden konuya gir. Tek kişiye, net bir derde seslen. Somut rakam. Cevabı verme, merak boşluğu aç. | EVET |
-| 2. Kilit | 3–8 sn | "Sonuna kadar izlersem ne kazanırım?" sorusunu tek cümleyle cevapla + yol haritası ("iki tuzak var, ikincisini kimse söylemiyor"). Kancayı tekrar etme, ilerlet. | evet (kancayla aynı parça) |
+| 2. Kilit = SÖZ | 3–8 sn | **ZORUNLU (Honia, Ata 9 Ara):** "Sonuna kadar izlersem ne kazanırım?" sorusunu tek cümleyle cevapla + yol haritası ("iki tuzak var, ikincisini kimse söylemiyor") + mikro döngü ("nedenini birazdan söyleyeceğim"). Kanca kaydırmayı durdurur, söz 10. saniyeyi geçirir. Kancayı tekrar etme, ilerlet. Sözsüz senaryo FAIL. | evet (kancayla aynı parça) |
 | 3. Blok 1 | ~10 sn | Tek fikir. Önce söyle, sonra rakam/örnekle göster. | hayır (grafik) |
 | 4. Ara kanca 1 | 1 cümle | Sıradakini büyüt / beklentiyi ters çevir / soru sor / atlarsa kaybını söyle. | vurgu adayı |
 | 5. Blok 2 | ~10 sn | Tek fikir, somut örnek. | hayır |
@@ -183,6 +183,8 @@ Avatar parçaları (§3) doğal olarak: [Kanca+Kilit], 1–2 ara kancadan biri, 
 Ara kancada görüntü de değişsin (yeni sahne düzeni, zoom, SFX) — söz ve görüntü birlikte "yeni bölüm" desin.
 **Viral formül referansı (peter.visuals reel'i, 142 B izlenme, Ata 22 Eki — refs/viral-formul.md):** Kanca → Söz → Değer 1 → Açık döngü 1 → Değer 2 → Açık döngü 2 → Değer 3 → CTA.
 - Açık döngü 1 ilk değerin bitiminde (~%35), "ama bir şey daha var" türü; açık döngü 2 son değerin önünde (~%60). İzleyici tam gidecekken açılır.
+- **Honia Kader reel'i (DfzI2HWtCA7, Ata 9 Ara — refs/honia-script-yapisi.md) ekledi:** açık döngü bir "ikinci kanca"dır; soru biçimi ("Bu neden önemli?") yerine beklenti büyüten cümle daha güçlü ("ve bu hâlâ işin kötü kısmı değil", "asıl olay ondan sonra oldu"). Döngü İKİ kez kurulur. CTA'yı sonuna kadar kalan en sıcak izleyiciye yaz; tek istek (soru + gönder gibi çift istek yok).
+- **Bölüm ilerleme çubuğu (deneme):** sayılı yapıda ("3 sebep") üst ortada "1/3 ▬▬▬" dolan çizgi. Önce 1 deneme Reels'te test; kazanırsa ana kurguya girer.
 - **Döngü anı = desen kırılması:** ekran 1–1,5 sn tamamen değişir (ör. karanlık zemin + sadece döngü cümlesi büyük kinetik yazı), sonra eski düzene döner. Masa stilinde: "masa lambası söner" — karanlık masa, sadece cümle.
 - **Kalıcı harita:** videonun tamamı tek bir büyüyen nesne/şema üzerinde ilerler (her bölüm bir düğüm/nesne ekler). Kapanışta kamera geri çekilir, bütün harita tek karede görünür
   (masa stilinde: masadaki her şeyin üstten tek karesi) → kaydetmelik/ekran görüntülük özet. CTA tek kalır ("gönder"); harita sadece görüntüdür, ayrı bir istek eklenmez.
