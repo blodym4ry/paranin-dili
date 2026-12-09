@@ -17,6 +17,11 @@ from faster_whisper import WhisperModel
 a = np.frombuffer(subprocess.check_output(['ffmpeg','-loglevel','error','-i',hook,'-ar','16000','-ac','1','-f','s16le','-']), np.int16).astype(np.float32) / 32768
 m = WhisperModel('/root/models/whisper-turbo', compute_type='int8')
 W = [(w.word.strip(), w.start, w.end) for s in m.transcribe(a, language='tr', word_timestamps=True)[0] for w in s.words]
+M2 = []
+for w in W:
+    if M2 and (w[0].startswith('.') or w[0].startswith(',')) and w[0][1:2].isdigit(): M2[-1] = (M2[-1][0] + w[0], M2[-1][1], w[2])
+    else: M2.append(w)
+W = M2
 R.WORDS = W
 G = []; cur = []
 for w in W:
