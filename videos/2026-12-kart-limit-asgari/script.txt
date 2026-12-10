@@ -1,6 +1,5 @@
-Borcun aynı, ama bu ay asgari ödemen neden beş bin lira arttı?
-Sebebi borcun değil, kartının limiti.
-Asgari ödeme, harcadığın paraya göre değil, kartının limitine göre hesaplanıyor.
+Kredi kartının limiti yüz bin lirayı geçtiyse, aynı borca beş bin lira fazla asgari ödüyor olabilirsin.
+Çünkü asgari ödeme, harcadığın paraya göre değil, kartının limitine göre hesaplanıyor.
 Peki limit kaçı geçince ne oluyor?
 Limitin yüz bin liraya kadarsa, borcunun yüzde yirmisi.
 Yüz binin üstündeyse, yüzde otuz.
