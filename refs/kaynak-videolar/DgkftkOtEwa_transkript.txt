@@ -1,0 +1,25 @@
+[0.0] Hangi meslekler büyüyecek, hangileri küçülecek?
+[2.2] Dünya Ekonomik Forumu'nun İşlerin Geleceği 2027 raporu buna çok güzel cevaplar veriyor.
+[6.6] Rapora göre en çok yeni iş yazılımcıları değil 12 milyonla tarım işlerine açılacak.
+[10.7] En hızlı büyüyen 15 meslekten 10'u dijital ya da veri işi.
+[13.9] Listemizin başında %44'lü güvenlik yönetim uzmanları var.
+[16.8] 10'u %43 büyümeyle sürüş tomasyonu uzmanları ve %38'le yapay zeka uzmanları takip ediyor.
+[21.6] Sayıcı en çok iş ise tarlada, şantiyede ve hastanede olacak.
+[24.7] İnşaatta 10, hemşirelikte ise 8 milyon yeni iş bekleniyor.
+[27.7] En hızlı küçülen mesleklerin çoğu ise masa başı işler.
+[30.4] Başta %30'da posta çalışanları ve %26 ile veri girişi memurları var.
+[34.4] Bir dönümün gözde mesleği web giriştiricileri bile %22 ile listede.
+[38.1] Sayıca en büyük iş kaybı ise 11 milyonu kasiyerlerde olacak.
+[41.5] Toplamda ise açılan iş kaybolandan fazla.
+[43.7] Bu rapor için 1500'den fazla büyük işverenine sormuşlar.
+[46.3] 2032 yılına kadar 217 milyon yeni iş açılmasını, 128 milyon işinde kaybolmasını bekliyorlar.
+[51.3] Peki bunun ne kadar yapay zeka yüzünden?
+[53.0] Rapora göre yapay zeka 19 milyon yeni iş açıyor, 18 milyon işini ortadan kaldırıyor.
+[57.7] Yani yapay zeka işleri azaltmıyor, bir yerden alıp başka bir yere taşıyor.
+[61.4] Peki mesleği küçülen biri ne yapacak?
+[63.2] Aklı ilk keden benzer bir şey geçmek olacaktır.
+[65.5] Ama rapora göre küçülen işlere çok benzeyen işlerin neredeyse yarısı da küçülüyor.
+[69.1] Ama eğer mesleğiniz büyüyen gruptaysa durum çok daha farklı.
+[72.2] Size çok benzeyen işlerin yalnızca onda biri küçülüyor.
+[74.3] Yani sormanız gereken soru sadece yapay zeka işimi alır mı değil,
+[77.5] geçebileceğim işlerde büyüyor mu olmalı?

@@ -9,6 +9,10 @@ Kanıt = rakip reelin kendi hesap medyanına göre kaç kat izlendiği (outlier)
 - [>] ŞU AN (Ata 23 Eki): "Bir sonraki zenginleşme tarihi" — seçim ekonomisi döngüsü (kaynak: Yatırım 101 Shorts u8tRCB5b-g0, 659 B izlenme). Açı: kaynağa yakın, garanti/tavsiye dili yok. Lacivert balıkçı yaka, karanlık hip-hop, masa üstü dosya. — REEL
 - [x] 2026-12-09 2026-12-16-kredi-sigorta-iadesi — Krediyi erken kapattıysan hayat sigortası prim iadesi (plan.json 16 Ara konusu; otomatik oturum) — REEL
 <!-- 9 Ara 2026 — Ata'nın gönderdiği "patlamış" reeller (kendi hesap ortalamasının katları; refs/ata_linkleri_2026-12-09.md). Bu blok aşağıdaki eski listelerin ÖNÜNDE. Konu aynı, senaryo/rakam/kurgu bizim; rakamlar üretim günü resmi kaynaktan doğrulanır. -->
+- [~] 2026-12-10 2026-12-kart-limit-asgari — senaryo+ses onaylı, avatar Turbo gönderildi (kuyruk #2)
+- [~] 2026-12-10 2026-12-turkiye-ters-yone — senaryo onaylı (Ata 14:40), ses sırada
+- [ ] YENİ (Ata 10 Ara 14:40): Mesleğin gelecekte ne olacak? — WEF İşlerin Geleceği raporu (yagizgoksugurr DgkftkOtEwa, 79 sn; 965 beğeni / 2.801 paylaşım → paylaşım oranı çok yüksek). Transkript refs/kaynak-videolar/DgkftkOtEwa_transkript.txt. Rakamları WEF raporundan doğrula. Kapı: kimlik ("mesleğin X ise") + somut rakam; YZ kapsamına uyuyor — REEL
+- [ ] YENİ (Ata 10 Ara 14:45): Bitcoin 1 milyon dolar olabilir mi? (odesai Dfc5rwNNRiM, İngilizce, 91 sn, 4.812 beğeni / 1.358 paylaşım). Kurgu: 1 Mn $ × 21 Mn adet ≈ 21 trilyon $ < altın ~29 trilyon; fiyat değer kazanmadan da paranın değer kaybıyla artar (ABD ev 235→420 bin $); merkez bankaları 2022'den beri 4.000+ ton altın aldı. Bizde TL açısı + güncel rakamlar, tahmin/tavsiye dili yok. Transkript refs/kaynak-videolar/Dfc5rwNNRiM_transkript.txt — REEL
 - [x] 2026-12-09 2026-12-banka-iade — Kart aidatı + dosya masrafı iadesi — 16 Ara 19:45 + 5 deneme 16–17 Ara — REEL
 - [ ] 1. Kart borcunu 1 gün geç ödersen neden ~850 TL faiz (caglasekerc DfcQQhisJPC, 3,3 Mn, 7,8x) — senaryo hazır: videos/2026-12-kart-1-gun — REEL
 - [ ] 2. Kart limitin arttı, asgari ödemen arttı — BDDK 19.11.2026 limit kademesi %20/%30/%40 (caglasekerc DgsYqAOiG5U, 8 Ara, 1,6 Mn bir günde, 3,8x) — EN TAZE — REEL
