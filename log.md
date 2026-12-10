@@ -136,3 +136,4 @@
 
 - 9 Ara 23:50 — kart-1-gün ana klip (43071d08, 57,9 sn) + kanca c1–c5 indi; ana video comic stil render edildi (bozuk kare 0, -14,4 LUFS), Ata'ya onaya gönderildi. Kredi: 34 → 27 (klipler tamamlandıkça düşüyor; Turbo testi 449ec7a4 hâlâ işleniyor). Ata 23:17: "tekrar çekim olayına son" — RUNBOOK HEYGEN KREDİ DİSİPLİNİ (3) güncellendi.
 - 10 Ara 09:00 — Turbo testi 449ec7a4 bitti (4,25 sn, kart-h5). Pro c5 ile yan yana: görüntü/dudak senkronu gözle ayırt edilemiyor. Kredi Turbo bitiminde 27'de kaldı (düşüş görülmedi → HeyGen kesintiyi gönderimde/düzensiz yapıyor, birebir ölçüm temiz çıkmadı). HeyGen'in yayımlanan tarifesi: 1080p Turbo 20 kredi/dk, Pro 40 kredi/dk → Turbo yarı fiyat. Ata'ya pro_vs_turbo.mp4 + maliyet tablosu gönderildi; Turbo'yu varsayılan yapmak için Ata onayı bekleniyor.
+- 10 Ara 12:30 — Ata: "Hiçbir fark yok. En ucuzunu kullanalım" → avatar motoru kalıcı olarak heygen-avatar-6-turbo (RUNBOOK güncellendi).
