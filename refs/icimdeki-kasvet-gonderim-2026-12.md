@@ -29,7 +29,8 @@ Kaynak: YouTube KG9MLOuWFTA, "Claude'la Açtığım Animasyon Hesabı Ayda 38.00
 - Not: Metricool paylaşım sayısı eksik/gecikmeli olabilir. Emekli promosyonu 236 B izlenmede yalnız 277 paylaşım gösteriyor.
 
 ## Bize uyarlanacaklar
-1. YAYIN ÖNCESİ KAPI'ya bir kapı eklenir: senaryo "Bunu, <kişi> arkadaşına gönder" cümlesini zorlamadan doğuruyor mu? Somut bir kişi (anne, emekli baba, kredi kartı borcu olan arkadaş) yoksa video yapılmaz.
+1. YAYIN ÖNCESİ KAPI'ya bir kapı eklenir: izleyici videoyu bitirince aklına göndereceği BİRİ geliyor mu? Bu bir kitle daraltma değil. Kitle geniş kalır: AI kullanan, kripto tutan, ilk işine giren, girişimci, öğrenci, dolar/altın takip eden, büyük şirket hikâyesi seven herkes. Ata 12 Ara: "Sadece bu kitlelere video yapmıyoruz. Kitlelerimiz daha geniş olmalı."
+   Test: konu ne kadar geniş olursa olsun, izleyicide "bunu şuna atayım" hissini doğuran bir bilgi, rakam ya da his var mı? Örnek: Mythos → "Yapay zekâyı hâlâ oyuncak sanan arkadaşına" (63 B, 1000'de 25 gönderim).
 2. İlk cümle "sen" veya bir sahneyle açılır, öğüt/haberle açılmaz. Hook'lar kapı 2'de buna göre puanlanır.
 3. Tutan konunun klonu 2 hafta içinde yapılmaz. Bunun yerine aynı kitleye farklı bir konu seçilir. Örnek: emekli promosyonu → emekli için başka bir para kalemi.
 4. Süre: 33–43 sn'den kaçın. Ya ≤33 sn kısa versiyon, ya hikâyeyi tamamlayan uzun versiyon.
