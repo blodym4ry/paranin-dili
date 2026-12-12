@@ -5,7 +5,7 @@ Kaynak: HeyGen müzik kataloğu (search_audio_sounds), Ata dinleyip onayladı. S
 Panel SFX (HeyGen SFX kataloğu): kit/foley/oneshot/p_*.wav — p_whoosh (hava/kısa), p_whoosh_bas, p_boom, p_klik (klik/tik). Spec'te 'f:p_whoosh' gibi.
 
 ## 12 Ara 2026 — 6 yeni parça (Ata 19:25: "hepsini kullan, kategoriye uyan hangisiyse")
-HeyGen müzik kataloğu (Astral). Dosyalar kit/muzik/ altına `muzik_A1.wav` … `muzik_A6.wav` adıyla girecek (indirme bekliyor).
+HeyGen müzik kataloğu (Astral). Dosyalar kit/muzik/ altına `muzik_A1.m4a` … `muzik_A6.m4a` (12 Ara 23:30 eklendi).
 | Dosya | HeyGen id | Süre | Karakter | Kategori |
 |---|---|---|---|---|
 | muzik_A1 | a8a2bc8c7dfa495eb3e70b815937f749 | 87 sn | karanlık belgesel, ölçülü yaylılar, merak | hikâye / merak (yapay zekâ, tarih, şirket hikâyesi) |
