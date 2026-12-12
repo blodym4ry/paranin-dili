@@ -160,3 +160,4 @@
 - Ses commit 47ac71b. Avatar (olive_glasses, Turbo): ANA be66a24f006cc5b0e31cc572397b29c6 · H1 6c5782d5ba4a335cb5093893d294dd23 · H2 fcb6800d3b54e2a71cd54a1ee3dfee9f · H3 f420f21648e864dd88b49ee6c57d6466 · H4 a8ab4e887e57e1de7d307c36afc644bc · H5 937819136e0ac19b587c3c60706298ca
 - Müzik: ana onayli_3 (kişisel finans). Denemeler farklı parça: A2 (tuzak/fatura).
 - 13 Ara 01:40 — ZAMANLANDI (Ata "üretmeye başla"): emekli-taban ana 30 Ara 20:45 IG 465679033 + FB/TT/YT 465679044; T1–T5 31 Ara–4 Oca 21:00 (465679064/084/107/121/134). 21:00 seçildi: aynı gövde arası ≥24 sa. Ana müzik onayli_3, denemeler A2. T2 hızlı meme, T4 hızlı haber. Rakamlar kısaltıldı (23.552, 5 MLN). T3 kapağındaki "July" takvim emojisi değiştirildi. Medya commit 445c41f.
+- 13 Ara 02:20 — Ata: 'bes' sahnesinde kişi ızgarası 5.000.000 yazısına biniyordu. Izgara küçültüldü (40px, 5 sıra), rakam/etiket aşağı alındı; ana + 5 deneme yeniden üretildi, Metricool medyaları güncellendi.

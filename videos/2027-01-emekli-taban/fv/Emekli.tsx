@@ -74,11 +74,11 @@ export const Bes: React.FC = () => {
   const n = 60, shown = Math.round(n * prog(f, t5 - 4, sec(fps, 1.2), ease.out));
   return (
     <Cam f={f} from={s0} hits={[t23]}>
-      <div style={{ ...abs(150, 560), width: 700, display: "flex", flexWrap: "wrap", gap: 14 }}>
-        {Array.from({ length: n }, (_, i) => <div key={i} style={{ opacity: i < shown ? 1 : 0.08 }}><Person s={50} c={i < shown ? W : GRAY} /></div>)}
+      <div style={{ ...abs(150, 540), width: 700, display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "center" }}>
+        {Array.from({ length: n }, (_, i) => <div key={i} style={{ opacity: i < shown ? 1 : 0.08 }}><Person s={40} c={i < shown ? W : GRAY} /></div>)}
       </div>
-      <div style={{ ...abs(X0, 940), width: WD }}><Num v={`${tl(cnt(f, t5 - 4, sec(fps, 1.2), 0, 5000000))}`} size={110} color={W} /></div>
-      {f >= t23 - 3 && <div style={{ ...abs(X0, 1060), width: WD, textAlign: "center", ...pop(f, t23 - 3, { from: 1.3 }) }}><Tag text="HEPSİ 23.552 TL" color={GOLD} size={46} /></div>}
+      <div style={{ ...abs(X0, 900), width: WD }}><Num v={`${tl(cnt(f, t5 - 4, sec(fps, 1.2), 0, 5000000))}`} size={110} color={W} /></div>
+      {f >= t23 - 3 && <div style={{ ...abs(X0, 1050), width: WD, textAlign: "center", ...pop(f, t23 - 3, { from: 1.3 }) }}><Tag text="HEPSİ 23.552 TL" color={GOLD} size={46} /></div>}
       <Flash f={f} at={[t23]} color={GOLD} />
     </Cam>
   );
