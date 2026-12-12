@@ -152,3 +152,5 @@
 - 12 Ara 03:40 — TSMC (street_hoodie_seated) + hayalet (navy_turtleneck) avatar Turbo gönderildi: ana + 5 kanca her biri (ses commit debd7f8). ID: /home/claude/pd_work/avatar_ids.txt. FV kurgu: Keyframes reels/tsmc, reels/hayalet.
 
 - 12 Ara 04:06 — ZAMANLANDI (Ata 01:55 "üret ve zamanla"): TSMC ana 24 Ara 20:45 IG 464722802 + FB/TT/YT 464722813; T1–T5 25–29 Ara 20:45 (464723259/270/298/318/332). Hayalet ana 25 Ara 17:45 IG 464722832 + FB/TT/YT 464722844; T1–T5 26–30 Ara 17:45 (464723369/398/429/451/490). Kural: günde en fazla 3, en az 3 sa ara, aynı video günde 1, aynı gövde arası en az 24 sa. Ana: avatarsız ilk 3 sn (--pipfrom 3); denemeler avatar kancalı (A/B testi). T4 hizli haber, T2 hizli meme. Medya commit 2c27bce.
+
+- 12 Ara 19:30 — Ata: hayalet arızada yuvarlak PIP'e kafa sığmıyordu (navy_turtleneck yakın çekim). avatar_panel.py'ye --pipcrop eklendi; navy için 900:900:110:210. Hayalet ana + 5 deneme yeniden üretildi, Metricool medyaları güncellendi. Ata iki videoyu onayladı. Müzik: hep onayli_1/3 kullanılıyordu (HeyGen katalog); yeni aday listesi Ata'ya gönderildi.
