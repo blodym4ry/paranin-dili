@@ -1,0 +1,68 @@
+# Emekli taban maaş: Ocak zammı otomatik gelmiyor. Ses: HeyGen ham, cümle cümle.
+== hook | ground: dark
+*Emekli* annen
+ya da baban
+*taban* maaş alıyorsa,
+*Ocak* zammı ona
+*kendiliğinden*
+gelmiyor.
+== bes | ground: dark
+Yaklaşık *5* milyon
+emekli,
+bugün *23.552* lira
+alıyor.
+== asil | ground: dark
+Ama bu, onların
+*asıl* maaşı değil.
+== kok | ground: dark
+Örneğin *2008'den* sonra
+emekli olmuş bir
+SSK emeklisinin
+*kök* maaşı,
+*9.130* lira.
+Aradaki *farkı*
+*devlet* tamamlıyor.
+== nereye | ground: dark
+Peki Ocak'taki zam
+*nereye* ekleniyor?
+*Kök* maaşa.
+== zam | ground: dark
+Temmuz'dan Kasım'a
+enflasyon yüzde
+*9,49* oldu.
+Zammın bu kısmı
+*kesinleşti.*
+Kök maaş *9.130*
+liraysa,
+zamla yaklaşık
+*10* bin lira
+oluyor.
+Yani hâlâ
+*23.552'nin*
+çok altında.
+== kanun | ground: dark
+*Meclis* yeni bir
+kanun *çıkarmazsa,*
+taban maaş alan
+emeklinin eline geçen para
+*değişmiyor.*
+*Temmuz'da* da
+böyle oldu:
+zam *açıklandı,*
+taban maaş ancak
+ay sonundaki *kanunla*
+yükseldi,
+farklar *Ağustos'ta*
+yattı.
+== son | ground: dark
+Kesin zam oranını,
+*5* Ocak'taki
+enflasyon verisi
+*belirleyecek.*
+Taban maaşı ise
+*Meclis.*
+== close | ground: dark
+Bunu,
+taban maaş alan
+emekli anne babası olan
+*arkadaşına* gönder.

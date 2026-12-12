@@ -8,7 +8,7 @@ import argparse, os, subprocess, tempfile
 R = '/home/claude/paranin-dili'
 FB = f'{R}/kit/fonts/ttf/inter-tight-latin-900-normal.ttf'
 FI = f'{R}/kit/fonts/ttf/inter-bold-tr.ttf'
-MUZ = f'{R}/kit/muzik/onayli_1.m4a'
+MUZ = os.environ.get('DK_MUZIK', f'{R}/kit/muzik/onayli_1.m4a')
 
 
 def run(c): subprocess.run(c, check=True)

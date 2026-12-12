@@ -154,3 +154,8 @@
 - 12 Ara 04:06 — ZAMANLANDI (Ata 01:55 "üret ve zamanla"): TSMC ana 24 Ara 20:45 IG 464722802 + FB/TT/YT 464722813; T1–T5 25–29 Ara 20:45 (464723259/270/298/318/332). Hayalet ana 25 Ara 17:45 IG 464722832 + FB/TT/YT 464722844; T1–T5 26–30 Ara 17:45 (464723369/398/429/451/490). Kural: günde en fazla 3, en az 3 sa ara, aynı video günde 1, aynı gövde arası en az 24 sa. Ana: avatarsız ilk 3 sn (--pipfrom 3); denemeler avatar kancalı (A/B testi). T4 hizli haber, T2 hizli meme. Medya commit 2c27bce.
 
 - 12 Ara 19:30 — Ata: hayalet arızada yuvarlak PIP'e kafa sığmıyordu (navy_turtleneck yakın çekim). avatar_panel.py'ye --pipcrop eklendi; navy için 900:900:110:210. Hayalet ana + 5 deneme yeniden üretildi, Metricool medyaları güncellendi. Ata iki videoyu onayladı. Müzik: hep onayli_1/3 kullanılıyordu (HeyGen katalog); yeni aday listesi Ata'ya gönderildi.
+
+## 2026-12-13 · emekli-taban üretim
+- FV sahneleri yazıldı (Emekli.tsx), kareler kontrol edildi, tam render başladı.
+- Ses commit 47ac71b. Avatar (olive_glasses, Turbo): ANA be66a24f006cc5b0e31cc572397b29c6 · H1 6c5782d5ba4a335cb5093893d294dd23 · H2 fcb6800d3b54e2a71cd54a1ee3dfee9f · H3 f420f21648e864dd88b49ee6c57d6466 · H4 a8ab4e887e57e1de7d307c36afc644bc · H5 937819136e0ac19b587c3c60706298ca
+- Müzik: ana onayli_3 (kişisel finans). Denemeler farklı parça: A2 (tuzak/fatura).
