@@ -161,3 +161,4 @@
 - Müzik: ana onayli_3 (kişisel finans). Denemeler farklı parça: A2 (tuzak/fatura).
 - 13 Ara 01:40 — ZAMANLANDI (Ata "üretmeye başla"): emekli-taban ana 30 Ara 20:45 IG 465679033 + FB/TT/YT 465679044; T1–T5 31 Ara–4 Oca 21:00 (465679064/084/107/121/134). 21:00 seçildi: aynı gövde arası ≥24 sa. Ana müzik onayli_3, denemeler A2. T2 hızlı meme, T4 hızlı haber. Rakamlar kısaltıldı (23.552, 5 MLN). T3 kapağındaki "July" takvim emojisi değiştirildi. Medya commit 445c41f.
 - 13 Ara 02:20 — Ata: 'bes' sahnesinde kişi ızgarası 5.000.000 yazısına biniyordu. Izgara küçültüldü (40px, 5 sıra), rakam/etiket aşağı alındı; ana + 5 deneme yeniden üretildi, Metricool medyaları güncellendi.
+  Yeni Metricool id'leri: ana IG 465702849, FB/TT/YT 465702857; T1–T5 465702871/910/927/936/951. Medya commit ad55003.
