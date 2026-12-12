@@ -1,0 +1,76 @@
+# Hayalet arıza: sanayide olmayan arızaya ödenen para. Ses: HeyGen ham, cümle cümle.
+== hook | ground: dark
+*Arabanı* sanayiye / götürdüysen
+ve *fatura* / 5 haneli çıktıysa,
+hiç *olmayan*
+bir *arızayı*
+ödemiş *olabilirsin.*
+== fark | ground: dark
+Bir aileden *tamir* için
+*270* bin lira / istendi.
+Başka bir usta,
+aynı işi
+*1500* liraya / yaptı.
+== ad | ground: dark
+Sektörde bunun
+bir *adı* var:
+*hayalet* arıza.
+== konya | ground: dark
+*Konya'da,*
+motor kapağı *açılacak*
+denilen bir arabaya
+*60* bin lira / masraf çıkarıldı.
+*Ekspertizde* sorun,
+*2500* liralık
+çatlak bir *boru* çıktı.
+== sisli | ground: dark
+İstanbul *Şişli'de*
+bir sürücü,
+lastik ve rot balans için
+*12* bin lira / ödedi.
+Araç *kamerası,*
+çalışanların arıza
+*uydurduğu* konuşmayı
+kaydetti,
+*3* çalışan / gözaltına alındı.
+== ne | ground: dark
+Peki aynısı
+*sana* olursa
+ne *yapacaksın?*
+== adim | ground: dark
+*1.* Büyük bir fatura
+çıktıysa, hemen
+onay *verme.*
+Aracı *ekspertize*
+ya da ikinci bir
+*ustaya* göster.
+*2.* İş emrini
+ve teslim *fişini*
+mutlaka al.
+Arıza ve yapılacak işlem
+*yazılı* olsun.
+*3.* Fazla ödediysen,
+*186* bin liranın
+altındaki uyuşmazlıkta,
+*e-Devlet'ten*
+tüketici hakem *heyetine*
+*ücretsiz* başvurabilirsin.
+== kayseri | ground: dark
+*Kayseri'de* bir sürücü,
+servisin sonradan
+*yükselttiği* fiyatın
+yaklaşık *67* bin liralık
+*farkını,*
+hakem heyetinden
+geri *aldı.*
+== oyun | ground: dark
+Aynı oyun *kombide,*
+*klimada* ve
+beyaz *eşyada* da / oynanıyor.
+Dürüst usta *çok,*
+yine de ikinci bir göz
+*ucuzdur.*
+== close | ground: dark
+Bunu,
+arabası sanayide olan
+*arkadaşına* gönder.

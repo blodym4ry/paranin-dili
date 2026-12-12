@@ -5,7 +5,7 @@ Full Visual render'ının üstüne aynı sesle lipsync edilmiş tam boy avatar v
 - Vurgu aralıklarında HERO kart (210,510,660x908, köşe 40; iki satırlık altyazının altında kalır) + altın çerçeve; o sırada PIP gizli.
 - İsteğe bağlı --fullopen S: ilk S sn (≤1,5) tam ekran, 0,4 sn'de HERO'ya küçülür (yalnız kanca açılışı).
 Tam ekran avatar başka hiçbir yerde YOK.
-Kullanım: avatar_panel.py <fv.mp4> <avatar.mp4> <out.mp4> "a-b,c-d" [--fullopen 1.0]"""
+Kullanım: avatar_panel.py <fv.mp4> <avatar.mp4> <out.mp4> "a-b,c-d" [--fullopen 1.0] [--pipfrom 3.0]"""
 import sys, subprocess, os
 from PIL import Image, ImageDraw
 fv, av, out, segs = sys.argv[1:5]
@@ -26,7 +26,8 @@ mk()
 en = lambda L: '+'.join(f'between(t,{a:.3f},{b:.3f})' for a, b in L) or '0'
 hero = [h for h in H if not (fo and h[0] == 0.0)] if fo else H
 heroall = H
-pip_off = en(heroall)
+pf = float(sys.argv[sys.argv.index('--pipfrom') + 1]) if '--pipfrom' in sys.argv else 0.0
+pip_off = en(heroall) + (f'+between(t,0,{pf:.3f})' if pf else '')  # --pipfrom S: ilk S sn avatar yok (Ata 11 Ara: ilk 3 sn nesne + iddia)
 fc = [
  "[1:v]fps=60,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1," + ("split=3[a1][a2][a3]" if fo else "split=2[a1][a2]"),
  "[a1]crop=560:560:250:400,scale=212:212,format=yuva444p[p0];[p0][2:v]alphamerge[pip]",

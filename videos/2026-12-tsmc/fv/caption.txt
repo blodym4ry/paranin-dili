@@ -1,0 +1,59 @@
+# TSMC: Apple ve Nvidia'nın çipini yapan şirket. Ses: HeyGen ham, cümle cümle.
+== hook | ground: dark
+Baban *Apple'ı* / biliyordu,
+sen *Nvidia'yı* / biliyorsun.
+İkisinin de *çipini*
+yapan şirketin *adını*
+ise çoğu kişi
+hiç *duymadı.*
+== adi | ground: dark
+Şirketin adı *TSMC.*
+*Tayvan'da,*
+başkasının tasarladığı
+çipi *üreten*
+bir *fabrika* şirketi.
+== uretim | ground: dark
+*Apple,* Nvidia ve AMD
+çipi *tasarlıyor,*
+ama kendisi *üretmiyor.*
+Üretimi *TSMC* yapıyor.
+== pay | ground: dark
+Peki, şirketin
+*büyüklüğü* nedir?
+Dünyada sipariş üzerine
+çip *üretimine* giden
+her *4* dolardan
+yaklaşık *3* doları,
+bu *şirkete* gidiyor.
+== kar | ground: dark
+Asıl *şaşırtıcı*
+rakam ise *kârda.*
+Üçüncü *çeyrekte*
+*46,7* milyar dolar / satış yaptı,
+*23,6* milyar dolar / net kâr bıraktı.
+Yani sattığı her *2*
+dolardan *birini,*
+kâr olarak *tutuyor.*
+== buyume | ground: dark
+Net kârı bir yılda
+yüzde *68,7* arttı,
+çünkü yeni *yapay* zekâ
+çiplerinin *çoğu*
+bu *fabrikalardan* çıkıyor.
+== risk | ground: dark
+Ama bir *risk* var:
+üretimin büyük kısmı
+tek bir *adada.*
+Amerika da bu yüzden,
+*Arizona'da* TSMC
+fabrikaları *kurduruyor.*
+== yol | ground: dark
+Telefonundaki *çipin* de,
+*ChatGPT'yi* çalıştıran
+çipin de yolu,
+büyük ihtimalle
+*Tayvan'dan* geçiyor.
+== close | ground: dark
+Bunu,
+yapay zekâ *hisselerini*
+konuşan *arkadaşına* gönder.

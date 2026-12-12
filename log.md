@@ -148,3 +148,5 @@
 - 11 Ara — Analiz: refs/neden-patlamiyor-2026-12.md (sıfırlar = aynı gövde 2 sa sonra; takılma = ilk kare yüz; 3 öneri + 2 haftalık test).
 
 - 12 Ara 02:15 — TSMC + hayalet arıza: senaryo onaylı (Ata 01:55, okunuşlar TSMC "Ti Es Em Si", Nvidia "Envidya", AMD "Ey Em Di"). Ses v3 cümle cümle (seed 7, boost 0.5), ses_qa temiz (TSMC harf harf okunuşu ve "e devlet" tek harf işaretleri kabul). Ana: TSMC 69,6 sn, hayalet 79,9 sn. 5 kanca sesi hazır (hookscore en iyi 80/83). Ses Ata onayında; avatar gönderilmedi. Kredi 404.
+
+- 12 Ara 03:40 — TSMC (street_hoodie_seated) + hayalet (navy_turtleneck) avatar Turbo gönderildi: ana + 5 kanca her biri (ses commit debd7f8). ID: /home/claude/pd_work/avatar_ids.txt. FV kurgu: Keyframes reels/tsmc, reels/hayalet.
