@@ -17,3 +17,5 @@ HeyGen müzik kataloğu (Astral). Dosyalar kit/muzik/ altına `muzik_A1.m4a` …
 | onayli_1 | c3940c669848411f9260e84786efa54f | 97 sn | elektronik ambient | genel ekonomi / makro |
 | onayli_3 | 9b0311a672ca4e618bca03f2f683b781 | 60 sn | yavaş yükselen | kişisel finans / maaş / emekli |
 Kural: önce kategoriye uyan parça; aynı kategori arka arkaya gelirse o kategorinin ikinci adayı ya da en yakın kategori. Art arda iki videoda aynı parça YOK. Aynı videonun denemelerinde ana videodan farklı parça.
+
+- Seviye: A1–A6 -15 LUFS'a eşitlendi (onayli_1 -18, onayli_3 -15). Karışımda muzik kazancı aynı kalabilir.
