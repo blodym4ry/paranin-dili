@@ -150,3 +150,5 @@
 - 12 Ara 02:15 — TSMC + hayalet arıza: senaryo onaylı (Ata 01:55, okunuşlar TSMC "Ti Es Em Si", Nvidia "Envidya", AMD "Ey Em Di"). Ses v3 cümle cümle (seed 7, boost 0.5), ses_qa temiz (TSMC harf harf okunuşu ve "e devlet" tek harf işaretleri kabul). Ana: TSMC 69,6 sn, hayalet 79,9 sn. 5 kanca sesi hazır (hookscore en iyi 80/83). Ses Ata onayında; avatar gönderilmedi. Kredi 404.
 
 - 12 Ara 03:40 — TSMC (street_hoodie_seated) + hayalet (navy_turtleneck) avatar Turbo gönderildi: ana + 5 kanca her biri (ses commit debd7f8). ID: /home/claude/pd_work/avatar_ids.txt. FV kurgu: Keyframes reels/tsmc, reels/hayalet.
+
+- 12 Ara 04:06 — ZAMANLANDI (Ata 01:55 "üret ve zamanla"): TSMC ana 24 Ara 20:45 IG 464722802 + FB/TT/YT 464722813; T1–T5 25–29 Ara 20:45 (464723259/270/298/318/332). Hayalet ana 25 Ara 17:45 IG 464722832 + FB/TT/YT 464722844; T1–T5 26–30 Ara 17:45 (464723369/398/429/451/490). Kural: günde en fazla 3, en az 3 sa ara, aynı video günde 1, aynı gövde arası en az 24 sa. Ana: avatarsız ilk 3 sn (--pipfrom 3); denemeler avatar kancalı (A/B testi). T4 hizli haber, T2 hizli meme. Medya commit 2c27bce.
