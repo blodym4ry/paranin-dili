@@ -163,3 +163,4 @@
 - 13 Ara 02:20 — Ata: 'bes' sahnesinde kişi ızgarası 5.000.000 yazısına biniyordu. Izgara küçültüldü (40px, 5 sıra), rakam/etiket aşağı alındı; ana + 5 deneme yeniden üretildi, Metricool medyaları güncellendi.
   Yeni Metricool id'leri: ana IG 465702849, FB/TT/YT 465702857; T1–T5 465702871/910/927/936/951. Medya commit ad55003.
 - 13 Ara 14:20 — meslekler (pilot, stok görüntü): Ata 'yapalım'. TTS 14 cümle + 5 kanca, ses_qa geçti (s06 ve h03 baştaki 'En' uzaması nedeniyle yeniden yazıldı; s11 '%44'ü' 0.18 sn kabul). Ana 66,4 sn. Ses onayı ve stok klipler bekleniyor (Pexels/Pixabay ağdan kapalı).
+- 14 Ara 01:00 — meslekler: Ata 'yapalım' (ses onayı). Ses commit 6f0dfb7. Avatar street_hoodie_seated Turbo: ANA bfff64adf615c829a96dff90bf4194f5 · H1 bb8532d4b2c24ef69abd70245cb5993b · H2 12636f199e8423258b34ff05ecb8817c · H3 fa4f4f96238683286dcb8ef3e814d6d3 · H4 9dee991ff5bab82b98207ce920585223 · H5 5c8d9cdfc4fa892bb62f21a1fa82ff74
