@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,6,2,2,80,80,560,1
+Style: CallY,Poppins,92,&H00000000,&H00000000,&H0033C8F5,&H0033C8F5,1,0,0,0,100,100,0,0,3,18,0,8,90,90,430,1
+Style: CallR,Poppins,92,&H00FFFFFF,&H00FFFFFF,&H003030E0,&H003030E0,1,0,0,0,100,100,0,0,3,18,0,8,90,90,430,1
+Style: CallG,Poppins,92,&H00FFFFFF,&H00FFFFFF,&H0050A030,&H0050A030,1,0,0,0,100,100,0,0,3,18,0,8,90,90,430,1
+Style: Src,Poppins,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2,0,8,90,90,580,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.54,Cap,,0,0,0,,MARKET KASASINDA ÇALIŞAN
+Dialogue: 0,0:00:01.54,0:00:02.30,Cap,,0,0,0,,BİRİNİ DÜŞÜN
+Dialogue: 0,0:00:02.30,0:00:03.62,Cap,,0,0,0,,ÖNÜMÜZDEKİ 6 YILDA
+Dialogue: 0,0:00:03.62,0:00:04.60,Cap,,0,0,0,,DÜNYADA EN ÇOK
+Dialogue: 0,0:00:04.60,0:00:06.01,Cap,,0,0,0,,KAYBOLACAK İŞ ONUNKİ
+Dialogue: 0,0:00:07.14,0:00:08.50,Cap,,0,0,0,,DÜNYA EKONOMİK FORUMU
+Dialogue: 0,0:00:08.50,0:00:09.88,Cap,,0,0,0,,1500'DEN FAZLA BÜYÜK
+Dialogue: 0,0:00:09.88,0:00:11.14,Cap,,0,0,0,,İŞVERENE SORDU
+Dialogue: 0,0:00:11.14,0:00:12.38,Cap,,0,0,0,,2032'YE KADAR
+Dialogue: 0,0:00:12.38,0:00:13.62,Cap,,0,0,0,,HANGİ İŞLER BÜYÜYECEK
+Dialogue: 0,0:00:13.62,0:00:14.69,Cap,,0,0,0,,HANGİLERİ KÜÇÜLECEK
+Dialogue: 0,0:00:15.24,0:00:17.06,Cap,,0,0,0,,KASİYERLİK 11 MİLYON
+Dialogue: 0,0:00:17.06,0:00:18.72,Cap,,0,0,0,,İŞLE KAYBIN BAŞINDA
+Dialogue: 0,0:00:18.72,0:00:19.68,Cap,,0,0,0,,AMA EN ÇOK
+Dialogue: 0,0:00:19.68,0:00:20.84,Cap,,0,0,0,,YENİ İŞ YAZILIMDA
+Dialogue: 0,0:00:20.84,0:00:21.51,Cap,,0,0,0,,AÇILMIYOR
+Dialogue: 0,0:00:22.20,0:00:23.70,Cap,,0,0,0,,TARLADA 12 MİLYON
+Dialogue: 0,0:00:23.70,0:00:25.16,Cap,,0,0,0,,ŞANTİYEDE 10 MİLYON
+Dialogue: 0,0:00:25.16,0:00:26.66,Cap,,0,0,0,,HASTANEDE 8 MİLYON
+Dialogue: 0,0:00:26.66,0:00:27.46,Cap,,0,0,0,,YENİ İŞ BEKLENİYOR
+Dialogue: 0,0:00:27.46,0:00:29.04,Cap,,0,0,0,,BİRKAÇ YIL ÖNCE
+Dialogue: 0,0:00:29.04,0:00:30.38,Cap,,0,0,0,,HERKESİN ÖNERDİĞİ MESLEK
+Dialogue: 0,0:00:30.38,0:00:31.12,Cap,,0,0,0,,İSE EN HIZLI
+Dialogue: 0,0:00:31.12,0:00:32.04,Cap,,0,0,0,,KÜÇÜLENLERDEN
+Dialogue: 0,0:00:32.04,0:00:33.95,Cap,,0,0,0,,WEB GELİŞTİRİCİLİĞİ %22
+Dialogue: 0,0:00:34.40,0:00:36.12,Cap,,0,0,0,,PEKİ YAPAY ZEKÂ
+Dialogue: 0,0:00:36.12,0:00:36.92,Cap,,0,0,0,,İŞLERİ YOK MU
+Dialogue: 0,0:00:36.92,0:00:37.64,Cap,,0,0,0,,EDİYOR
+Dialogue: 0,0:00:37.64,0:00:39.00,Cap,,0,0,0,,RAPORA GÖRE 19
+Dialogue: 0,0:00:39.00,0:00:40.28,Cap,,0,0,0,,MİLYON İŞ AÇIYOR
+Dialogue: 0,0:00:40.28,0:00:41.18,Cap,,0,0,0,,18 MİLYON İŞ
+Dialogue: 0,0:00:41.18,0:00:42.06,Cap,,0,0,0,,KAPATIYOR
+Dialogue: 0,0:00:42.06,0:00:44.04,Cap,,0,0,0,,YANİ İŞİ AZALTMIYOR
+Dialogue: 0,0:00:44.04,0:00:45.17,Cap,,0,0,0,,YERİNİ DEĞİŞTİRİYOR
+Dialogue: 0,0:00:45.68,0:00:46.94,Cap,,0,0,0,,ASIL SORUN ŞU
+Dialogue: 0,0:00:46.94,0:00:47.74,Cap,,0,0,0,,KÜÇÜLEN BİR İŞTEN
+Dialogue: 0,0:00:47.74,0:00:48.88,Cap,,0,0,0,,KAÇAN GENELDE ONA
+Dialogue: 0,0:00:48.88,0:00:49.66,Cap,,0,0,0,,BENZEYEN BİR İŞE
+Dialogue: 0,0:00:49.66,0:00:50.36,Cap,,0,0,0,,GEÇER
+Dialogue: 0,0:00:50.36,0:00:51.50,Cap,,0,0,0,,AMA O BENZER
+Dialogue: 0,0:00:51.50,0:00:52.88,Cap,,0,0,0,,İŞLERİN %44'Ü
+Dialogue: 0,0:00:52.88,0:00:53.55,Cap,,0,0,0,,DE KÜÇÜLÜYOR
+Dialogue: 0,0:00:54.22,0:00:55.20,Cap,,0,0,0,,KASİYERLER İÇİN İSE
+Dialogue: 0,0:00:55.20,0:00:56.22,Cap,,0,0,0,,BÜYÜYEN BENZER BİR
+Dialogue: 0,0:00:56.22,0:00:56.95,Cap,,0,0,0,,İŞ HİÇ YOK
+Dialogue: 0,0:00:57.46,0:00:58.72,Cap,,0,0,0,,YANİ SORMAN GEREKEN
+Dialogue: 0,0:00:58.72,0:00:59.22,Cap,,0,0,0,,SORU
+Dialogue: 0,0:00:59.22,0:01:00.16,Cap,,0,0,0,,YAPAY ZEKÂ İŞİMİ
+Dialogue: 0,0:01:00.16,0:01:00.96,Cap,,0,0,0,,ALIR MI DEĞİL
+Dialogue: 0,0:01:00.96,0:01:02.34,Cap,,0,0,0,,GEÇEBİLECEĞİM İŞLER BÜYÜYOR
+Dialogue: 0,0:01:02.34,0:01:02.94,Cap,,0,0,0,,MU
+Dialogue: 0,0:01:02.94,0:01:03.84,Cap,,0,0,0,,BUNU
+Dialogue: 0,0:01:03.84,0:01:05.50,Cap,,0,0,0,,İŞİNİ KAYBETMEKTEN KORKAN
+Dialogue: 0,0:01:05.50,0:01:06.45,Cap,,0,0,0,,ARKADAŞINA GÖNDER
+Dialogue: 1,0:00:00.00,0:00:05.90,CallY,,0,0,0,,{\fad(120,80)}EN ÇOK KAYBOLACAK İŞ
+Dialogue: 1,0:00:07.30,0:00:15.00,CallY,,0,0,0,,{\fad(120,80)}1.500+ İŞVEREN · 2032
+Dialogue: 1,0:00:16.00,0:00:18.60,CallR,,0,0,0,,{\fad(120,80)}KASİYER: −11 MİLYON
+Dialogue: 1,0:00:19.30,0:00:22.10,CallY,,0,0,0,,{\fad(120,80)}YAZILIM DEĞİL
+Dialogue: 1,0:00:22.40,0:00:23.65,CallG,,0,0,0,,{\fad(120,80)}TARLA +12 MİLYON
+Dialogue: 1,0:00:23.90,0:00:25.10,CallG,,0,0,0,,{\fad(120,80)}ŞANTİYE +10 MİLYON
+Dialogue: 1,0:00:25.40,0:00:27.40,CallG,,0,0,0,,{\fad(120,80)}HASTANE +8 MİLYON
+Dialogue: 1,0:00:31.90,0:00:34.30,CallR,,0,0,0,,{\fad(120,80)}WEB GELİŞTİRİCİ −%22
+Dialogue: 1,0:00:38.40,0:00:42.00,CallY,,0,0,0,,{\fad(120,80)}+19 MİLYON / −18 MİLYON
+Dialogue: 1,0:00:51.80,0:00:54.10,CallR,,0,0,0,,{\fad(120,80)}%44’Ü DE KÜÇÜLÜYOR
+Dialogue: 1,0:00:55.00,0:00:57.40,CallR,,0,0,0,,{\fad(120,80)}BÜYÜYEN BENZER İŞ: YOK
