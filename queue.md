@@ -76,3 +76,5 @@ Kanıt = rakip reelin kendi hesap medyanına göre kaç kat izlendiği (outlier)
 4. oguzhan.guzelkaralar DgNqO8ZxX4f — dolar ödeyen fonlar — 442 B (~1x). Fon adı vermeden eğitici.
 5. berenkayali Dg5H984Nekf — #Reklam Stablex — 95 B (~0,9x). EFT/FAST açısı.
 Hepsi HeyGen kredisine bağlı (0, yenilenme 7 Oca).
+6. mikes.ai Dg6hXnmCmIb — "Market crashing, 4 things to do" (ABD, Discord hunisi) — 44,6 B (~1,4x, 1 günlük; 15 Ara akşamı tekrar bak). "4 ay üst üste düşüş" yanlış (Eyl–Kas 3 ay). Açı: ABD borsası düşerken Türk yatırımcı neye bakmalı.
+7. oguzhan.guzelkaralar Dgsj5Ulgq0e — "Tarihin en büyük servet transferi" — 216 B (~0,5x, hesap medyanı ~440 B). Somut veri yok, hisse önerisi kokan hype. Önerilmedi; Ata isterse en sona.
