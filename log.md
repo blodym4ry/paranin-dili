@@ -169,3 +169,11 @@
 - 14 Ara 03:30 — Ata 02:49 'girişte avatar' kuralı: meslekler ana açılış avatar (0–5,9), 5 deneme avatar kanca klipleriyle açılıyor (T2/T4 üst stok + alt avatar bölünmüş ekran). Metricool 7 gönderi medyası güncellendi.
 - 14 Ara 03:45 — ZAMANLANDI kafe (Ata 'başla'): ana 31 Ara 14:45 IG 466912244 + FB/TT/YT 466912262; T1–T5 1–5 Oca 14:45 (466912301/328/366/422/448). Girişte avatar (navy), T2/T4 bölünmüş ekran. Müzik ana A2, deneme A6. Avatar: ana b85f08b3…, kancalar 5388d685/bf616ab5/64051dbc/f618fa7f/94dce412. NOT: konu sıcak (kaynak 12 Ara) ama takvim 30 Ara'ya kadar dolu; Ata isterse eski bir deneme yerine öne alınabilir.
 - 14 Ara 04:15 — Ata: müzik yüksek. meslekler + kafe (ana + 10 deneme) müzik 0.34→0.15 yeniden miks, Metricool güncellendi. RUNBOOK: müzik 0.15.
+
+## 14 Ara 2026 — Harç zammı (2027-01-harc-zammi) + rezerv sesleri
+- TTS: harç 12+5, rezerv 12+5; uzamalar kelime değişikliğiyle giderildi (harç 2/5/8; rezerv 3/4/5/9/10/11, kanca 5). ses_qa temiz. Sesler commit 00276ce.
+- Avatar: harç olive_glasses ana 814e7d4e + 5 kanca TAMAM. Rezerv navy: c1–c3 tamam; ana 89601e94, c4, c5 "Insufficient credits" ile BAŞARISIZ. HeyGen premium kredi 0, yenilenme 7 Oca 2027. HATA: gönderim öncesi get_current_user kredi kontrolü (RUNBOOK kural 5) atlandı. Ata'ya iki yol soruldu (ek kredi / kredisiz rezerv).
+- Pexels 16 klip (Ata onaylı). Kurgu: avatar giriş, 8 stok + 3 cairo animasyon (telefon sayaç 54.258→69.358, 31 Aralık kontrol listesi, ehliyet çubuk), müzik ana onayli_3 / deneme A3, 0.15. Kapaklar av.mp4 karesinden.
+- Metricool: ana 17 Ara 18:45 (IG 467578781, FB/TT/YT 467578839); T1 18 Ara 16:45 (467578926), T2 19 Ara 17:45 (467579007), T3 20 Ara 20:45 (467579083), T4 21 Ara 14:45 (467579161), T5 22 Ara 14:45 (467579210).
+- Yer açmak için 6 eski deneme silinmedi, Ocak'a taşındı: faiz 6/7/8 Oca 14:45, limit 6 Oca 18:45, ev kredisi 7/8 Oca 18:45.
+- Ata'nın sıradaki linkleri: finansrotasi Df2VVInNRuD (faiz düşerken, 1,3 Mn ~5x) → öncelik; oguzhan.guzelkaralar DgNqO8ZxX4f (dolar fonları, ~1x, fon adı vermeden eğitici); berenkayali Dg5H984Nekf (#Reklam Stablex, ~0,9x → EFT/FAST açısı).
