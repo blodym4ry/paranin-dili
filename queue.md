@@ -68,3 +68,11 @@ Kanıt = rakip reelin kendi hesap medyanına göre kaç kat izlendiği (outlier)
 - [ ] Asgari ücret 2027 ters köşe (Ata 30 Eki 13:41): senaryolar %20/25/30 → işveren maliyeti → fiyatlar → alım gücü. videos/asgari-ucret-2027 (script inceleme PASS, Ata onayı bekleniyor; öneri 12 Kas)
 - [ ] 3 Kas: Ocak harç zammı / pasaport tuzağı — videos/harc-ocak-tuzagi (senaryo hazır, 2 inceleme)
 - [ ] Ara günler (Sal/Per/Cmt) 2 Ara'ya kadar doldurulacak (Ata 30 Eki) — kredi kartı ve mevduat buralara
+
+## Ata'nın sıraya aldığı referanslar (14 Ara)
+1. finansrotasi Df2VVInNRuD — "Faizler düştüğünde bunları bilmiyorsan fakirleşeceksin" — 1,3 Mn (~5x). TCMB 10 Ara %36 sabit; sonraki PPK 21 Oca.
+2. bitcosar Dg0ZCC5oJek — "2027 altın tahmini: WGC 4 senaryo" — 1 Mn (~7x, hesap medyanı ~140 B). WGC Gold Outlook 2027 (10 Ara): baz ±%5, düşüş %10–15, yükseliş %10–20, ağır stres daha fazla. Kesin hedef yok; "tahmin değil senaryo" vurgusu.
+3. bitcosar DgiXX3RMdtj — "Kur şokuna hazır mısın? Parası faizde olanlar ne yapmalı?" — 723 B (~5x). Rezerv ve faiz videolarıyla örtüşüyor; mevduat + kur riski açısı, tavsiye vermeden.
+4. oguzhan.guzelkaralar DgNqO8ZxX4f — dolar ödeyen fonlar — 442 B (~1x). Fon adı vermeden eğitici.
+5. berenkayali Dg5H984Nekf — #Reklam Stablex — 95 B (~0,9x). EFT/FAST açısı.
+Hepsi HeyGen kredisine bağlı (0, yenilenme 7 Oca).
