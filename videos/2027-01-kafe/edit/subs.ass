@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,6,2,2,80,80,560,1
+Style: CallY,Poppins,92,&H00000000,&H00000000,&H0033C8F5,&H0033C8F5,1,0,0,0,100,100,0,0,3,18,0,8,90,90,430,1
+Style: CallR,Poppins,92,&H00FFFFFF,&H00FFFFFF,&H003030E0,&H003030E0,1,0,0,0,100,100,0,0,3,18,0,8,90,90,430,1
+Style: CallG,Poppins,92,&H00FFFFFF,&H00FFFFFF,&H0050A030,&H0050A030,1,0,0,0,100,100,0,0,3,18,0,8,90,90,430,1
+Style: Src,Poppins,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2,0,8,90,90,580,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,Cap,,0,0,0,,DEDENİN KAHVEHANESİ KAPANDI
+Dialogue: 0,0:00:02.00,0:00:03.12,Cap,,0,0,0,,YERİNE 200 LİRALIK
+Dialogue: 0,0:00:03.12,0:00:03.84,Cap,,0,0,0,,LATTE SATAN BİR
+Dialogue: 0,0:00:03.84,0:00:04.57,Cap,,0,0,0,,KAFE AÇILDI
+Dialogue: 0,0:00:05.58,0:00:06.92,Cap,,0,0,0,,YILIN İLK 4
+Dialogue: 0,0:00:06.92,0:00:08.60,Cap,,0,0,0,,AYINDA 3000'DEN FAZLA
+Dialogue: 0,0:00:08.60,0:00:09.91,Cap,,0,0,0,,KAHVEHANE KAPANDI
+Dialogue: 0,0:00:10.42,0:00:11.20,Cap,,0,0,0,,AMA KAFE VE
+Dialogue: 0,0:00:11.20,0:00:12.58,Cap,,0,0,0,,LOKANTA SAYISI 15
+Dialogue: 0,0:00:12.58,0:00:14.06,Cap,,0,0,0,,YILDA 62 000'DEN
+Dialogue: 0,0:00:14.06,0:00:14.90,Cap,,0,0,0,,159 000'E
+Dialogue: 0,0:00:14.90,0:00:15.25,Cap,,0,0,0,,ÇIKTI
+Dialogue: 0,0:00:15.72,0:00:16.62,Cap,,0,0,0,,NEDEN BU KADAR
+Dialogue: 0,0:00:16.62,0:00:17.08,Cap,,0,0,0,,ÇOK
+Dialogue: 0,0:00:17.08,0:00:18.18,Cap,,0,0,0,,ÇÜNKÜ KÂĞIT ÜSTÜNDE
+Dialogue: 0,0:00:18.18,0:00:19.40,Cap,,0,0,0,,KAHVE SATMAK KOLAY
+Dialogue: 0,0:00:19.40,0:00:20.49,Cap,,0,0,0,,KAZANÇ GİBİ GÖRÜNÜYOR
+Dialogue: 0,0:00:21.10,0:00:22.42,Cap,,0,0,0,,ZİNCİRLERDE 200 LİRAYA
+Dialogue: 0,0:00:22.42,0:00:23.12,Cap,,0,0,0,,SATILAN BİR LATTE
+Dialogue: 0,0:00:23.12,0:00:24.08,Cap,,0,0,0,,'NİN İÇİNDEKİ KAHVE
+Dialogue: 0,0:00:24.08,0:00:25.42,Cap,,0,0,0,,ÇEKİRDEĞİ 20 LİRA
+Dialogue: 0,0:00:25.42,0:00:26.13,Cap,,0,0,0,,CİVARINDA
+Dialogue: 0,0:00:26.66,0:00:27.32,Cap,,0,0,0,,BEN DE YEMEK
+Dialogue: 0,0:00:27.32,0:00:27.88,Cap,,0,0,0,,İŞİ YAPIYORUM
+Dialogue: 0,0:00:27.88,0:00:29.38,Cap,,0,0,0,,İŞİN GERÇEĞİ ŞU
+Dialogue: 0,0:00:29.38,0:00:29.86,Cap,,0,0,0,,KİRA
+Dialogue: 0,0:00:29.86,0:00:30.86,Cap,,0,0,0,,PERSONEL VE MAKİNE
+Dialogue: 0,0:00:30.86,0:00:32.24,Cap,,0,0,0,,ARADAKİ FARKI HIZLA
+Dialogue: 0,0:00:32.24,0:00:32.61,Cap,,0,0,0,,YİYOR
+Dialogue: 0,0:00:33.30,0:00:33.88,Cap,,0,0,0,,PEKİ
+Dialogue: 0,0:00:33.88,0:00:35.57,Cap,,0,0,0,,KAFELERİ KİMLER DOLDURUYOR
+Dialogue: 0,0:00:36.24,0:00:37.30,Cap,,0,0,0,,TEPAV'A GÖRE DAR
+Dialogue: 0,0:00:37.30,0:00:38.60,Cap,,0,0,0,,GELİRLİ KESİM YÜKSEK
+Dialogue: 0,0:00:38.60,0:00:40.12,Cap,,0,0,0,,FİYATLAR YÜZÜNDEN KAFELERDEN
+Dialogue: 0,0:00:40.12,0:00:41.60,Cap,,0,0,0,,GİDEREK UZAKLAŞIYOR
+Dialogue: 0,0:00:41.60,0:00:43.00,Cap,,0,0,0,,TÜRKİYE'DE AÇILAN HER
+Dialogue: 0,0:00:43.00,0:00:44.06,Cap,,0,0,0,,12 YENİ KAYITLI
+Dialogue: 0,0:00:44.06,0:00:45.04,Cap,,0,0,0,,İŞTEN BİRİ ARTIK
+Dialogue: 0,0:00:45.04,0:00:45.86,Cap,,0,0,0,,BİR KAFEDE YA
+Dialogue: 0,0:00:45.86,0:00:46.98,Cap,,0,0,0,,DA LOKANTADA
+Dialogue: 0,0:00:46.98,0:00:48.72,Cap,,0,0,0,,YANİ SOKAĞINDAKİ BEŞİNCİ
+Dialogue: 0,0:00:48.72,0:00:50.36,Cap,,0,0,0,,KAFE ZENGİNLEŞTİĞİMİZİ DEĞİL
+Dialogue: 0,0:00:50.36,0:00:51.56,Cap,,0,0,0,,BAŞKA İŞ BULAMADIĞIMIZI
+Dialogue: 0,0:00:51.56,0:00:52.84,Cap,,0,0,0,,DA GÖSTERİYOR OLABİLİR
+Dialogue: 0,0:00:52.84,0:00:54.48,Cap,,0,0,0,,BUNU KAFE AÇMAYI
+Dialogue: 0,0:00:54.48,0:00:55.75,Cap,,0,0,0,,DÜŞÜNEN ARKADAŞINA GÖNDER
+Dialogue: 1,0:00:00.00,0:00:05.30,CallY,,0,0,300,,{\fad(120,80)}KAHVEHANE → KAFE
+Dialogue: 1,0:00:07.40,0:00:10.20,CallR,,0,0,0,,{\fad(120,80)}3.000+ KAHVEHANE KAPANDI
+Dialogue: 1,0:00:12.00,0:00:15.50,CallG,,0,0,0,,{\fad(120,80)}62 BİN → 159 BİN
+Dialogue: 1,0:00:21.80,0:00:26.40,CallY,,0,0,0,,{\fad(120,80)}LATTE 200 TL · KAHVE ~20 TL
+Dialogue: 1,0:00:29.30,0:00:33.20,CallR,,0,0,0,,{\fad(120,80)}KİRA · PERSONEL · MAKİNE
+Dialogue: 1,0:00:36.60,0:00:41.50,CallR,,0,0,0,,{\fad(120,80)}DAR GELİRLİ UZAKLAŞIYOR
+Dialogue: 1,0:00:42.60,0:00:46.90,CallY,,0,0,0,,{\fad(120,80)}HER 12 YENİ İŞTEN 1'İ
