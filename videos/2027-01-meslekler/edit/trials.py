@@ -9,9 +9,10 @@ T=[(1,f'{U}/15717532_1080_1920_60fps.mp4',4.5,'MESLEĞİN BU LİSTEDE Mİ?','Y',
    (5,f'{U}/14188115_1080_1920_25fps.mp4',2,'WEB GELİŞTİRİCİ −%22','R',"Sana yazılım öğren dediler.|Web geliştiriciliği şimdi %22 küçülüyor.")]
 COL={'Y':('&H00000000','&H0033C8F5'),'R':('&H00FFFFFF','&H003030E0')}
 BODY0=7.1
-for n,src,off,call,c,cap in T:
+SPLIT=(2,4)
+for n,src,off,call,c,cap in [t for t in T if not os.environ.get("ONLY") or str(t[0]) in os.environ["ONLY"]]:
     h=f'{D}/tr/h{n}.wav'
-    R('ffmpeg','-loglevel','error','-y','-i',f'{D}/h2/0{n}.wav','-af','silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=0.35',h)
+    R('ffmpeg','-loglevel','error','-y','-i',f'{D}/c{n}.mp4','-vn','-ac','1','-ar','44100',h)
     hd=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',h]))
     pc,bc=COL[c]
     l1,l2=cap.split('|')
@@ -30,10 +31,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.00,0:00:{hd:05.2f},Call,,0,0,0,,{tr_up(call)}
 Dialogue: 0,0:00:00.00,0:00:{hd:05.2f},Cap,,0,0,0,,{tr_up(l1)}\\N{tr_up(l2)}
 """
+    if n in SPLIT: ass=ass.replace('&H80000000,1,0,0,0,100,100,0,0,1,6,2,2,80,80,560,1','&H80000000,1,0,0,0,100,100,0,0,1,6,2,2,80,80,860,1')
     open(f'{D}/tr/h{n}.ass','w').write(ass)
     vf='scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,eq=contrast=1.06:saturation=0.92,vignette=PI/5,fps=30,setsar=1,'+f"ass={D}/tr/h{n}.ass:fontsdir=/usr/share/fonts/truetype/google-fonts"
-    R('ffmpeg','-loglevel','error','-y','-ss',str(off),'-i',src,'-t',f'{hd:.3f}','-vf',vf,'-an','-c:v','libx264','-crf','16','-preset','veryfast','-pix_fmt','yuv420p',f'{D}/tr/hv{n}.mp4')
-    R('ffmpeg','-loglevel','error','-y','-ss',str(BODY0),'-i',f'{D}/vsub.mp4','-an','-c:v','libx264','-crf','16','-preset','veryfast','-pix_fmt','yuv420p','-r','30',f'{D}/tr/body.mp4') if n==1 else None
+    vf=vf.replace(',eq=contrast=1.06:saturation=0.92,vignette=PI/5','')
+    if n in SPLIT:
+        assf=f"ass={D}/tr/h{n}.ass:fontsdir=/usr/share/fonts/truetype/google-fonts"
+        fc=f"[0:v]scale=1080:960:force_original_aspect_ratio=increase,crop=1080:960,eq=contrast=1.06:saturation=0.92,fps=30,setsar=1[t];[1:v]crop=1080:960:0:150,fps=30,setsar=1[b];[t][b]vstack=inputs=2,{assf}[v]"
+        R('ffmpeg','-loglevel','error','-y','-ss',str(off),'-i',src,'-i',f'{D}/c{n}.mp4','-t',f'{hd:.3f}','-filter_complex',fc,'-map','[v]','-an','-c:v','libx264','-crf','16','-preset','veryfast','-pix_fmt','yuv420p',f'{D}/tr/hv{n}.mp4')
+    else:
+      R('ffmpeg','-loglevel','error','-y','-i',f'{D}/c{n}.mp4','-t',f'{hd:.3f}','-vf',vf,'-an','-c:v','libx264','-crf','16','-preset','veryfast','-pix_fmt','yuv420p',f'{D}/tr/hv{n}.mp4')
+    R('ffmpeg','-loglevel','error','-y','-ss',str(BODY0),'-i',f'{D}/vsub.mp4','-an','-c:v','libx264','-crf','16','-preset','veryfast','-pix_fmt','yuv420p','-r','30',f'{D}/tr/body.mp4') if n==1 and not os.path.exists(f'{D}/tr/body.mp4') else None
     open(f'{D}/tr/l{n}.txt','w').write(f"file '{D}/tr/hv{n}.mp4'\nfile '{D}/tr/body.mp4'\n")
     R('ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i',f'{D}/tr/l{n}.txt','-c','copy',f'{D}/tr/v{n}.mp4')
     # voice: hook + ana from BODY0
