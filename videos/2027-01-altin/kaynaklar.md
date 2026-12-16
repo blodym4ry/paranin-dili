@@ -7,3 +7,6 @@
 - TCMB 4 Ara: altın 85,8 / toplam 140,2 mlr $ → %61; 30 Oca altın 133,8 → -48 mlr $ (değer; fiyat + işlem etkisi)
 - 1974 Ara 195 $ → 1976 Ağu 103 $ → 1980 Oca 850 $
 - hookscore_tr: 93.8 / 70.9 / 58.2 / 54.3 / 53.0
+- v2 (16 Ara, dört adım promptu): gram altın spot zirve 7.811 TL (Ocak sonu 2026, Türkiye gazetesi 30 Oca); 16 Ara gram ~6.073–6.081 TL, ons ~3.684 $ (Bloomberg HT, Habertürk, Diken). 100 gr: 781.100 → ~607.500 = −173.600 TL. Senaryo TL karşılığı: 607.500 × %10–15 = 60.750–91.125 TL (kur sabit varsayımı; senaryolar ons/dolar için).
+- Fed 2027 ilk faiz kararı 27 Ocak 2027 (FOMC 26–27 Ocak; QNB Invest takvim özeti, Fed 12 Kas 2026 güncellemesi).
+- ÜRETİM GÜNÜ YENİDEN DOĞRULA: gram fiyatı, kayıp tutarı, Fed tarihi.
