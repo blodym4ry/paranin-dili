@@ -186,3 +186,4 @@
 - "Neden" gündelik ekonomi: abdulkadrgenc Dg3CoH9IFcT "Neden her köşeye kafe" 4,3 Mn 3,3x (12 Ara) · finansrotasi DfMQWpitGLC "kafeler neden dolu" 1,2 Mn 7x (1 Kas).
 - Nvidia düşüşü: mikes.ai DfkPd7mC5iW 2,9 Mn 76x (10 Kas), DfxIaf-CzXC 815 B 21x.
 - Doğalgaz 5 madde: finansrotasi Dgqb31WILNg 447 B 2,8x (7 Ara).
+- 16 Ara 14:00 — Tarama listesi 7 → 51 hesaba çıkarıldı (refs/hesaplar.json): finans 25, kripto 3, yapay zekâ/teknoloji 23. Kaynak: tohum hesapların Instagram "Benzer hesaplar" önerileri; her hesabın /reels/ sayfasından takipçi + son ~20 Reels medyanı okundu. Benzerlikten gelenlerin nişi henüz içerikle doğrulanmadı (nis_dogrulandi=false). Kripto zayıf (3). Kural: patlamış ≥2x medyan; takipçisini aşmış ≥1,5x takipçi; pencere 7 gün.

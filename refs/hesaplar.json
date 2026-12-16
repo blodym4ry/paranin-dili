@@ -1,0 +1,375 @@
+{
+ "guncelleme": "2026-12-16",
+ "kural": "patlamis: izlenme>=2x medyan; takipcisini asmis: izlenme>=1.5x takipci; pencere 7 gun",
+ "elenen": [
+  "vergi_gundemi",
+  "ekonomist_dergisi",
+  "bloomberghttv",
+  "gayrimenkul_gundemi",
+  "montekriptokontu",
+  "yazilimgezegenii",
+  "technopatnet",
+  "logdergisi",
+  "evrimagaci",
+  "tugkangonultas"
+ ],
+ "hesaplar": [
+  {
+   "kategori": "finans",
+   "hesap": "abdulkadrgenc",
+   "takipci": 1200000,
+   "medyan": 1300000,
+   "nis_dogrulandi": true
+  },
+  {
+   "kategori": "finans",
+   "hesap": "eemrebayirrr",
+   "takipci": 362000,
+   "medyan": 296000,
+   "nis_dogrulandi": true
+  },
+  {
+   "kategori": "finans",
+   "hesap": "finansrotasi",
+   "takipci": 112000,
+   "medyan": 162000,
+   "nis_dogrulandi": true
+  },
+  {
+   "kategori": "finans",
+   "hesap": "bitcosar",
+   "takipci": 76700,
+   "medyan": 89000,
+   "nis_dogrulandi": true
+  },
+  {
+   "kategori": "finans",
+   "hesap": "ibrahimcosarofficial",
+   "takipci": 15800,
+   "medyan": 142000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "oguzhan.guzelkaralar",
+   "takipci": 209000,
+   "medyan": 516000,
+   "nis_dogrulandi": true
+  },
+  {
+   "kategori": "finans",
+   "hesap": "berenkayali",
+   "takipci": 443000,
+   "medyan": 178000,
+   "nis_dogrulandi": true
+  },
+  {
+   "kategori": "finans",
+   "hesap": "islammemis",
+   "takipci": 908000,
+   "medyan": 208000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "emrahlafci",
+   "takipci": 83200,
+   "medyan": 12600,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "uzmanfinance",
+   "takipci": 102000,
+   "medyan": 54200,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "finanskafasi",
+   "takipci": 362000,
+   "medyan": 144000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "temettuhocam",
+   "takipci": 338000,
+   "medyan": 236000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "berkeyeoglu.67",
+   "takipci": 147000,
+   "medyan": 111000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "caglasekerc",
+   "takipci": 518000,
+   "medyan": 328000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "altingumusanaliz",
+   "takipci": 224000,
+   "medyan": 75500,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "akademiklink",
+   "takipci": 1000000,
+   "medyan": 751000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "finansdelisi",
+   "takipci": 601000,
+   "medyan": 282000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "ilkayzaman",
+   "takipci": 373000,
+   "medyan": 163000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "emreakyuuz",
+   "takipci": 1600000,
+   "medyan": 594000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "tunakaya_yk",
+   "takipci": 430000,
+   "medyan": 329000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "cemozuak",
+   "takipci": 284000,
+   "medyan": 61100,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "hakkiniogren",
+   "takipci": 910000,
+   "medyan": 280000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "merve.demirel___",
+   "takipci": 121000,
+   "medyan": 38600,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "okuyanmehmet",
+   "takipci": 1100000,
+   "medyan": 305000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "finans",
+   "hesap": "furkanxtopal",
+   "takipci": 103000,
+   "medyan": 48700,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "coinmuhendisi",
+   "takipci": 126000,
+   "medyan": 26800,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "coinkolik",
+   "takipci": 130000,
+   "medyan": 26900,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "jrkripto",
+   "takipci": 130000,
+   "medyan": 16300,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "mikes.ai",
+   "takipci": 251000,
+   "medyan": 38000,
+   "nis_dogrulandi": true
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "yunusaydintech",
+   "takipci": 236000,
+   "medyan": 181000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "burakcakir.ai",
+   "takipci": 239000,
+   "medyan": 38000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "guneysametgenc",
+   "takipci": 201000,
+   "medyan": 106000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "omerfarukguley",
+   "takipci": 389000,
+   "medyan": 388000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "alppunlu",
+   "takipci": 169000,
+   "medyan": 363000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "mertbayantemur",
+   "takipci": 1600000,
+   "medyan": 510000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "merdankocaoglu",
+   "takipci": 252000,
+   "medyan": 125000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "ekinkollama",
+   "takipci": 1100000,
+   "medyan": 419000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "uretenmuhendis",
+   "takipci": 420000,
+   "medyan": 116000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "devamettikce",
+   "takipci": 124000,
+   "medyan": 138000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "mehmetmangasoglu",
+   "takipci": 253000,
+   "medyan": 250000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "kaanalasar",
+   "takipci": 298000,
+   "medyan": 155000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "basitceanlatimlar",
+   "takipci": 35800,
+   "medyan": 102000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "desezen.ai",
+   "takipci": 88300,
+   "medyan": 188000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "toprakhakalmaz",
+   "takipci": 112000,
+   "medyan": 318000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "ibrahimtheunal",
+   "takipci": 162000,
+   "medyan": 129000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "furkanlaraca",
+   "takipci": 347000,
+   "medyan": 186000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "hakansezginel",
+   "takipci": 674000,
+   "medyan": 193000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "esadcom",
+   "takipci": 153000,
+   "medyan": 23100,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "webtekno",
+   "takipci": 1600000,
+   "medyan": 119000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "donanimarsivi",
+   "takipci": 340000,
+   "medyan": 248000,
+   "nis_dogrulandi": false
+  },
+  {
+   "kategori": "yz-tek",
+   "hesap": "barisozcan",
+   "takipci": 1300000,
+   "medyan": 610000,
+   "nis_dogrulandi": false
+  }
+ ]
+}
