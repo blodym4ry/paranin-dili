@@ -177,3 +177,12 @@
 - Metricool: ana 17 Ara 18:45 (IG 467578781, FB/TT/YT 467578839); T1 18 Ara 16:45 (467578926), T2 19 Ara 17:45 (467579007), T3 20 Ara 20:45 (467579083), T4 21 Ara 14:45 (467579161), T5 22 Ara 14:45 (467579210).
 - Yer açmak için 6 eski deneme silinmedi, Ocak'a taşındı: faiz 6/7/8 Oca 14:45, limit 6 Oca 18:45, ev kredisi 7/8 Oca 18:45.
 - Ata'nın sıradaki linkleri: finansrotasi Df2VVInNRuD (faiz düşerken, 1,3 Mn ~5x) → öncelik; oguzhan.guzelkaralar DgNqO8ZxX4f (dolar fonları, ~1x, fon adı vermeden eğitici); berenkayali Dg5H984Nekf (#Reklam Stablex, ~0,9x → EFT/FAST açısı).
+
+## 16 Ara 2026 — Çarpan taraması (7 hesap, ~150 Reels, Ata'nın Chrome'undan okuma; Supermetrics deneme süresi bitmiş)
+- Çarpan = izlenme / hesabın son ~22 Reels medyanı. Medyanlar: abdulkadrgenc 1,3 Mn · eemrebayirrr 296 B · finansrotasi 162 B · bitcosar 89 B · oguzhan.guzelkaralar 516 B · berenkayali 178 B · mikes.ai 38 B.
+- Altın (Kasım zirve): bitcosar DfuxhXgM3pE 2,6 Mn 29x (14 Kas) · finansrotasi DgAmnG7NjDc 2,4 Mn 15x (21 Kas) · oguzhan Df5D9Ktx1ME 4,8 Mn 9x (18 Kas). Aralık'ta soğuyor: oguzhan DgvF-2fobyU 702 B 1,4x (9 Ara).
+- Dolar/rezerv: finansrotasi DgPXiRFtMsb 1,9 Mn 12x (TCMB net döviz pozisyonu, ~26 Kas) · bitcosar DgiXX3RMdtj 8x · oguzhan DgX8MSaxmUo "Dolar 70?" 1,3 Mn 2,5x (30 Kas).
+- Para simülasyonu: eemrebayirrr DgaQy0boDuQ "2+1 ev aldım, 1.250.000 artırdım" 3,3 Mn 11x (1 Ara) · DgCIPxxox7i "1 milyon lira ile ne yapılır" 2,5 Mn 8,4x (21 Kas).
+- "Neden" gündelik ekonomi: abdulkadrgenc Dg3CoH9IFcT "Neden her köşeye kafe" 4,3 Mn 3,3x (12 Ara) · finansrotasi DfMQWpitGLC "kafeler neden dolu" 1,2 Mn 7x (1 Kas).
+- Nvidia düşüşü: mikes.ai DfkPd7mC5iW 2,9 Mn 76x (10 Kas), DfxIaf-CzXC 815 B 21x.
+- Doğalgaz 5 madde: finansrotasi Dgqb31WILNg 447 B 2,8x (7 Ara).
