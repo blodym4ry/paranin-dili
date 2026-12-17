@@ -10,3 +10,5 @@
 - v2 (16 Ara, dört adım promptu): gram altın spot zirve 7.811 TL (Ocak sonu 2026, Türkiye gazetesi 30 Oca); 16 Ara gram ~6.073–6.081 TL, ons ~3.684 $ (Bloomberg HT, Habertürk, Diken). 100 gr: 781.100 → ~607.500 = −173.600 TL. Senaryo TL karşılığı: 607.500 × %10–15 = 60.750–91.125 TL (kur sabit varsayımı; senaryolar ons/dolar için).
 - Fed 2027 ilk faiz kararı 27 Ocak 2027 (FOMC 26–27 Ocak; QNB Invest takvim özeti, Fed 12 Kas 2026 güncellemesi).
 - ÜRETİM GÜNÜ YENİDEN DOĞRULA: gram fiyatı, kayıp tutarı, Fed tarihi.
+- SENARYO KİLİTLENDİ (Ata onayı 17 Ara 13:31): script.txt = v4 + Konsey cümlesi kısaltıldı. "Tahmin değil, senaryo" EKRAN YAZISI olarak 29–39 sn arasında gösterilecek (sesten çıkarıldı, ekranda zorunlu). Kurgu: 22–25 sn'de altından tahvile akan ok; "Ama faiz yüksek kalırsa?" sonrası 0,7 sn müzik kesimi.
+- Üretim günü yeniden doğrula: gram fiyatı ve 173 bin TL kayıp, 60–90 bin TL, Fed 27 Ocak, "Amerika faizi artırdı".
