@@ -191,3 +191,4 @@
   Teknoloji (nişe uzak): uretenmuhendis "Yeni yıl gelmeden telefonlarınızı kontrol edin" 10 Ara 1,5 Mn 12,9x · devamettikce 2 Mn 14,4x (bilim) · basitceanlatimlar iPhone çipleri 552 B 5,4x · yunusaydintech YZ animasyon 663 B 3,7x.
   Not: 3 kripto hesabı 7 günde hiç Reels atmamış. Kanca kalıbı: "X olanlar/tutanlar/bekleyenler dikkat" + süre (4 patlayanda).
 - 16 Ara 14:45 — Ata: senaryolar artık refs/senaryo-prompt.md'deki dört adımla yazılır. Üretim listesi: altın 2027, YZ+banka hesabı, borç/haciz + çarpanı 3x üstü olanlar. Altın senaryosu v2 yazıldı (script.txt; eski hali script_v1.txt), Ata onayı bekleniyor. HeyGen kredi 0 (7 Oca) — yalnız senaryo aşaması.
+- 17 Ara 13:30 — Ata dopamin skill'ini verdi (kaynak: @atakanileai zip; yalnız SKILL.md, çalıştırılabilir kod yok). refs/dopamin.md'ye alındı; her senaryo dört adımdan sonra dopamin taramasından geçer (refs/senaryo-prompt.md).
