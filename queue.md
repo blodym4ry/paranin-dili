@@ -78,3 +78,10 @@ Kanıt = rakip reelin kendi hesap medyanına göre kaç kat izlendiği (outlier)
 Hepsi HeyGen kredisine bağlı (0, yenilenme 7 Oca).
 6. mikes.ai Dg6hXnmCmIb — "Market crashing, 4 things to do" (ABD, Discord hunisi) — 44,6 B (~1,4x, 1 günlük; 15 Ara akşamı tekrar bak). "4 ay üst üste düşüş" yanlış (Eyl–Kas 3 ay). Açı: ABD borsası düşerken Türk yatırımcı neye bakmalı.
 7. oguzhan.guzelkaralar Dgsj5Ulgq0e — "Tarihin en büyük servet transferi" — 216 B (~0,5x, hesap medyanı ~440 B). Somut veri yok, hisse önerisi kokan hype. Önerilmedi; Ata isterse en sona.
+
+## 17 Ara — Ata referansı: ibrahimhaskologlu DhAuju9Ijwi (16 Ara 13:37)
+- Konu: yapay zekânın kendi başına yaptığı siber saldırılar ("Yapay zeka dünyayı ele geçiriyor… kullandıklarınız en gelişmiş modeller değil").
+- 24 saatte 667 B izlenme; hesap 911 B takipçi, son videoları 1,2–2 Mn (haftalar içinde). Henüz 2x değil; beğeni 25,9 B = gönderme 25,9 B (gönderme oranı çok yüksek), yorum 602.
+- Küme: burakcakir.ai "YZ banka hesabını nasıl boşaltır" 2,7x (10 Ara) + ilkayzaman "9.8 siber alarm" 2,0x (10 Ara) + bu video → listedeki 2 numaralı konuyla BİRLEŞTİR.
+- Doğrulanacak malzeme (17 Ara web): Google Gemini Titanium 16 Ara, 48 saatte 100+ sıfır gün açığı; Unit 42: 26 saniyede 11 kuruluş; Amazon 18 Kas: ajanlar 11 dakikada sıfır gün açığı buldu; Booz Allen testi (Eyl); Kaspersky 2027 öngörüsü. Haskoloğlu'nun anlattığı olayın kendisi izlenmedi (ses yok) — senaryo öncesi netleştir.
+- Tarihli konu: 72 saat kuralı. HeyGen kredisi 0.
