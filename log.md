@@ -210,3 +210,8 @@
 - 18:12 h3 avatar gönderildi f93aee41… (Ata onayıyla). 5 kanca klibi indirildi; 5 deneme üretildi (atrials.py: kanca klibi + gövde 5,95 sn'den; T2/T4 üst stok + alt avatar; müzik A1). 6 kapak (sahne stili; gözler açık kareler).
 - 18:26 ZAMANLANDI altın (commit 46c1454): ANA 19 Ara 19:45 IG REEL 474652659 + FB/TT/YT 474652689 · T1 19 Ara 21:30 474653988 · T2 22:15 474654081 · T3 23:00 474654160 · T4 20 Ara 19:45 474654206 · T5 20 Ara 22:15 474654283 (hepsi TRIAL_REEL, shareTrialAutomatically false). 19 Ara toplam 6 deneme (3'ü eski), 20 Ara 5 deneme.
 - 18:11 YZ-siber ana ses 12 cümle üretildi (12 kredi); dosyalar HeyGen'de, URL listesi videos/2026-12-yz-siber/s_urls.txt; indirme için Ata izni bekleniyor. m.54 resmî metni (resmigazete.gov.tr) bu oturumdan açılamadı — doğrulama bekliyor.
+
+## 19 Ara 2026
+- 00:26 Ata: kuyruktaki tüm videoların HeyGen ses/avatar dosyaları için Chrome indirme izni verdi; "işin bitince sil". Downloads'taki pd_altin_* (6 dosya) ve pd_yz_ses.bin silindi (silme izni alındı). KURAL: geçici pd_* dosyaları konteynere alınınca Downloads'tan silinir.
+- YZ-siber ana ses: ses_qa 12/12 temiz; whisper "Gemini Titanium / Google / Chrome" duydu (telaffuz tuttu). ana.wav hazır, Ata onayı bekleniyor.
+- m.54 DOĞRULANDI (Yönetmelik tam metni, memurlar.net kopyası RG 1.12.2021/31676): f.2 ispat yükü ödeme hizmeti sağlayıcısında; f.1 müşteri öğrenince gecikmeksizin bildirir, düzeltme talebi 13 ay; f.3 derhal iade; f.4 kayıp/çalıntıda bildirimden önceki 24 saat için gönderen en çok 250 TL.
