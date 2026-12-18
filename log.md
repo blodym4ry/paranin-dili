@@ -234,3 +234,10 @@
 - cemozuak "Şirketler fakir patronlar zengin" 16 Ara 223 B 3,6x · merve.demirel___ "Tayland'da faiz %1, enflasyon %3" 17 Ara 108 B 2,8x · altingumusanaliz gram altın (tanıtım) 16–17 Ara 3,3–3,4x.
 - Nişe uzak: ilkayzaman "Çin devlet başkanı termos" 2,9x · okuyanmehmet zekât 2,2x · mikes.ai death cross 2,9x.
 - Kripto hesaplarında pencerede patlayan yok.
+
+## 19 Ara 2026 02:10 — Made in Europe (temettuhocam 5,1x) senaryo + ses
+- Ata 01:54 konuyu seçtirdi, 01:56 senaryoyu onayladı ("güzel"). 13 satır, dört adım + dopamin; kaynaklar videos/2026-12-made-in-europe/kaynaklar.md.
+- Ses: 13 cümle seed 7; 03 "bin" uzaması → seed 21 temiz; 12'de cümle içi tek harfli "o" çıkarıldı. ses_qa kalan işaretler (02, 06, 09, 12) cümle başı sessizliği kaynaklı yanlış alarm (ölçüldü: 0,27–0,28 sn baş sessizlik). 15 kredi.
+- Whisper 08'de "Otosa'nın" duydu — Ata'nın kulağıyla kontrol edilecek. Avatar, Ata sesi onaylamadan GÖNDERİLMEDİ.
+- "Diğer video" = A101 Hermès olarak yorumlandı (Ata'nın saydığı iki konudan öbürü): senaryo taslağı videos/2026-12-a101-hermes/, onay bekliyor.
+- YZ-siber: Ata'nın "yapıştır"ı zamanlama onayı mı belirsiz → zamanlanmadı, soruldu.
