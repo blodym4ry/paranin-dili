@@ -223,3 +223,14 @@
 - HeyGen kredi: 415 → 377 (bu video 38; altın ses hariç toplam ≈ 50/video ölçümü doğrulandı).
 - İndirilen pd_yz_* dosyaları Downloads'tan silindi.
 - Karar: Ata ana videoyu ve slotu onaylamadan Metricool'a girilmedi. Öneri: ana 21 Ara 19:45; T1–T3 aynı akşam, T4–T5 22 Ara.
+
+## 19 Ara 2026 01:50 — Çarpan taraması (30 hesap: finans 25 + kripto 3 + mikes.ai, burakcakir.ai; pencere 12–19 Ara; Ata'nın Chrome'undan /reels/ ızgarası okundu, çıktıda Reels kodu yok)
+- Teknoloji/YZ listesinin kalan 21 hesabı bu turda TARANMADI.
+- caglasekerc "Kredi aylık %3,99, paran yıllık %38,75. Hangisi daha pahalı?" 17 Ara 2,5 Mn 7,6x (2 günde) — ÖNERİ; kuyruktaki "faiz makası" maddesiyle aynı konu.
+- temettuhocam "Made in Europe: Türk otomotivi kapsam dışı" 17 Ara 1,2 Mn 5,1x.
+- finansrotasi "Türkiye cafe latte–moto kurye ekonomisine mi dönüyor?" 16 Ara 752 B 4,6x (31 Ara kafe videomuzla örtüşüyor).
+- oguzhan.guzelkaralar "A101 1.249.000 TL'lik Hermès çanta: satmasa da kazanır" 17 Ara 985 B 1,9x medyan / 4,7x takipçi.
+- furkanxtopal "WhatsApp'ını korumak istiyorsan" 17 Ara 851 B 17,5x (teknoloji; dolandırıcılık açısına yakın).
+- cemozuak "Şirketler fakir patronlar zengin" 16 Ara 223 B 3,6x · merve.demirel___ "Tayland'da faiz %1, enflasyon %3" 17 Ara 108 B 2,8x · altingumusanaliz gram altın (tanıtım) 16–17 Ara 3,3–3,4x.
+- Nişe uzak: ilkayzaman "Çin devlet başkanı termos" 2,9x · okuyanmehmet zekât 2,2x · mikes.ai death cross 2,9x.
+- Kripto hesaplarında pencerede patlayan yok.
