@@ -222,4 +222,4 @@
 - 5 deneme (müzik A2, T2/T4 bölünmüş ekran), 6 kapak, caption.txt hazır.
 - HeyGen kredi: 415 → 377 (bu video 38; altın ses hariç toplam ≈ 50/video ölçümü doğrulandı).
 - İndirilen pd_yz_* dosyaları Downloads'tan silindi.
-- Karar: Ata ana videoyu ve slotu onaylamadan Metricool'a girilmedi. Öneri: 22 Ara 19:45.
+- Karar: Ata ana videoyu ve slotu onaylamadan Metricool'a girilmedi. Öneri: ana 21 Ara 19:45; T1–T3 aynı akşam, T4–T5 22 Ara.
