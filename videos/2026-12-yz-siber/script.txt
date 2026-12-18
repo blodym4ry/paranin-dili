@@ -1,0 +1,12 @@
+Google'ın yeni yapay zekâsı, kırk sekiz saatte yüzden fazla güvenlik açığı buldu. Üreticilerin hiçbirinden haberi yoktu.
+Bankandaki para için asıl soru şu: bu açıkları ilk kim bulacak?
+Modelin adı Gemini Titanium. On altı Aralık'ta duyuruldu, beş araştırmacıya iki günlüğüne verildi.
+Aynı model, Chrome'un kodunda yüz kırk açık daha buldu. Kaçının kapatıldığını Google açıklamadı.
+Garip olan şu: Google bu modeli satmıyor. Sadece onaylı savunma ekiplerine veriyor.
+Çünkü açık bulan bir araç, yanlış elde saldırı aracıdır.
+Peki senin paran bu yarışın neresinde? Bankayı kırmak zor. Seni kandırmak kolay.
+Uzmanlara göre dolandırıcıya, sesinin birkaç saniyesi yetiyor. Telefonu açıp alo demen bile.
+Ama çoğu kişinin bilmediği bir kural var. Hesabından izinsiz para çıkarsa, onay verdiğini kanıtlamak bankanın işi.
+Şartı tek: fark ettiğin an bankana bildireceksin.
+Yani bakman gereken yer yapay zekâ değil. Banka uygulamandaki bildirim ayarı.
+Bunu, bankadan gelen mesajları okumadan silen arkadaşına gönder.
