@@ -1,6 +1,5 @@
 Google'ın yeni yapay zekâsı, kırk sekiz saatte yüzden fazla güvenlik açığı buldu. Üreticilerin hiçbirinden haberi yoktu.
 Bankandaki para için asıl soru şu: bu açıkları ilk kim bulacak?
-Modelin adı Gemini Titanium. On altı Aralık'ta duyuruldu, beş araştırmacıya iki günlüğüne verildi.
 Aynı model, Chrome'un kodunda yüz kırk açık daha buldu. Kaçının kapatıldığını Google açıklamadı.
 Garip olan şu: Google bu modeli satmıyor. Sadece onaylı savunma ekiplerine veriyor.
 Çünkü açık bulan bir araç, yanlış elde saldırı aracıdır.
