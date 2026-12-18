@@ -215,3 +215,11 @@
 - 00:26 Ata: kuyruktaki tüm videoların HeyGen ses/avatar dosyaları için Chrome indirme izni verdi; "işin bitince sil". Downloads'taki pd_altin_* (6 dosya) ve pd_yz_ses.bin silindi (silme izni alındı). KURAL: geçici pd_* dosyaları konteynere alınınca Downloads'tan silinir.
 - YZ-siber ana ses: ses_qa 12/12 temiz; whisper "Gemini Titanium / Google / Chrome" duydu (telaffuz tuttu). ana.wav hazır, Ata onayı bekleniyor.
 - m.54 DOĞRULANDI (Yönetmelik tam metni, memurlar.net kopyası RG 1.12.2021/31676): f.2 ispat yükü ödeme hizmeti sağlayıcısında; f.1 müşteri öğrenince gecikmeksizin bildirir, düzeltme talebi 13 ay; f.3 derhal iade; f.4 kayıp/çalıntıda bildirimden önceki 24 saat için gönderen en çok 250 TL.
+
+## 19 Aralık 2026 — YZ-siber üretim tamam (zamanlanmadı)
+- Ana video 58,4 sn (olive_glasses, Turbo). 3. cümle çıkarıldı (11 cümle). Stok: Pexels 9 klip.
+- Kancalar 2/4/5 TTS sonrası <50 puan aldı, yeniden yazıldı (80/58/61). Ders: kancayı TTS'ten önce puanla.
+- 5 deneme (müzik A2, T2/T4 bölünmüş ekran), 6 kapak, caption.txt hazır.
+- HeyGen kredi: 415 → 377 (bu video 38; altın ses hariç toplam ≈ 50/video ölçümü doğrulandı).
+- İndirilen pd_yz_* dosyaları Downloads'tan silindi.
+- Karar: Ata ana videoyu ve slotu onaylamadan Metricool'a girilmedi. Öneri: 22 Ara 19:45.
