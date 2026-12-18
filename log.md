@@ -241,3 +241,4 @@
 - Whisper 08'de "Otosa'nın" duydu — Ata'nın kulağıyla kontrol edilecek. Avatar, Ata sesi onaylamadan GÖNDERİLMEDİ.
 - "Diğer video" = A101 Hermès olarak yorumlandı (Ata'nın saydığı iki konudan öbürü): senaryo taslağı videos/2026-12-a101-hermes/, onay bekliyor.
 - YZ-siber: Ata'nın "yapıştır"ı zamanlama onayı mı belirsiz → zamanlanmadı, soruldu.
+- 19 Ara 02:07 Ata: seste noktalama/vurgu hatası (giriş: "çıktı ama listede... Türkiye yok"). Ölçüm: aynı çağrı içindeki cümle sınırları 0,16–0,24 sn, çağrılar arası 0,5–0,7 sn; "hesabı:" ve "şu:" sonrası durak 0. Çözüm: 23 tek cümlelik parça (19 yeni + 2 yeniden: "Toplantı iptal edildi" sonu yükseliyordu, "Bu neden büyük?" sonu +8,6 st), sabit duraklar (durak.json), tools/vurgu_qa.py + tools/birlestir_durak.py eklendi, RUNBOOK ses standardı v4. Bu düzeltme 21 kredi. Yeni ana.wav 62,7 sn. Metin farkları: "hesabı şu.", "Kural şu.", "...araca verilecek.", "tek soru şu."
