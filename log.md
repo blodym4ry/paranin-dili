@@ -193,3 +193,10 @@
 - 16 Ara 14:45 — Ata: senaryolar artık refs/senaryo-prompt.md'deki dört adımla yazılır. Üretim listesi: altın 2027, YZ+banka hesabı, borç/haciz + çarpanı 3x üstü olanlar. Altın senaryosu v2 yazıldı (script.txt; eski hali script_v1.txt), Ata onayı bekleniyor. HeyGen kredi 0 (7 Oca) — yalnız senaryo aşaması.
 - 17 Ara 13:30 — Ata dopamin skill'ini verdi (kaynak: @atakanileai zip; yalnız SKILL.md, çalıştırılabilir kod yok). refs/dopamin.md'ye alındı; her senaryo dört adımdan sonra dopamin taramasından geçer (refs/senaryo-prompt.md).
 - 17 Ara 13:31 — Ata altın senaryosunu onayladı (dopamin taramalı v4). Kalıcı kural: her senaryo dört adım + dopamin taraması + renkli (yeşil/sarı/kırmızı) satır tablosu Ata'ya gösterilir. Üretim HeyGen kredisi bekliyor (0).
+
+## 18 Ara 2026 — Kredi yüklendi, altın sesi üretildi
+- 16:50 HeyGen premium kredi 479 (yenilenme 7 Oca). Altın ana ses 13 cümle ayrı create_speech (pitchVariance 1.0, expressivenessBoost 0.5, seed 7) → 466. ÖLÇÜM: cümle başına 1 kredi (süre 3–5,8 sn), 13 çağrı = 13 kredi.
+- Üretim günü doğrulaması: gram altın 18 Ara gün içi 6.035–6.082 TL, ons 3.650–3.675 $ → 100 gr kayıp 173–177 bin TL; 1. cümle "yüz yetmiş üç" → "yüz yetmiş beş" seslendirildi (Ata'ya bildirildi). 60–90 bin TL geçerli (604 bin × %10–15). Fed 8–9 Ara'da 0,25 puan artırdı (%4,00–4,25); 2027 ilk karar 27 Ocak — doğrulandı.
+- Ses dosyaları HeyGen S3'te; bu oturumun ağı heygen-resources-prod.s3.amazonaws.com'u engelliyor (403). İndirme Ata'nın Chrome'u + Downloads üzerinden yapılacak, Ata izni bekleniyor. ses_qa henüz çalışmadı.
+- REZERV DURDURULDU: 14 Ara sesi bayat. TCMB 17 Ara verisi: 11 Ara haftası brüt 144,3 mlr $, swap hariç net 3,1 mlr $ (önceki 268 mn). Senaryodaki "140 milyar" ve "sıfıra çok yakın" artık yanlış; mevcut sesle avatar gönderilmez. Yeniden yazılacak ya da bırakılacak (Ata kararı).
+- Item id'ler (altın 01–13): e0f30930, aa4bb6da, 1d31deda, 926745d5, 4a03ca78, 03c90365, 5cbd6062, e1585dd7, f7976713, 640fab8b, 839f8fe9, 5b5b4d1e, e0fba580.
