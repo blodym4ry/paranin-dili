@@ -85,3 +85,6 @@ Hepsi HeyGen kredisine bağlı (0, yenilenme 7 Oca).
 - Küme: burakcakir.ai "YZ banka hesabını nasıl boşaltır" 2,7x (10 Ara) + ilkayzaman "9.8 siber alarm" 2,0x (10 Ara) + bu video → listedeki 2 numaralı konuyla BİRLEŞTİR.
 - Doğrulanacak malzeme (17 Ara web): Google Gemini Titanium 16 Ara, 48 saatte 100+ sıfır gün açığı; Unit 42: 26 saniyede 11 kuruluş; Amazon 18 Kas: ajanlar 11 dakikada sıfır gün açığı buldu; Booz Allen testi (Eyl); Kaspersky 2027 öngörüsü. Haskoloğlu'nun anlattığı olayın kendisi izlenmedi (ses yok) — senaryo öncesi netleştir.
 - Tarihli konu: 72 saat kuralı. HeyGen kredisi 0.
+
+## Bekleyen analiz (Ata söyleyince)
+- @aslandumaan hesabı incelenecek (19 Ara 2026 notu). Ata hatırlatılmasını istedi.
