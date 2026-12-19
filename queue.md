@@ -87,4 +87,4 @@ Hepsi HeyGen kredisine bağlı (0, yenilenme 7 Oca).
 - Tarihli konu: 72 saat kuralı. HeyGen kredisi 0.
 
 ## Bekleyen analiz (Ata söyleyince)
-- @aslandumaan hesabı incelenecek (19 Ara 2026 notu). Ata hatırlatılmasını istedi.
+- @aslandumaan: ANALİZ YAPILDI 20 Ara (refs/analiz_aslandumaan_2026-12-20.md).

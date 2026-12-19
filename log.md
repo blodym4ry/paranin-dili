@@ -255,3 +255,7 @@
 - 19 Ara 18:05 Ata: Hesap Durumu temiz (tavsiye uygunluğu dahil tüm maddeler yeşil) → sorun hesap kısıtı değil, içerik/kopya. 2026 karnesi konusu onaylandı (tek video). Ön araştırma videos/2027-01-karne-2026/on_arastirma.md.
 - Made in Europe ana video hazır: public/2026-12-made-in-europe.mp4 (62,1 sn, hoodie_glasses, müzik A4, 6 animasyon + 5 Pexels klibi, bozuk kare 0). Ata izleyip onaylayınca 20 Ara 19:45'e zamanlanacak. pd_mie_* Downloads'tan silindi.
 - 19 Ara 23:09 Ata: @aslandumaan hesabı analiz edilecek — Ata "şimdi" deyince başla, unutturma (henüz analiz yapılmadı). https://www.instagram.com/aslandumaan
+
+## 20 Ara 2026 01:54
+- Ata: Made in Europe "tamam, zamanla". 13 Ocak tarihi yeniden doğrulandı (Cumhuriyet, turkhaber, technologic, yorumla.net; 21 Ara COREPER gündeminde dosya yok). ZAMANLANDI 20 Ara 19:45: IG 476414435 + FB/TT/YT 476414454, kapak kapak_v2 (330 BİN / İş riskte, Türkiye yok).
+- @aslandumaan analizi yapıldı: refs/analiz_aslandumaan_2026-12-20.md.
