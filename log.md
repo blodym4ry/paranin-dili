@@ -259,3 +259,4 @@
 ## 20 Ara 2026 01:54
 - Ata: Made in Europe "tamam, zamanla". 13 Ocak tarihi yeniden doğrulandı (Cumhuriyet, turkhaber, technologic, yorumla.net; 21 Ara COREPER gündeminde dosya yok). ZAMANLANDI 20 Ara 19:45: IG 476414435 + FB/TT/YT 476414454, kapak kapak_v2 (330 BİN / İş riskte, Türkiye yok).
 - @aslandumaan analizi yapıldı: refs/analiz_aslandumaan_2026-12-20.md.
+- 20 Ara 02:22 Ata: seçim teması onaylandı ("bu temadan devam"). İlk video senaryosu: videos/2027-01-gecen-secim/ (17 satır, 118 kelime, kanca 83 puan). Onay + faiz doğrulaması bekliyor.
