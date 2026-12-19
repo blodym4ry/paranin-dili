@@ -91,8 +91,11 @@ def main():
     ap.add_argument('stil', choices=CSS); ap.add_argument('cikti')
     for k in ('foto', 'ust', 'rakam', 'baslik', 'etiket'): ap.add_argument('--' + k, required=True)
     ap.add_argument('--renk', default='#e7b84a')
+    ap.add_argument('--bpx', type=int, default=0, help='başlık punto (taşma/yüzle çakışma için küçült)')
+    ap.add_argument('--rpx', type=int, default=0, help='rakam punto')
     a = ap.parse_args()
-    doc = BASE.replace('__F__', FONTS).replace('__CSS__', CSS[a.stil]).replace('__A__', a.renk).replace('__BODY__', body(a.stil, a))
+    ek = (f'.baslik{{font-size:{a.bpx}px!important}}' if a.bpx else '') + (f'.rakam,.card .r{{font-size:{a.rpx}px!important;white-space:nowrap}}' if a.rpx else '')
+    doc = BASE.replace('__F__', FONTS).replace('__CSS__', CSS[a.stil] + ek).replace('__A__', a.renk).replace('__BODY__', body(a.stil, a))
     tmp = tempfile.mkdtemp(); h = os.path.join(tmp, 'k.html'); open(h, 'w', encoding='utf-8').write(doc)
     png = os.path.join(tmp, 'k.png')
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});"
