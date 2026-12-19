@@ -252,3 +252,5 @@
 - Made in Europe ana avatar gönderildi: 56200425cbcddcc74cac4bc7c0e0c11f (hoodie_glasses, Turbo, ses 62,1 sn).
 - Kredi: 339 (yenilenme 7 Oca 2027 08:59 UTC).
 - Analiz: refs/analiz_2026-12-19.md.
+- 19 Ara 18:05 Ata: Hesap Durumu temiz (tavsiye uygunluğu dahil tüm maddeler yeşil) → sorun hesap kısıtı değil, içerik/kopya. 2026 karnesi konusu onaylandı (tek video). Ön araştırma videos/2027-01-karne-2026/on_arastirma.md.
+- Made in Europe ana video hazır: public/2026-12-made-in-europe.mp4 (62,1 sn, hoodie_glasses, müzik A4, 6 animasyon + 5 Pexels klibi, bozuk kare 0). Ata izleyip onaylayınca 20 Ara 19:45'e zamanlanacak. pd_mie_* Downloads'tan silindi.
