@@ -244,3 +244,11 @@
 - 19 Ara 02:07 Ata: seste noktalama/vurgu hatası (giriş: "çıktı ama listede... Türkiye yok"). Ölçüm: aynı çağrı içindeki cümle sınırları 0,16–0,24 sn, çağrılar arası 0,5–0,7 sn; "hesabı:" ve "şu:" sonrası durak 0. Çözüm: 23 tek cümlelik parça (19 yeni + 2 yeniden: "Toplantı iptal edildi" sonu yükseliyordu, "Bu neden büyük?" sonu +8,6 st), sabit duraklar (durak.json), tools/vurgu_qa.py + tools/birlestir_durak.py eklendi, RUNBOOK ses standardı v4. Bu düzeltme 21 kredi. Yeni ana.wav 62,7 sn. Metin farkları: "hesabı şu.", "Kural şu.", "...araca verilecek.", "tek soru şu."
 - 19 Ara 02:24 Ata: giriş anlam olarak yanlış anlaşılıyordu ("ama listede." fiilsiz → "ama listede Türkiye yok" duyuluyor). Sorun metindeydi. Ata'nın seçtiği giriş: "İngiltere Avrupa Birliği'nden çıktı ama listeye girdi. / Türkiye giremedi." 2 kredi; 22 parça, ana.wav 62,1 sn. KURAL: fiilsiz/eksiltili cümle yazma; her cümle tek başına okunduğunda anlamı tam olmalı.
 - 19 Ara 10:15 Ata: kapaklar eski tarza dönmüş. Tespit: 6 Ara kuralı (kit/kapak_v2.py, emoji yok, stüdyo fotoğrafı) yalnız 8 Ara Mythos'ta uygulanmış; 9 Ara banka-iade'den bugüne tüm kapaklar eski cover.py sahne+emoji+video karesiyle yapılmış (RUNBOOK'ta iki çelişen tarif vardı, eskisi daha ayrıntılıydı). RUNBOOK düzeltildi; kapak_v2'ye --rpx/--bpx eklendi. Altın + YZ-siber 12 kapak yeniden üretildi (pd_work/kapak/out), Ata onayı bekliyor; Metricool'daki zamanlanmış gönderiler ONAYSIZ güncellenmedi.
+
+## 19 Ara 2026 17:40 — Ata: onay + analiz + agresif plan
+- Ata: "şu ana kadar yaptığın videoları onaylıyorum, hepsini hazırla, planla"; denemeler 0–1 izlenme → kopya damgasını kaldır; kredi yenilenmeden tüket; yılbaşı konuları.
+- Altın: ana IG 475939259 + FB/TT/YT 475939277 kapakları kapak_v2 ile değişti (19:45). Altın T1–T5 (475940963/975/988, 475941004/014) TASLAĞA alındı: eski tarif (birebir gövde) kopya damgası riski; v4 tarifiyle yeniden kurulacak.
+- YZ-siber ana ZAMANLANDI 21 Ara 19:45: IG 475941482 + FB/TT/YT 475941495 (kapak v2). Denemeleri v4 tarifiyle yeniden yapılacak, zamanlanmadı.
+- Made in Europe ana avatar gönderildi: 56200425cbcddcc74cac4bc7c0e0c11f (hoodie_glasses, Turbo, ses 62,1 sn).
+- Kredi: 339 (yenilenme 7 Oca 2027 08:59 UTC).
+- Analiz: refs/analiz_2026-12-19.md.
