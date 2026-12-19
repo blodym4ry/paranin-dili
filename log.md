@@ -261,3 +261,4 @@
 - @aslandumaan analizi yapıldı: refs/analiz_aslandumaan_2026-12-20.md.
 - 20 Ara 02:22 Ata: seçim teması onaylandı ("bu temadan devam"). İlk video senaryosu: videos/2027-01-gecen-secim/ (17 satır, 118 kelime, kanca 83 puan). Onay + faiz doğrulaması bekliyor.
 - 20 Ara 02:24 Ata senaryoyu onayladı. Faiz doğrulandı (%8,5 → %36). Ses: 17 cümle = 17 kredi (318 → 301), ana.wav 55,09 sn; vurgu_qa/ses_qa temiz (7/14/15 ve 11 işaretleri yanlış alarm: cümle başı sessizlik, virgül duraklaması). pd_secim_ses.bin silindi. Ses onayı bekleniyor → sonra avatar (≈19 kredi).
+- 20 Ara 02:34 Ata sesi ve lacivert avatarı onayladı. Avatar 2158ae6289fdb511c8cd74e11b4f1b0a (Turbo, 55,1 sn). Kurgu: 6 animasyon (uc/zarar/yaris/ocak/dolar/faiz) + 1 stok (Pexels 7579943), müzik A2, bozuk_kare 0. ABD bayraklı sandık stokları kullanılmadı. Kapak kart tarzı. İndirilen pd_secim_* dosyaları silindi. Zamanlama için Ata onayı bekleniyor (öneri 23 Ara 19:45).
