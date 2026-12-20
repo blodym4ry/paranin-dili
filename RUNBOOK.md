@@ -8,6 +8,14 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 
 - **DENEME KAPASİTESİ (Ata 7 Ara 13:40: "daha çok takipçi/izlenme/etkileşim getirecekse yapalım" → karar Claude'da):** haftanın en güçlü 1–2 videosu 20 deneme, diğerleri 6–8. 20'nin ~6'sı yeni sesli kanca (HeyGen ~6 kredi/kanca), ~14'ü kredisiz kurgu farkı (ilk kare, uzunluk, sahne sırası, müzik, kapak, hız/renk; tools/deneme_kanca.py + deneme_kurgu.py/hizli.py; deneme_donustur.py hız değiştirdiği için YASAK). Hesap toplamı: 1. hafta günde 2–3 deneme, 2. hafta 4, sonra en fazla 5. ~~Aynı videonun iki versiyonu aynı gün yok~~ (8 Ara'da kaldırıldı, bkz. DENEME STRATEJİSİ v4). "Daha önce paylaştınız" uyarısı görülürse o tür değişikliği bırak.
 
+## YAYIN YOLU KARARI (Ata 20 Ara 22:43 onayladı) — çelişkide aşağıdaki deneme bölümlerinin ÖNÜNE geçer
+1. Tarihi olan finans konusu (son gün, yeni karar, haber): doğrudan profile (IG REEL + FB/TT/YT). Hız testten değerli.
+2. Tarihi olmayan konu ve niş dışı konu: önce deneme. 2–3 farklı kanca (tarif v4), 1–3 güne yayılır; öne çıkan "herkesle paylaş" ile profile alınır. Hiçbiri tutmazsa konu profile çıkmaz.
+3. Öne çıkma eşiği: 48 saatte kendi deneme ortalamamızın en az 2 katı izlenme.
+4. shareTrialAutomatically HER ZAMAN false; kararı biz veririz.
+5. Doğrudan atılan video tutmazsa aynısı tekrar atılmaz; birkaç gün sonra yeni kanca + yeni kurguyla deneme olarak denenir.
+6. 25 Ara'da seçim denemelerinin sonucuna bakılır: denemeler izleniyorsa oran deneme lehine artırılır.
+
 ## DENEME STRATEJİSİ v4 — AYNI AKŞAM TOPLU (Ata 8 Ara 12:22: "her gün bir tane deneme… bence yanlış strateji; dün Bitcoin'i paylaşırken neden yanında birkaç deneme paylaşmadık?") — çelişkide aşağıdaki eski deneme kurallarının ÖNÜNE geçer
 - **Ana video 19:45 + 4–5 deneme AYNI AKŞAM**, ~45 dk arayla (20:30, 21:15, 22:00, 22:45, 23:30). Eski "aynı videonun iki versiyonu aynı gün yok" ve "günde 1 deneme, günlere yay" kuralları KALDIRILDI. Sebep: konu gündemdeyken (ilk 24 sa) test edilmeli; 5 gün sonra çıkan deneme bayat konuyu ölçer, kancayı değil. Bitcoin 7 Ara denemeleri 8–14 Ara'ya yayıldığı için hiçbiri konu sıcakken çıkmadı.
 - **Her deneme ana videodan ve birbirinden en az İKİ eksende farklı:** açılış (ilk 3 sn görseli/kanca), ses yatağı (müzik), uzunluk (tam / cümle sınırından kısa), kurgu stili (FV / meme kesme+zoom / haber flaş). Farklı kapak zorunlu. Aynı dosya asla iki kez yüklenmez.
