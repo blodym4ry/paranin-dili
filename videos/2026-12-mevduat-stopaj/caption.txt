@@ -1,0 +1,17 @@
+Bankanın söylediği faiz ile hesabına yatan faiz aynı değil.
+
+Aradaki fark stopaj: faizden kesilen vergi. Bankan keser, sen sadece kalanı görürsün.
+• 6 aya kadar vadeli hesap: %17,5
+• 1 yıla kadar: %15
+• 1 yıldan uzun: %10
+
+Örnek: 100.000 TL, 32 gün, %40 faiz → faiz 3.507 TL, vergi 614 TL, eline geçen 2.893 TL. Yani %40 dediğin faiz net %33.
+
+Bu oranların süresi 31 Aralık 2026'da doluyor; 2027 için yeni karar bekleniyor. Oran değişirse vadesi yenilenen hesaplara yeni oran uygulanır.
+
+Faiz oranı örnektir, bankana göre değişir. Yatırım tavsiyesi değildir.
+Kaynak: 10041 ve 11444 sayılı Cumhurbaşkanı Kararları (Resmî Gazete).
+
+Parasını vadelide tutan birine gönder.
+
+#mevduat #faiz #stopaj #vadelihesap #paranındili
