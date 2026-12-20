@@ -270,3 +270,4 @@
   - Instagram'da deneme → normal REEL: TSMC 24 Ara 20:45 (476483979, uuid 1730711489400489349); emekli taban 30 Ara 20:45 (476483996, uuid -6188814174830311343).
   - Meslekler, hayalet arıza, kafe asıl videoları DENEME olarak bırakıldı: RUNBOOK "profil dışı konu → TRIAL_REEL" kuralı; Ata'ya soruldu.
   - Boş günler: 22, 26–29 Ara → kredi–mevduat ve 2026 karnesi için ayrıldı (üretilecek).
+- 20 Ara 03:34 Ata: "Tamam dediklerini hazırla". İki senaryo yazıldı, onay bekliyor: videos/2026-12-kredi-mevduat/script.txt (14 satır, TCMB %60,6 / %43,3) ve videos/2027-01-karne-2026/script_taslak.txt (19 satır; rakamlar 27 Ara'da yenilenecek, o zamana kadar ses yok). Finans dışı asıl videolar (meslekler, hayalet arıza, kafe) deneme olarak kaldı.
