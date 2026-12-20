@@ -6,3 +6,15 @@
 - Okur notu: Gil, örnek verdiği Cognition, Brain Co, Long Lake'te yatırımcı; yazıda belirtmemiş → senaryoda "kendisi de yatırım yapıyor" satırı.
 - Gil gönderide "birçoğu muhtemelen yanlış" diyor → "tahmin, kesin bilgi değil".
 - Finans dışı → DENEME (TRIAL_REEL). Okunuş sorulacak: "Elad Gil".
+
+## 20 Ara 15:18 — Ata: "izleyen ne öğrendi? hiçbir şey; makalenin bilgili, ilgi çekici kısımlarını verelim" → v2
+Makalenin tamamı threadnavigator (X makale metni) ve aiposthub üzerinden okundu. v2'de kullanılan, makalenin kendisinde geçenler:
+- İki yılda sıfırdan 1 milyar $ gelir ekleyen şirket (Cognition örneği).
+- OpenAI, Navier–Stokes problemi için ~10.000 ajanı paralel çalıştırdı.
+- En yeni modellerle tek kişi, birkaç yıl önce bir ulus devletin sahip olduğu saldırı yeteneğine sahip OLABİLİR (iddia) → "yapabilecek güçte".
+- On yılda birçok hastalık tedavi edilebilir (tahmin). Örnek: GitLab kurucusu Sid Sijbrandij'in kemik kanseri hikâyesi (kullanılmadı).
+- %99 ChatGPT/Claude kullanıyor ve bir iki yıl öncesinde; %1 yoğun kullanıp çok hızlanıyor; %0,0001 laboratuvarda.
+- Gelişimin "10 kat" hızlanması tahmini (2027).
+Kullanılmayan ama güçlü: mahremiyetin zorlaşacağı; 2027'de siber saldırıların artacağı; her yıl 2–3 yıl gibi.
+Yalnız ikincil kaynakta (aiposthub) olan, KULLANILMADI: 48 saatte 26,11 Mn görüntülenme; 2000–2025'te 105 büyük matematik problemi, 2026 sonunda 300+; OpenAI raporu (en aktif %5, kodlamada 17 kat mesaj).
+Ses: 1, 2, 3 ve eski 11, 12, 13 yeniden kullanılacak; 9 yeni cümle okutulacak (onaydan SONRA).
