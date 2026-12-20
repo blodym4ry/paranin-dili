@@ -273,3 +273,4 @@
 - 20 Ara 03:34 Ata: "Tamam dediklerini hazırla". İki senaryo yazıldı, onay bekliyor: videos/2026-12-kredi-mevduat/script.txt (14 satır, TCMB %60,6 / %43,3) ve videos/2027-01-karne-2026/script_taslak.txt (19 satır; rakamlar 27 Ara'da yenilenecek, o zamana kadar ses yok). Finans dışı asıl videolar (meslekler, hayalet arıza, kafe) deneme olarak kaldı.
 - 20 Ara 03:38 Ata kredi–mevduat senaryosunu onayladı. Ses: 14 cümle = 14 kredi (255 → 241). Ses onayı bekleniyor.
 - 20 Ara 03:5x kredi–mevduat sesi: 6. cümle seed 21, 7. cümle seed 42 ile yeniden okutuldu (ASILI düzeltildi); toplam 18 kredi. vurgu_qa temiz; ses_qa 4/9/13 yanlış alarm (cümle başı, ek ayrımı, "o zaman"). ana.wav 47,3 sn. Ses onayı bekleniyor.
+- 20 Ara 13:16 Ata: Elad Gil yazısından deneme yapalım, hiç bilmeyen de anlasın. Senaryo: videos/2026-12-yz-uc-grup/script.txt (13 satır, kanca 80). Onay + okunuş bekliyor. Kredi–mevduat ses onayı da bekliyor.
