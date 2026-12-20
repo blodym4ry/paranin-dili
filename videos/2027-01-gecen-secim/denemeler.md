@@ -7,4 +7,4 @@ Açıklama taslakları:
 - t1: Geçen seçimden dört ay önce borsaya giren, seçim günü yüzde 13 zarardaydı. Yükseliş seçimden sonra geldi. 📌 Bunu, borsaya girmeyi düşünen arkadaşına gönder. Geçmiş getiri geleceği göstermez. Yatırım tavsiyesi değildir. #borsa #bist100 #paranindili | yorum: Sen seçimden önce mi alırdın, sonra mı? 👇
 - t2: Dolar seçime kadar 20 liranın altındaydı. İki ay sonra 27 lira oldu. Bugün faiz yüzde 8,5 değil, yüzde 36. 📌 Bunu, dolar bekleyen arkadaşına gönder. Yatırım tavsiyesi değildir. #dolar #kur #paranindili | yorum: Sence bu sefer de olur mu? 👇
 - t3: Borsa 156 bin, altın 153 bin, dolar 151 bin. Üçü de neredeyse aynı yere çıktı. 📌 Bunu, "hangisini alsam" diye soran arkadaşına gönder. Geçmiş getiri geleceği göstermez. Yatırım tavsiyesi değildir. #borsa #altın #dolar #paranindili | yorum: Sen hangisini seçerdin? 👇
-Zamanlama: Ata onayı bekliyor.
+Zamanlandı (20 Ara): t1 23 Ara 21:45, t2 24 Ara 12:45, t3 25 Ara 12:45.
