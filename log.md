@@ -277,3 +277,4 @@
 - 20 Ara 13:23 Ata: "Elad Gil" yazıldığı gibi okunsun. YZ üç grup denemesi: 2–13. cümleler seslendirildi (12 kredi). 1. cümle üretilemedi: Ata o çağrıyı bir kez durdurmuştu, otomatik mod aynı çağrının tekrarını engelledi; yeniden denenmedi, Ata'ya soruldu. Ses linkleri pd_work/ucgrup/ses_idler.txt (repoya konmadı).
 - 20 Ara 13:39 Ata: "Seslendir". YZ üç grup 1. cümle okundu (toplam 13 kredi). ana.wav 42,5 sn; vurgu_qa temiz, ses_qa 5/7/10 yanlış alarm (ölçüldü). pd_ucgrup_ses.bin silindi. Ses onayı bekleniyor; kredi–mevduat ses onayı da bekliyor.
 - 20 Ara 15:18 Ata: YZ üç grup v1'de bilgi yok, makalenin ilgi çekici bilgileri verilsin. Makale tam okundu; script_v2.txt yazıldı (15 satır, 6'sı mevcut sesle). Onaydan önce SES YOK.
+- 20 Ara 15:20 Ata: "bilgiler yeterliyse tamamdır". YZ üç grup v2: 9 yeni cümle okutuldu (9 kredi), 6 cümle v1 sesinden. ana.wav 64,9 sn; vurgu_qa temiz, ses_qa 9 yanlış alarm (ek ayrımı). pd_ucgrup_ses2.bin silindi. Ses onayı bekleniyor.
