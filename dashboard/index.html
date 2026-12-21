@@ -46,13 +46,14 @@ select.st{background:#0f1216;color:var(--tx);border:1px solid var(--line);border
 const D=window.PD||{reels:[],rakip:[],plan:{gunler:[]}};
 const $=s=>document.querySelector(s), fmt=n=>(n||0).toLocaleString('tr-TR');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const TABS=[['videolar','Videolar · Tüm Varyantlar'],['plan','Haftalık Plan'],['deneme','Deneme Reels Paneli'],['gecmis','Geçmiş Reels · Viral Skor'],['rakip','Rakip Radarı'],['strateji','Strateji'],['ders','Öğrenilenler']];
-let cur=store.get('tab','videolar');
+const TABS=[['akis','● Akış'],['videolar','Videolar · Tüm Varyantlar'],['plan','Haftalık Plan'],['deneme','Deneme Reels Paneli'],['gecmis','Geçmiş Reels · Viral Skor'],['rakip','Rakip Radarı'],['strateji','Strateji'],['ders','Öğrenilenler']];
+let cur=store.get('tab','akis');
 function tabs(){$('#tabs').innerHTML=TABS.map(([k,t])=>`<button class="${k==cur?'on':''}" onclick="go('${k}')">${t}</button>`).join('');$('#meta').textContent='Veri: '+D.olusturma}
 function go(k){cur=k;store.set('tab',k);tabs();R[k]()}
 const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const durumChip=d=>`<span class="chip ${/taslak/.test(d)?'warn':/onay|hazır|zaman/.test(d)?'ok':'bad'}">${esc(d)}</span>`;
 const R={
+akis(){$('#app').innerHTML='<iframe src="akis.html" style="width:100%;height:calc(100vh - 110px);border:0;border-radius:14px;background:#0e1621"></iframe>'},
 videolar(){const V=D.videolar||[];const q=store.get('vq','');
 $('#app').innerHTML=`<div class="filters"><input id="vq" placeholder="Video ara (bitcoin, emekli…)" value="${esc(q)}" style="min-width:260px"><span class="chip">${V.length} video · ${V.reduce((a,v)=>a+v.varyantlar.length,0)} dosya</span><span class="chip">Videolar tıklayınca yüklenir (GitHub)</span></div><div id="vl"></div>`;
 const draw=()=>{const s=($('#vq').value||'').toLowerCase();store.set('vq',$('#vq').value);

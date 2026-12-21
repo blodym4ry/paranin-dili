@@ -1,0 +1,279 @@
+{
+ "guncelleme": "2026-12-21 13:50",
+ "hesaplar": [
+  {
+   "ad": "Türkiye · @atamertuysaler",
+   "durum": "aktif",
+   "not": "Instagram + TikTok + YouTube Shorts + Facebook. Haftada 4 ana video + denemeler + karusel + hikaye."
+  },
+  {
+   "ad": "Global (İngilizce)",
+   "durum": "hazırlık",
+   "not": "En erken ~10 Ocak 2027. Önce: kullanıcı adını 3 platformda almak, İngilizce ses testi (1 kredi). Odak: AI araçları + teknoloji + dijital gizlilik."
+  }
+ ],
+ "pano": [
+  {
+   "kolon": "Fikir / aday",
+   "kartlar": [
+    {
+     "b": "Yeni yıl gelmeden telefonunu kontrol et",
+     "a": "uretenmuhendis · 1,6 Mn · 13,8x — konusu henüz çıkarılmadı",
+     "e": "aday"
+    },
+    {
+     "b": "Yeni kategorilerde rakip araştırması",
+     "a": "gadget · fırsat · araç · gizlilik/VPN · uygulama · seyahat — Ata 'başla' deyince",
+     "e": "bekliyor"
+    },
+    {
+     "b": "Kredi–mevduat denemeleri (3 adet)",
+     "a": "Tarif v4, ~30 kredi — teklif edildi, cevap bekliyor",
+     "e": "bekliyor"
+    }
+   ]
+  },
+  {
+   "kolon": "Senaryo",
+   "kartlar": [
+    {
+     "b": "2026 karnesi: hangi yatırım kazandırdı?",
+     "a": "Taslak hazır (19 satır). Rakamlar 27 Ara'da yenilenecek; en çok artan döviz ve kripto eklenecek. Hedef 28 Ara.",
+     "e": "taslak"
+    }
+   ]
+  },
+  {
+   "kolon": "Ses · Avatar · Kurgu",
+   "kartlar": []
+  },
+  {
+   "kolon": "Onay bekliyor",
+   "kartlar": [
+    {
+     "b": "7 denemeyi profile al",
+     "a": "Kilitli bilgisayar 94B · faiz 48B · Bitcoin 45B · doğalgaz · dosya masrafı · kart limiti · ev kredisi — Ata uygulamadan 'herkesle paylaş'",
+     "e": "ata"
+    }
+   ]
+  },
+  {
+   "kolon": "Zamanlandı",
+   "kartlar": [
+    {
+     "b": "Doğalgaz il il karuseli",
+     "a": "21 Ara 13:45 · IG karusel 9 görsel",
+     "e": "ok"
+    },
+    {
+     "b": "WhatsApp çalınırsa para kimden gider",
+     "a": "21 Ara 21:45 · IG deneme",
+     "e": "ok"
+    },
+    {
+     "b": "Mevduat vergisi: %40 değil %33",
+     "a": "22 Ara 19:45 · IG + FB/TT/YT — yayın günü stopaj kararı kontrolü",
+     "e": "ok"
+    },
+    {
+     "b": "Yapay zekâ: hangi gruptasın",
+     "a": "22 Ara 20:45 · IG deneme",
+     "e": "ok"
+    },
+    {
+     "b": "Geçen seçimde ne oldu",
+     "a": "23 Ara 19:45 ana + 3 deneme (23–25 Ara)",
+     "e": "ok"
+    },
+    {
+     "b": "Kredi faizi %5 değil %61",
+     "a": "27 Ara 19:45 · IG + FB/TT/YT",
+     "e": "ok"
+    }
+   ]
+  },
+  {
+   "kolon": "Yayında · ölçülüyor",
+   "kartlar": [
+    {
+     "b": "Made in Europe",
+     "a": "20 Ara 19:45 · ana",
+     "e": "olc"
+    },
+    {
+     "b": "Yapay zekâ 48 saatte 100 açık",
+     "a": "21 Ara 19:45 · ana",
+     "e": "olc"
+    }
+   ]
+  }
+ ],
+ "ajanlar": [
+  {
+   "ad": "Claude · ana oturum",
+   "is": "Konu, senaryo, ses, kurgu, kontrol, zamanlama. Ata'nın onayıyla çalışır.",
+   "durum": "aktif"
+  },
+  {
+   "ad": "Zamanlanmış görev · video üretimi",
+   "is": "Pzt/Çar/Cum/Cmt 10:47 otomatik üretim. 9 Ara'dan beri KAPALI (Ata döndü, üretim elle).",
+   "durum": "kapalı"
+  },
+  {
+   "ad": "HeyGen",
+   "is": "Ses (cümle cümle) + avatar (Avatar 6 Turbo).",
+   "durum": "aktif",
+   "k": "kredi"
+  },
+  {
+   "ad": "Metricool",
+   "is": "Yayın: IG Reels/deneme/karusel/hikaye + FB, TikTok, YouTube Shorts. Analiz verisi.",
+   "durum": "aktif"
+  },
+  {
+   "ad": "Chrome (Ata'nın tarayıcısı)",
+   "is": "51 rakip hesap taraması, HeyGen/Pexels indirme. Instagram'a giriş yapılmaz.",
+   "durum": "aktif"
+  },
+  {
+   "ad": "Kontrol araçları",
+   "is": "vurgu_qa · ses_qa · bozuk_kare · kanca puanı · dopamin taraması",
+   "durum": "aktif"
+  }
+ ],
+ "hatirlatma": [
+  [
+   "22 Ara",
+   "Stopaj için yeni karar çıktı mı? Çıktıysa mevduat videosu bekletilir."
+  ],
+  [
+   "23 Ara",
+   "WhatsApp + hangi grup denemeleri: 48 saat eşiği (≈3.000)."
+  ],
+  [
+   "23 Ara",
+   "Doğalgaz karuseli: kaydetme ve paylaşım sayısı."
+  ],
+  [
+   "25 Ara",
+   "Seçim denemelerinin sonucu → deneme/profil oranı yeniden ayarlanır."
+  ],
+  [
+   "27 Ara",
+   "2026 karnesi rakamları yeniden çekilir."
+  ],
+  [
+   "7 Oca 11:59",
+   "HeyGen kredi yenilemesi — öncesinde krediler bitirilecek."
+  ]
+ ],
+ "kurallar": [
+  "Senaryo: 4 adımlı prompt → dopamin taraması → renkli satır tablosu → Ata onayı → seslendirme.",
+  "Her cümle ayrı seslendirilir; vurgu ve ses kontrolünden geçmeyen ses avatara gitmez.",
+  "Avatar tek seferde doğru çıkmalı; avatar öncesi her onay alınmış olmalı.",
+  "Tarihi olan finans konusu → doğrudan profil. Diğerleri → önce deneme; 48 saatte deneme medyanının 2 katı → profile.",
+  "Konu başına en fazla 2–3 deneme (tekrar eden konu 0–1 izlenmede kalıyor).",
+  "Instagram otomatik deneme paylaşımı her zaman kapalı; AI etiketi kapalı.",
+  "Hiçbir şey Ata'nın 'zamanla' demeden zamanlanmaz.",
+  "Karusel: her zaman bilgi veren liste; hikaye: az yazı ya da 'yarın 19.45'te' duyurusu.",
+  "Yatırım tavsiyesi yok; senaryo/mekanizma + kaynak."
+ ],
+ "taslak": {
+  "ad": "Kategori genişletme + sponsorluk playbook'u",
+  "dosya": "refs/TASLAK_kategori_genisleme_playbook.md",
+  "ozet": "Çatı: teknolojiyle hayatını kolaylaştır, paranı koru/büyüt. Fırsat/alışveriş · gizlilik/VPN · gadget · araç (para açısıyla) · uygulama · seyahat parası. Sponsorlu video = Ata'nın gerçek çekimi; avatar yalnızca bilgi verir; affiliate linkte küçük '#Ortaklık'. UYGULANMIYOR — önce rakip araştırması."
+ },
+ "rakip": [
+  {
+   "h": "caglasekerc",
+   "k": "Hesabında gördüğün faiz, gerçek kazancın değil",
+   "v": "2,2 Mn",
+   "x": 6.7,
+   "d": "yapıldı → 22 Ara"
+  },
+  {
+   "h": "furkanxtopal",
+   "k": "WhatsApp'ını koru",
+   "v": "903 B",
+   "x": 18.5,
+   "d": "yapıldı → 21 Ara deneme"
+  },
+  {
+   "h": "uretenmuhendis",
+   "k": "Yeni yıl gelmeden telefonunu kontrol et",
+   "v": "1,6 Mn",
+   "x": 13.8,
+   "d": "aday"
+  },
+  {
+   "h": "caglasekerc",
+   "k": "Kredi aylık, mevduat yıllık",
+   "v": "3,0 Mn",
+   "x": 9.1,
+   "d": "yapıldı → 27 Ara"
+  },
+  {
+   "h": "bitcosar",
+   "k": "2027 altın tahmini",
+   "v": "1,2 Mn",
+   "x": 13.5,
+   "d": "yapıldı"
+  },
+  {
+   "h": "temettuhocam",
+   "k": "Made in Europe",
+   "v": "1,3 Mn",
+   "x": 5.5,
+   "d": "yayında"
+  },
+  {
+   "h": "abdulkadrgenc",
+   "k": "Neden her köşeye kafe",
+   "v": "4,5 Mn",
+   "x": 3.5,
+   "d": "yapıldı → 31 Ara"
+  }
+ ],
+ "yolharitasi": [
+  {
+   "ne": "Karusel rutini (haftada 2–3) + günlük hikaye",
+   "ne_zaman": "Ara sonu",
+   "durum": "başladı"
+  },
+  {
+   "ne": "Global İngilizce hesap",
+   "ne_zaman": "Ocak ortası",
+   "durum": "planlandı"
+  },
+  {
+   "ne": "Yeni kategoriler (rakip araştırması → deneme)",
+   "ne_zaman": "Ocak",
+   "durum": "taslak"
+  },
+  {
+   "ne": "Medya kiti + seri adları (sponsorluk)",
+   "ne_zaman": "Ocak",
+   "durum": "planlandı"
+  },
+  {
+   "ne": "Yorum → DM otomasyonu ('yorumlara yaz, göndereyim')",
+   "ne_zaman": "Şubat",
+   "durum": "planlandı"
+  },
+  {
+   "ne": "Kendi çekimin: kancalar ve sponsorlu videolar",
+   "ne_zaman": "Şubat",
+   "durum": "planlandı"
+  },
+  {
+   "ne": "Takipçiye ürün/hizmet satışı (funnel)",
+   "ne_zaman": "Mart",
+   "durum": "fikir"
+  }
+ ],
+ "adlar": {
+  "478211104": "Hikaye · WhatsApp'a gelen 6 haneli kod",
+  "478211124": "Hikaye · Bu akşam 19.45'te: yapay zekâ ve banka güvenliği",
+  "478211156": "Hikaye · Yarınki video: mevduat vergisi"
+ }
+}

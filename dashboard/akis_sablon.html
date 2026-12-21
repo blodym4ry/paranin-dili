@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paranın Dili · Akış</title>
+<style>
+:root{--bg:#0e1621;--pane:#17212b;--pane2:#1e2c3a;--line:#243447;--tx:#e9eef3;--mu:#7f91a4;--acc:#5ea7e8;--gold:#e7b84a;--ok:#4fbf7f;--warn:#e7b84a;--bad:#e5645a;--bub:#182533;--me:#2b5278}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 -apple-system,Segoe UI,Roboto,system-ui,sans-serif}
+a{color:var(--acc);text-decoration:none}
+.app{display:grid;grid-template-columns:210px minmax(0,1fr) 380px;height:100vh}
+aside.nav{background:var(--pane);border-right:1px solid var(--line);padding:14px 10px;overflow:auto}
+.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 14px}.logo{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#e7b84a,#b8862a);display:grid;place-items:center;font-weight:800;color:#1a1305}
+.brand b{display:block}.brand small{color:var(--mu);font-size:12px}
+.nav a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;color:var(--tx);font-size:13.5px}.nav a:hover{background:var(--pane2)}
+.nav a i{width:8px;height:8px;border-radius:50%;background:var(--mu)}.nav a.live i{background:var(--ok);box-shadow:0 0 0 0 rgba(79,191,127,.6);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(79,191,127,.55)}70%{box-shadow:0 0 0 7px rgba(79,191,127,0)}100%{box-shadow:0 0 0 0 rgba(79,191,127,0)}}
+main{overflow:auto;padding:18px 22px 60px;min-width:0}
+section{margin-bottom:26px;scroll-margin-top:12px}h2{font-size:13px;text-transform:uppercase;letter-spacing:.9px;color:var(--mu);margin:0 0 10px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--pane);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.kpi .l{color:var(--mu);font-size:12px}.kpi .v{font-size:22px;font-weight:700;margin-top:2px}
+.d{font-size:12px;font-weight:600}.d.up{color:var(--ok)}.d.dn{color:var(--bad)}.d.eq{color:var(--mu)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:var(--pane);border:1px solid var(--line);border-radius:14px;padding:14px}
+.acc{display:flex;gap:12px;align-items:flex-start}.dot{width:10px;height:10px;border-radius:50%;margin-top:6px;flex:none}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mu);margin-left:6px}
+.tag.ok{color:var(--ok);border-color:#24533a}.tag.warn{color:var(--warn);border-color:#5a4718}.tag.bad{color:var(--bad);border-color:#5c2622}.tag.acc{color:var(--acc);border-color:#23466b}
+.chart svg{width:100%;height:auto;display:block}.legend{display:flex;gap:14px;font-size:12px;color:var(--mu);margin-top:6px;flex-wrap:wrap}.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.board{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.col{flex:0 0 230px;background:var(--pane);border:1px solid var(--line);border-radius:14px;padding:10px}
+.col h3{font-size:12.5px;margin:2px 4px 8px;display:flex;justify-content:space-between;color:var(--tx)}.col h3 span{color:var(--mu);font-weight:500}
+.k{background:var(--pane2);border-radius:10px;padding:9px 10px;margin-bottom:8px;border-left:3px solid var(--mu);animation:in .5s ease both}
+.k b{font-size:13px;display:block}.k small{color:var(--mu);font-size:12px;display:block;margin-top:2px}
+.k.ok{border-color:var(--ok)}.k.taslak,.k.bekliyor{border-color:var(--warn)}.k.ata{border-color:var(--gold)}.k.olc{border-color:var(--acc)}.k.aday{border-color:#8e7cc3}
+.empty{color:var(--mu);font-size:12px;padding:6px 4px}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.cal .day{color:var(--gold);font-size:12px;font-weight:700;margin:10px 0 4px;text-transform:uppercase;letter-spacing:.6px}
+.ev{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line)}.ev .t{font-variant-numeric:tabular-nums;color:var(--mu);width:44px;flex:none}
+.ev .x{flex:1}.pill{font-size:11px;padding:1px 7px;border-radius:6px;flex:none}
+.p-ana{background:#3a2d0c;color:var(--gold)}.p-den{background:#1d3044;color:var(--acc)}.p-kar{background:#203a2c;color:var(--ok)}.p-hik{background:#3a2140;color:#d08ae0}
+.ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}.ag .card b{display:block}.ag .card small{color:var(--mu)}
+ul.r{margin:0;padding-left:18px}ul.r li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mu);font-weight:500}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.rm{display:grid;gap:8px}.rm .card{display:flex;gap:12px;align-items:center;padding:10px 14px}.rm .w{color:var(--gold);font-weight:700;width:86px;flex:none;font-size:12.5px}
+aside.chat{background:var(--pane);border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+.chat .hd{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}.chat .hd small{color:var(--mu);display:block;font-size:12px}
+.feed{flex:1;overflow:auto;padding:14px 12px;background:#0e1621 radial-gradient(circle at 20% 10%,rgba(94,167,232,.05),transparent 40%)}
+.msg{max-width:92%;background:var(--bub);border-radius:14px 14px 14px 4px;padding:8px 11px;margin:0 0 8px;font-size:13px;animation:in .4s ease both}
+.msg.ata{background:var(--me);margin-left:auto;border-radius:14px 14px 4px 14px}.msg .z{color:var(--mu);font-size:11px;margin-top:3px;text-align:right}
+.msg.yeni{box-shadow:0 0 0 1px var(--gold)}
+.typing{display:flex;gap:4px;padding:8px 12px;background:var(--bub);border-radius:14px;width:58px;margin-bottom:8px}.typing i{width:6px;height:6px;border-radius:50%;background:var(--mu);animation:b 1.2s infinite}.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes b{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.foot{color:var(--mu);font-size:12px;margin-top:20px}
+@media(max-width:1100px){.app{grid-template-columns:minmax(0,1fr);height:auto}main{min-width:0;padding:14px 12px 30px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.col{flex-basis:78vw}aside.nav{display:none}aside.chat{border-left:none;border-top:1px solid var(--line);height:70vh}main{overflow:visible}.row2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="nav">
+  <div class="brand"><div class="logo">₺</div><div><b>Paranın Dili</b><small>Akış paneli</small></div></div>
+  <a href="#ozet" class="live"><i></i>Özet</a><a href="#hesaplar"><i></i>Hesaplar</a><a href="#grafik"><i></i>Haftalık gidiş</a>
+  <a href="#pano" class="live"><i></i>İş akışı</a><a href="#takvim"><i></i>Takvim</a><a href="#ajanlar" class="live"><i></i>Kim ne yapıyor</a>
+  <a href="#hatirlat"><i></i>Yaklaşanlar</a><a href="#playbook"><i></i>Playbook</a><a href="#rakip"><i></i>Rakipler</a><a href="#yol"><i></i>3 ay sonra</a>
+</aside>
+<main id="m"></main>
+<aside class="chat"><div class="hd"><div class="logo" style="width:34px;height:34px">₺</div><div><b>Değişiklik günlüğü</b><small id="lsay"></small></div></div><div class="feed" id="feed"></div></aside>
+</div>
+<script>
+const A=/*AKIS_DATA*/null;
+const f=n=>n==null?'–':Math.round(n).toLocaleString('tr-TR');
+const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const delta=(a,b)=>{if(!b)return '<span class="d eq">yeni</span>';const p=Math.round((a-b)/b*100);return `<span class="d ${p>2?'up':p<-2?'dn':'eq'}">${p>0?'▲':p<0?'▼':'•'} %${Math.abs(p)}</span>`};
+const O=A.ozet,B=O.bu_ay,G=O.gecen_ay,H=A.haftalar,hs=H[H.length-1],hp=H[H.length-2]||{};
+const gunTR=d=>new Date(d+'T00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'});
+let h='';
+h+=`<section id="ozet"><h2>Özet · Türkiye hesabı · Instagram (son veri ${O.son_gun.slice(8)} ${O.ay_adi})</h2><div class="kpis">
+<div class="kpi"><div class="l">Takipçi</div><div class="v">${f(O.takipci)}</div>${O.takipci_30g_once?delta(O.takipci,O.takipci_30g_once)+' <span class="d eq">30 günde +'+f(O.takipci-O.takipci_30g_once)+'</span>':''}</div>
+<div class="kpi"><div class="l">Bu hafta Reels</div><div class="v">${f(hs.reels)}</div>${delta(hs.reels,hp.reels)} <span class="d eq">geçen hafta ${f(hp.reels)}</span></div>
+<div class="kpi"><div class="l">${O.ay_adi} izlenme (1–${O.gun_sayisi})</div><div class="v">${f(B.izl)}</div>${delta(B.izl,G.izl)} <span class="d eq">${O.gecen_ay_adi}: ${f(G.izl)}</span></div>
+<div class="kpi"><div class="l">${O.ay_adi} etkileşim</div><div class="v">${f(B.etk)}</div>${delta(B.etk,G.etk)} <span class="d eq">${O.gecen_ay_adi}: ${f(G.etk)}</span></div>
+<div class="kpi"><div class="l">${O.ay_adi} yorum</div><div class="v">${f(B.yor)}</div>${delta(B.yor,G.yor)} <span class="d eq">${O.gecen_ay_adi}: ${f(G.yor)}</span></div>
+<div class="kpi"><div class="l">${O.ay_adi} paylaşım</div><div class="v">${f(B.pay)}</div>${delta(B.pay,G.pay)}</div>
+<div class="kpi"><div class="l">${O.ay_adi} yeni takipçi</div><div class="v">${f(B.yeni)}</div>${delta(B.yeni,G.yeni)}</div>
+<div class="kpi"><div class="l">HeyGen kredisi</div><div class="v">${A.kredi??'–'}</div><span class="d eq">yenileme 7 Oca 11:59</span></div>
+</div></section>`;
+h+=`<section id="hesaplar"><h2>Hesaplar</h2><div class="row2">${A.hesaplar.map(x=>`<div class="card acc"><span class="dot" style="background:${x.durum=='aktif'?'var(--ok)':'var(--warn)'}"></span><div><b>${esc(x.ad)}</b><span class="tag ${x.durum=='aktif'?'ok':'warn'}">${x.durum}</span><div style="color:var(--mu);font-size:13px;margin-top:4px">${esc(x.not)}</div></div></div>`).join('')}</div></section>`;
+// grafik
+(()=>{const W=760,Hh=200,p=34,n=H.length,bw=(W-p*2)/n,mx=Math.max(...H.map(x=>x.izl))||1,me=Math.max(...H.map(x=>x.etk))||1,my=Math.max(...H.map(x=>x.yor))||1;
+let s=`<svg viewBox="0 0 ${W} ${Hh+40}">`;
+[0,.5,1].forEach(g=>{const y=p/2+(Hh-p)*(1-g);s+=`<line x1="${p}" x2="${W-p}" y1="${y}" y2="${y}" stroke="#243447"/><text x="${p-6}" y="${y+4}" fill="#7f91a4" font-size="10" text-anchor="end">${f(mx*g/1000)}B</text>`});
+H.forEach((x,i)=>{const X=p+i*bw,h1=(Hh-p)*x.izl/mx,h2=(Hh-p)*x.etk/me*0.6;
+s+=`<rect x="${X+bw*.14}" y="${p/2+(Hh-p)-h1}" width="${bw*.36}" height="${h1}" rx="3" fill="#5ea7e8"><title>${x.hafta}: ${f(x.izl)} izlenme</title></rect>`;
+s+=`<rect x="${X+bw*.52}" y="${p/2+(Hh-p)-h2}" width="${bw*.30}" height="${h2}" rx="3" fill="#e7b84a"><title>${f(x.etk)} etkileşim</title></rect>`;
+s+=`<text x="${X+bw/2}" y="${Hh+8}" fill="#7f91a4" font-size="10" text-anchor="middle">${x.hafta.slice(8)}.${x.hafta.slice(5,7)}</text><text x="${X+bw/2}" y="${Hh+22}" fill="#7f91a4" font-size="10" text-anchor="middle">${f(x.reels)} reels</text>`});
+s+=`<polyline fill="none" stroke="#4fbf7f" stroke-width="2" points="${H.map((x,i)=>`${p+i*bw+bw/2},${p/2+(Hh-p)*(1-x.yor/my)}`).join(' ')}"/>`;
+H.forEach((x,i)=>s+=`<circle cx="${p+i*bw+bw/2}" cy="${p/2+(Hh-p)*(1-x.yor/my)}" r="3" fill="#4fbf7f"><title>${f(x.yor)} yorum</title></circle>`);
+h+=`<section id="grafik"><h2>Haftalık gidiş (son 10 hafta, pazartesi başlangıçlı)</h2><div class="card chart">${s}</svg><div class="legend"><span><b style="background:#5ea7e8"></b>Reels izlenme</span><span><b style="background:#e7b84a"></b>Etkileşim (ölçek ayrı)</span><span><b style="background:#4fbf7f"></b>Yorum (ölçek ayrı)</span><span>Bu hafta: ${f(hs.izl)} izlenme · ${f(hs.etk)} etkileşim · ${f(hs.yor)} yorum (${hs.gun} gün)</span></div></div></section>`})();
+h+=`<section id="pano"><h2>İş akışı</h2><div class="board">${A.pano.map(c=>`<div class="col"><h3>${esc(c.kolon)} <span>${c.kartlar.length}</span></h3>${c.kartlar.length?c.kartlar.map((k,i)=>`<div class="k ${k.e}" style="animation-delay:${i*60}ms"><b>${esc(k.b)}</b><small>${esc(k.a)}</small></div>`).join(''):'<div class="empty">Şu an boş</div>'}</div>`).join('')}</div></section>`;
+// takvim
+(()=>{const now=new Date(A.olusturma.replace(' ','T'));const gun={};A.plan.filter(p=>new Date(p.t)>=new Date(now.toDateString())).forEach(p=>(gun[p.t.slice(0,10)]=gun[p.t.slice(0,10)]||[]).push(p));
+const ks=Object.keys(gun).sort().slice(0,8);const cls={'Ana video':'p-ana','Deneme':'p-den','Karusel':'p-kar','Hikaye':'p-hik'};
+const say=t=>A.plan.filter(p=>p.tip==t&&new Date(p.t)>=new Date(now.toDateString())&&new Date(p.t)<new Date(+now+7*864e5)).length;
+h+=`<section id="takvim" class="cal"><h2>Takvim · önümüzdeki 7 gün: ${say('Ana video')} ana · ${say('Deneme')} deneme · ${say('Karusel')} karusel · ${say('Hikaye')} hikaye</h2><div class="card">${ks.map(d=>`<div class="day">${gunTR(d)}</div>${gun[d].map(p=>`<div class="ev"><span class="t">${p.t.slice(11,16)}</span><span class="pill ${cls[p.tip]||''}">${p.tip}</span><span class="x">${esc((A.adlar||{})[p.id]||p.baslik)}${p.coklu?' <span class="tag acc">+ FB · TikTok · YouTube</span>':''}${p.yayinda?' <span class="tag ok">yayında</span>':''}</span></div>`).join('')}`).join('')}</div></section>`})();
+h+=`<section id="ajanlar"><h2>Kim ne yapıyor</h2><div class="ag">${A.ajanlar.map(x=>`<div class="card acc"><span class="dot" style="background:${x.durum=='aktif'?'var(--ok)':'var(--bad)'}"></span><div><b>${esc(x.ad)}<span class="tag ${x.durum=='aktif'?'ok':'bad'}">${x.durum}</span></b><small>${esc(x.is)}${x.k=='kredi'&&A.kredi?' · '+A.kredi+' kredi kaldı':''}</small></div></div>`).join('')}</div></section>`;
+h+=`<section id="hatirlat"><h2>Yaklaşan kontroller</h2><div class="card"><table>${A.hatirlatma.map(([z,m])=>`<tr><td style="width:110px;color:var(--gold);font-weight:600">${z}</td><td>${esc(m)}</td></tr>`).join('')}</table></div></section>`;
+h+=`<section id="playbook"><h2>Playbook</h2><div class="row2"><div class="card"><b>Geçerli kurallar</b><span class="tag ok">uygulanıyor</span><ul class="r" style="margin-top:8px">${A.kurallar.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>
+<div class="card"><b>${esc(A.taslak.ad)}</b><span class="tag warn">taslak · uygulanmıyor</span><p style="color:var(--mu);font-size:13px">${esc(A.taslak.ozet)}</p><a href="https://github.com/blodym4ry/paranin-dili/blob/main/${A.taslak.dosya}" target="_blank">Dosyayı aç →</a></div></div></section>`;
+h+=`<section id="rakip"><h2>Rakipler · son tarama (20 Ara, 51 hesap, ≥800 bin izlenme)</h2><div class="card" style="overflow-x:auto"><table><tr><th>Hesap</th><th>Konu</th><th class="n">İzlenme</th><th class="n">Çarpan</th><th>Bizde</th></tr>${A.rakip.map(r=>`<tr><td>@${esc(r.h)}</td><td>${esc(r.k)}</td><td class="n">${r.v}</td><td class="n" style="color:var(--gold);font-weight:700">${r.x}x</td><td><span class="tag ${/aday/.test(r.d)?'warn':'ok'}">${esc(r.d)}</span></td></tr>`).join('')}</table></div></section>`;
+h+=`<section id="yol"><h2>3 ay sonra · yol haritası</h2><div class="rm">${A.yolharitasi.map(y=>`<div class="card"><span class="w">${esc(y.ne_zaman)}</span><span style="flex:1">${esc(y.ne)}</span><span class="tag ${y.durum=='başladı'?'ok':y.durum=='fikir'?'':'warn'}">${y.durum}</span></div>`).join('')}</div>
+<div class="foot">Panel verisi: ${A.olusturma} · Instagram Metricool'dan · Pano ve yol haritası Claude tarafından güncellenir.</div></section>`;
+document.getElementById('m').innerHTML=h;
+// sohbet akışı
+const fd=document.getElementById('feed');document.getElementById('lsay').textContent=A.log.length+' kayıt · son: '+(A.log.at(-1)||{}).z;
+fd.innerHTML=A.log.map((l,i)=>{const m=esc(l.m).replace(/(Ata[^:]{0,25}:\s*(&quot;|"|')[^"']{2,180}("|'))/,'<span style="color:var(--gold)">$1</span>');return `<div class="msg ${i>=A.log.length-3?'yeni':''}">${m}<div class="z">${esc(l.z)}</div></div>`}).join('')+'<div class="typing"><i></i><i></i><i></i></div>';
+fd.scrollTop=fd.scrollHeight;
+</script>
+</body>
+</html>
