@@ -25,3 +25,11 @@ Hikaye stilleri: rakam, duyuru, promo, kisa (IG yazı kutusu), soru.
 
 Kaynaklar: BDDK 11619 (17.12.2026; 3 ay başvuru, 48 ay, aylık azami %2,94 — habergazetesi tablo; bir kaynak 3,11 diyor, o 2025 kararı); seçim rakamları videos/2027-01-gecen-secim/kaynaklar.md; harç %27,83 Resmî Gazete; stopaj CB 11444; TCMB faiz 4 Ara haftası.
 Altın 5 gram nakit konusu ELENDİ: haber Ocak 2026 tarihli, çelişkili.
+
+## YAZI TİPİ TESTİ (Ata 21 Ara 15:52: "ikisine de test edelim")
+- Anton bırakıldı (İ noktası gövdeye yapışıyor, Ş/Ç kuyrukları alt satıra biniyordu). Ayrıca sayfaya lang="tr" eklendi: önceki görsellerde büyük harfe çevirmede i → I (noktasız) oluyordu.
+- Gövde: Instrument Sans (Inter yerine).
+- **Saira Condensed 800:** k3 (yıl bitmeden liste), h22a, h22b, h23a, h24a, h24b, h25b, h27a, h28a
+- **Sofia Sans Extra Condensed 900:** k2 (geçen seçim), h23b, h25a, h26a, h26b, h27b, h28b
+- k1 (not kartı) başlık yazı tipi kullanmıyor; test dışı.
+- Karşılaştırma: aynı stil çiftleri (rakam h22a↔h26a, duyuru h22b/h24b↔h23b/h26b, kısa h24a/h28a↔h27b, soru h25b↔h28b). Ölçüt: hikaye tamamlanma/çıkış oranı, karuselde kaydetme+paylaşım. Tek haftalık örnek zayıf; 2 hafta sürdür.
