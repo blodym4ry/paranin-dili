@@ -37,7 +37,7 @@ f'''<div class="s"><div class="rule"></div>{META}
 <img src="{F}{D}/olive.png" style="position:absolute;right:-120px;bottom:0;height:900px;z-index:1">
 <div class="hd" style="position:absolute;left:76px;top:190px;font-size:138px;z-index:2">YIL<br>BİTMEDEN<br>{mk('4 PARA')}<br>{mk('İŞİ')}</div>
 <div style="position:absolute;left:76px;top:860px;width:440px;font-size:38px;line-height:1.4;color:#d6d3ca;z-index:2">31 Aralık'tan sonra hepsi daha pahalı ya da daha zor.</div>
-<div class="stamp" style="left:70px;top:1060px;z-index:3">31 ARALIK'A 10 GÜN</div>
+<div class="stamp" style="left:70px;top:1060px;z-index:3">31 ARALIK'A 4 GÜN</div>
 <div style="position:absolute;right:64px;top:150px;font-family:'Saira Condensed';font-weight:700;font-size:30px;letter-spacing:3px;color:{Y};z-index:3">KAYDIR →</div>
 {foot(1,N)}</div>''',
 item('1',"Harç ödeyeceğin işi Aralık'ta bitir","Pasaport, ehliyet gibi harçlar 1 Ocak'ta yeniden değerleme oranı kadar artıyor.","Ocak'ta <b>%27,83</b> daha fazla harç","Bugünkü tutarı ödersin","RESMÎ GAZETE",2),
