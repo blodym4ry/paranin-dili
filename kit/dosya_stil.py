@@ -34,7 +34,7 @@ def item(no,h,p,k,y,src,i):
     return f'<div class="s"><div class="rule"></div>{META}<div class="big">{no}</div><div class="src">KAYNAK: {src}</div><div class="it"><h2>{h}</h2><p>{p}</p><div class="duo"><div class="k"><small>KAÇIRIRSAN</small>{k}</div><div class="y"><small>ŞİMDİ YAPARSAN</small>{y}</div></div></div>{foot(i,N)}</div>'
 K=[
 f'''<div class="s"><div class="rule"></div>{META}
-<img src="{F}{D}/olive.png" style="position:absolute;right:-120px;bottom:0;height:900px;z-index:1">
+<div style="position:absolute;right:0;top:360px;width:640px;height:990px;z-index:1;background:url({F}{D}/t7.jpg) center 18%/cover;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 38%),linear-gradient(to bottom,transparent 0,#000 22%);-webkit-mask-composite:source-in;mask-composite:intersect;filter:saturate(.95) contrast(1.03)"></div>
 <div class="hd" style="position:absolute;left:76px;top:190px;font-size:138px;z-index:2">YIL<br>BİTMEDEN<br>{mk('4 PARA')}<br>{mk('İŞİ')}</div>
 <div style="position:absolute;left:76px;top:860px;width:440px;font-size:38px;line-height:1.4;color:#d6d3ca;z-index:2">31 Aralık'tan sonra hepsi daha pahalı ya da daha zor.</div>
 <div class="stamp" style="left:70px;top:1060px;z-index:3">31 ARALIK'A 4 GÜN</div>
@@ -45,7 +45,7 @@ item('2',"Telefon kaydını Ocak'a bırakma","Yurt dışından getirdiğin telef
 item('3',"Vadeli hesabının yenileme gününe bak","Mevduat vergisi (stopaj) oranlarının süresi 31 Aralık'ta doluyor. Vadesi yenilenen hesaba o günkü karar uygulanır.","Yeni oranı sonradan öğrenirsin","Bugün: 6 aya kadar <b>%17,5</b>, 1 yıla kadar <b>%15</b>","CB KARARI 11444",4),
 item('4',"Kart borcun büyüdüyse yapılandırmaya bak","Borç 48 aya kadar bölünebiliyor, aylık faiz en fazla %2,94. Başvurmazsan uygulanmıyor.","Kart faizi işlemeye devam eder","Son başvuru <b>17 Mart 2027</b>","BDDK 11619",5),
 f'''<div class="s"><div class="rule"></div>{META}
-<img src="{F}{D}/navy.png" style="position:absolute;left:50%;transform:translateX(-50%);bottom:0;height:640px;z-index:1;filter:saturate(.9)">
+<div style="position:absolute;left:0;right:0;bottom:190px;height:640px;z-index:1;background:url({F}{D}/t8.jpg) center 30%/62% auto no-repeat;-webkit-mask-image:radial-gradient(ellipse 42% 62% at 50% 58%,#000 60%,transparent 100%)"></div>
 <div style="position:absolute;inset:auto 0 0 0;height:420px;background:linear-gradient(transparent,#0e0f12 75%);z-index:2"></div>
 <div class="hd" style="position:absolute;left:76px;right:70px;top:150px;font-size:96px;z-index:3">Bu dosyayı kaydet.<br>{mk('Sıradakini')}<br>sen seç.</div>
 <div style="position:absolute;left:76px;right:70px;top:500px;font-size:38px;line-height:1.42;color:#d6d3ca;z-index:3">Her hafta bir para dosyası: seni ilgilendiren karar, rakamıyla. Bir sonraki dosyanın konusunu yorumlara yaz.</div>

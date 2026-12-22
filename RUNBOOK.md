@@ -16,6 +16,11 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 5. Doğrudan atılan video tutmazsa aynısı tekrar atılmaz; birkaç gün sonra yeni kanca + yeni kurguyla deneme olarak denenir.
 6. 25 Ara'da seçim denemelerinin sonucuna bakılır: denemeler izleniyorsa oran deneme lehine artırılır.
 
+## KARUSEL VE HİKAYEDE SADECE GERÇEK GÖRÜNEN FOTOĞRAF (Ata 22 Ara 00:47 ve 21:59, kesin)
+- Karusel ve hikayelerde navy/olive/hoodie kesikleri (kapak/*_cut.png, dosya/olive.png, navy.png) KULLANILMAZ; "yapay zekâya çok benziyor".
+- Kullanılacak: dijital ikiz kareleri kit/foto_gercek/t1.jpg (ikiz 1), t7.jpg (ikiz 7), t8.jpg (ikiz 8). İkiz 6 karesinde "manus" logosu var, kullanılmaz.
+- Fotoğraf arka planıyla birlikte, kenarları maskeyle yumuşatılarak konur (arka plan silme yok).
+
 ## KANCA–GÖVDE UYUMU (Ata 22 Ara 2026, kesin: "ekle bunu ki bir daha böyle bir şey yaşamayalım")
 Sebep: banka-iade T1/T2 denemelerinde kanca kredi dosya masrafını vaat etti, gövde 5–36 sn kredi kartı aidatını anlattı; kredi kısmı 36,5. saniyede geldi (ort. izlenme 11 sn). Rapor: refs/hata_raporu_kanca_govde_2026-12-22.md.
 1. Deneme/varyasyon kancası YALNIZ gövdenin ilk bloğunun konusundan yazılır. Kanca ilk 10 sn'de karşılığını bulmuyorsa gövde o maddeyle başlayacak şekilde yeniden kurgulanır ya da kanca atılır. Kanca seçiminde hookscore puanı bu kuralın önüne geçmez.
