@@ -319,3 +319,7 @@
 ## 22 Ara 2026 15:35 · Togg kanca varyasyonları B ve C
 - B: "En ucuz Togg'dan 600 bin lira daha ucuz bir model geliyor." C: "1,3 milyona sıfır Togg mu? Ama rakam kesin değil." Sadece açılış avatarı yeniden üretildi (2 TTS + 2 kısa avatar = 6 kredi, kalan 38).
 - tbuild.py VAR=B/C ile çalışıyor. bozuk_kare 0/0. Zamanlama Ata onayı bekliyor.
+
+## 22 Ara 2026 18:15 · Togg denemeleri zamanlandı (Ata: "Zamanla")
+- 28 Ara IG TRIAL_REEL, shareTrialAutomatically false, AI etiketi kapalı: A 12:00 (480650509, kapak k1 studyo), B 12:45 (480650662, kapak kB kart), C 13:30 (480650824, kapak kC terminal). Medya commit e6fdf798.
+- Aynı gün 14:45 (taslak), 17:45, 20:45 denemeleri var; çakışma yok. Kazanan 30 Ara ~13:00'te 48 sa verisiyle seçilir.
