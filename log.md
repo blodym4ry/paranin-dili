@@ -326,6 +326,6 @@
 
 ## 22 Ara 2026 21:15 · Devalüasyon videosu (A ana + B/C kanca) hazır
 - Referans %70: @ali.bayram_0 + @bitcosar dökümü (refs JSON). Bilge Yılmaz alıntısı ve 'dövize geçin' tavsiyesi kullanılmadı.
-- Kredi tasarrufu: ses 8 parça (8 kredi), avatar yalnız ekranda görünen ~21 sn (A) + iki kanca girişi. HeyGen kalan ~19.
+- Kredi tasarrufu: ses 8 parça (8 kredi), avatar yalnız ekranda görünen ~21 sn (A) + iki kanca girişi. HeyGen kalan 17.
 - Flow 3 sahne (döviz bürosu, cüzdan, elektronik mağazası), 72 Flow kredisi. Animasyon 6: tanım, hesap, faiz, borç, 2018, KKM. Müzik muzik_A2. bozuk_kare 0/0/0.
 - Önerilen yayın: 25 Ara 19:45 A ana (IG+FB/TT/YT), 20:30 B ve 21:15 C deneme. Ata onayı bekleniyor.
