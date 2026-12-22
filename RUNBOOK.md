@@ -405,3 +405,10 @@ Kaynak: @abdulkadrgenc'in 8 videosu (2 videonun tam metni + kareler, 3 videonun 
 - İçerik takip ettirmeli: seri adı ve numarası (ör. "Para Dosyası № 01"), son slaytta takip sebebi (her hafta yeni dosya) + yorum çağrısı (sıradaki konuyu sen seç). Uydurma vaat yok.
 - Türkçe: HTML'de lang="tr" zorunlu (büyük harfte İ). Başlık yazı tipi Saira Condensed / Sofia Sans Extra Condensed (test sürüyor), gövde Instrument Sans; kit/fonts/.
 - Vurgu kutusu koyu yazı içeriyorsa İ noktası da kutunun içinde kalmalı (kontrol et).
+
+## B-ROLL: GOOGLE FLOW (Ata, 22 Ara 2026)
+- Varsayılan b-roll Google Flow (Omni 1.2 Flash, 9:16, 8 sn, sahne başı 24 kredi). Ata'nın Ultra planında ~10.000 Flow kredisi var (her ay 4'ünde yenilenir); kredi kısıtı yok.
+- Sahne promptu senaryo satırına göre yazılır; ürün/marka gerekiyorsa gerçek fotoğraf referans olarak yüklenir.
+- Flow sahnelerinde köşede "Görseller temsilidir" notu. "Yapay zekâ" yazılmaz, platform AI etiketi açılmaz.
+- Gerçek kişi, gerçek kurum binası veya gerçek bir olayın kendisi Flow ile üretilmez (yanıltıcı olur). Bunlar için gerçek görüntü ya da animasyon.
+- İndirme: editörde indir → 720p "Orijinal boyut". Pexels yalnızca Flow'un gereksiz kaldığı genel planlarda.
