@@ -309,3 +309,9 @@
 - 22 Ara 14:16 — Ata 'zamanla': 2027 cep ana 26 Ara 19:45 IG REEL 480245340 + FB/TT/YT 480245369. 22 Ara–7 Oca takvim dökümü çıkarıldı: 15 TASLAK deneme var (yayınlanmaz).
 - 22 Ara 14:40 — Togg T6X (araba) konusu: referans indirildi/döküldü/silindi, gerçekler doğrulandı, taslak yazıldı. Rakibin görüntülerinin çoğu YZ üretimi tespit edildi. Ata onayı bekleniyor.
 - 22 Ara 14:57 — Togg: Flow (Ata Ultra, Omni 1.2 Flash, 24 Flow kredisi/sahne) ile 2 deneme sahnesi üretildi (sahil, şarj) prototip fotoğrafı referansıyla; /home/claude/pd_work/togg/flow. Downloads temizlendi.
+
+## 22 Ara 2026 15:40 · Togg T6X videosu bitti
+- 14 TTS satırı (14 kredi) + hoodie avatar (56 sn). Ses: public/audio/2026-12-togg-t6x/ana.wav (61e048ec).
+- B-roll: Flow (Omni 1.2 Flash, AA prototip fotoğrafı referans) 4 sahne: drone otoyol, İstanbul cadde, gece şarj, sahil gün batımı. Toplam 96 Flow kredisi. "Görseller temsilidir" notu flow sahnelerinde.
+- Animasyonlar: hedef fiyat, T10X vs T6X fark, Haziran 2027 takvim, açıklanmayanlar. Müzik muzik_A5. bozuk_kare: 1683 kare, 0 şüpheli.
+- Yayın yolu: niş dışı → önce deneme (2-3 kanca). Ata onayı bekleniyor; zamanlanmadı.
