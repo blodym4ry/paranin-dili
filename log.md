@@ -323,3 +323,9 @@
 ## 22 Ara 2026 18:15 · Togg denemeleri zamanlandı (Ata: "Zamanla")
 - 28 Ara IG TRIAL_REEL, shareTrialAutomatically false, AI etiketi kapalı: A 12:00 (480650509, kapak k1 studyo), B 12:45 (480650662, kapak kB kart), C 13:30 (480650824, kapak kC terminal). Medya commit e6fdf798.
 - Aynı gün 14:45 (taslak), 17:45, 20:45 denemeleri var; çakışma yok. Kazanan 30 Ara ~13:00'te 48 sa verisiyle seçilir.
+
+## 22 Ara 2026 21:15 · Devalüasyon videosu (A ana + B/C kanca) hazır
+- Referans %70: @ali.bayram_0 + @bitcosar dökümü (refs JSON). Bilge Yılmaz alıntısı ve 'dövize geçin' tavsiyesi kullanılmadı.
+- Kredi tasarrufu: ses 8 parça (8 kredi), avatar yalnız ekranda görünen ~21 sn (A) + iki kanca girişi. HeyGen kalan ~19.
+- Flow 3 sahne (döviz bürosu, cüzdan, elektronik mağazası), 72 Flow kredisi. Animasyon 6: tanım, hesap, faiz, borç, 2018, KKM. Müzik muzik_A2. bozuk_kare 0/0/0.
+- Önerilen yayın: 25 Ara 19:45 A ana (IG+FB/TT/YT), 20:30 B ve 21:15 C deneme. Ata onayı bekleniyor.
