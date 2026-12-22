@@ -88,3 +88,9 @@ Hepsi HeyGen kredisine bağlı (0, yenilenme 7 Oca).
 
 ## Bekleyen analiz (Ata söyleyince)
 - @aslandumaan: ANALİZ YAPILDI 20 Ara (refs/analiz_aslandumaan_2026-12-20.md).
+
+## Ata 22 Ara 03:43–03:47 gönderdiği 3 link (analiz edildi)
+- DhIQI7wtjpV @cemozuak "İngilizler neden ev satıyor?" 19 Ara · 800B izlenme, hesap medyanı ~73B → ~11x · 8.060 beğeni, 653 yorum, 6.551 paylaşım. Fikir: Muğla'da ucuza alan İngilizler TL reel değer kazanınca satıp sterlini götürüyor; Ruslar Antalya'ya geliyor. Bizim açı: "Türkiye yabancıya pahalılaştı" = reel kur (TCMB REK Ekim 2026'da Şubat 2020'den beri en yüksek; Kasım 107,34, yıllık +%7,5). TÜİK Kasım: yabancıya 2.000 konut (-%2,2), 11 ay 19.567 (-%3,5), ilk sırada Rusya 394.
+- Dgfx3ULOk3V @ali.bayram_0 (1.622 takipçi!) "Devalüasyon olacak, çöküşe hazır olun" 3 Ara · 598B, medyan ~16B → ~37x · 8.046 paylaşım. Bilge Yılmaz alıntısı doğrulanamadı + siyasi figür → alıntı KULLANILMAZ.
+- DeKliuBsPVV @bitcosar "Parası faizde olanlar dikkat! Devalüasyon gelirse ne olur?" 6 Eki · 2,3Mn, medyan ~88B → ~26x · 2.062 yorum, 29,1B paylaşım.
+- Plan: 2+3 tek video "Devalüasyon olursa faizdeki paraya, maaşa, borca ne olur?" (tahmin yok, mekanizma). 1 ayrı video "Yabancı neden ev satıyor: Türkiye pahalılaştı".
