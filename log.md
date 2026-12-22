@@ -308,3 +308,4 @@
 - 22 Ara 14:20 — 2027 cep videosu üretildi (navy, 68 sn, 6 animasyon, bozuk kare 0). public/2026-12-2027-cep.mp4 + kapak. Ata onayı bekleniyor, ZAMANLANMADI.
 - 22 Ara 14:16 — Ata 'zamanla': 2027 cep ana 26 Ara 19:45 IG REEL 480245340 + FB/TT/YT 480245369. 22 Ara–7 Oca takvim dökümü çıkarıldı: 15 TASLAK deneme var (yayınlanmaz).
 - 22 Ara 14:40 — Togg T6X (araba) konusu: referans indirildi/döküldü/silindi, gerçekler doğrulandı, taslak yazıldı. Rakibin görüntülerinin çoğu YZ üretimi tespit edildi. Ata onayı bekleniyor.
+- 22 Ara 14:57 — Togg: Flow (Ata Ultra, Omni 1.2 Flash, 24 Flow kredisi/sahne) ile 2 deneme sahnesi üretildi (sahil, şarj) prototip fotoğrafı referansıyla; /home/claude/pd_work/togg/flow. Downloads temizlendi.
