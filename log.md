@@ -315,3 +315,7 @@
 - B-roll: Flow (Omni 1.2 Flash, AA prototip fotoğrafı referans) 4 sahne: drone otoyol, İstanbul cadde, gece şarj, sahil gün batımı. Toplam 96 Flow kredisi. "Görseller temsilidir" notu flow sahnelerinde.
 - Animasyonlar: hedef fiyat, T10X vs T6X fark, Haziran 2027 takvim, açıklanmayanlar. Müzik muzik_A5. bozuk_kare: 1683 kare, 0 şüpheli.
 - Yayın yolu: niş dışı → önce deneme (2-3 kanca). Ata onayı bekleniyor; zamanlanmadı.
+
+## 22 Ara 2026 15:35 · Togg kanca varyasyonları B ve C
+- B: "En ucuz Togg'dan 600 bin lira daha ucuz bir model geliyor." C: "1,3 milyona sıfır Togg mu? Ama rakam kesin değil." Sadece açılış avatarı yeniden üretildi (2 TTS + 2 kısa avatar = 6 kredi, kalan 38).
+- tbuild.py VAR=B/C ile çalışıyor. bozuk_kare 0/0. Zamanlama Ata onayı bekliyor.
