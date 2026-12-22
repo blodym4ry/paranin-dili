@@ -329,3 +329,6 @@
 - Kredi tasarrufu: ses 8 parça (8 kredi), avatar yalnız ekranda görünen ~21 sn (A) + iki kanca girişi. HeyGen kalan 17.
 - Flow 3 sahne (döviz bürosu, cüzdan, elektronik mağazası), 72 Flow kredisi. Animasyon 6: tanım, hesap, faiz, borç, 2018, KKM. Müzik muzik_A2. bozuk_kare 0/0/0.
 - Önerilen yayın: 25 Ara 19:45 A ana (IG+FB/TT/YT), 20:30 B ve 21:15 C deneme. Ata onayı bekleniyor.
+
+## 22 Ara 2026 21:55 · Kanca–gövde uyumu kuralı RUNBOOK'a eklendi (Ata onayı)
+- tools/kanca_govde_qa.py eklendi. Test: BK_T2 FAIL (beklenen), Deval_B PASS, Togg_B PASS.

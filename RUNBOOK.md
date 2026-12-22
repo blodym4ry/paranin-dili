@@ -16,6 +16,14 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 5. Doğrudan atılan video tutmazsa aynısı tekrar atılmaz; birkaç gün sonra yeni kanca + yeni kurguyla deneme olarak denenir.
 6. 25 Ara'da seçim denemelerinin sonucuna bakılır: denemeler izleniyorsa oran deneme lehine artırılır.
 
+## KANCA–GÖVDE UYUMU (Ata 22 Ara 2026, kesin: "ekle bunu ki bir daha böyle bir şey yaşamayalım")
+Sebep: banka-iade T1/T2 denemelerinde kanca kredi dosya masrafını vaat etti, gövde 5–36 sn kredi kartı aidatını anlattı; kredi kısmı 36,5. saniyede geldi (ort. izlenme 11 sn). Rapor: refs/hata_raporu_kanca_govde_2026-12-22.md.
+1. Deneme/varyasyon kancası YALNIZ gövdenin ilk bloğunun konusundan yazılır. Kanca ilk 10 sn'de karşılığını bulmuyorsa gövde o maddeyle başlayacak şekilde yeniden kurgulanır ya da kanca atılır. Kanca seçiminde hookscore puanı bu kuralın önüne geçmez.
+2. Liste videolarında maddeler farklı ürün/kitleye dokunuyorsa (ör. kredi kartı + kredi) her biri AYRI video. Tek videoda tek fikir.
+3. Teslimden önce HER versiyon (ana + denemeler): `python3 tools/kanca_govde_qa.py <video> "<kancanın anahtar kelimeleri>"` — ilk 15 sn dökümünde (kanca cümlesi hariç) anahtar kelime yoksa FAIL, teslim edilmez.
+4. Caption kancaya göre değil, videonun tamamına göre yazılır; caption'ın ilk cümlesi videonun ilk 15 sn'sinde anlatılanla aynı konuda olmalı.
+5. Ata'ya teslimde her versiyonun kanca cümlesi + gövdenin ilk cümlesi yan yana yazılır.
+
 ## DENEME STRATEJİSİ v4 — AYNI AKŞAM TOPLU (Ata 8 Ara 12:22: "her gün bir tane deneme… bence yanlış strateji; dün Bitcoin'i paylaşırken neden yanında birkaç deneme paylaşmadık?") — çelişkide aşağıdaki eski deneme kurallarının ÖNÜNE geçer
 - **Ana video 19:45 + 4–5 deneme AYNI AKŞAM**, ~45 dk arayla (20:30, 21:15, 22:00, 22:45, 23:30). Eski "aynı videonun iki versiyonu aynı gün yok" ve "günde 1 deneme, günlere yay" kuralları KALDIRILDI. Sebep: konu gündemdeyken (ilk 24 sa) test edilmeli; 5 gün sonra çıkan deneme bayat konuyu ölçer, kancayı değil. Bitcoin 7 Ara denemeleri 8–14 Ara'ya yayıldığı için hiçbiri konu sıcakken çıkmadı.
 - **Her deneme ana videodan ve birbirinden en az İKİ eksende farklı:** açılış (ilk 3 sn görseli/kanca), ses yatağı (müzik), uzunluk (tam / cümle sınırından kısa), kurgu stili (FV / meme kesme+zoom / haber flaş). Farklı kapak zorunlu. Aynı dosya asla iki kez yüklenmez.
