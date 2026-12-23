@@ -5,14 +5,18 @@ LEAD={'B':0.2765,'C':0.2184}
 dd={'A':0.0,'B':0.5966,'C':0.0810}[VAR]
 S={'AVA':f'{D}/av/avA.mp4','AVH':f'{D}/av/av{VAR}.mp4'}
 for a in ('tanim','hesap','faiz','borc','y2018','kkm'): S[a]=f'{D}/an/an_{a}.mp4'
-for a in ('doviz','cuzdan','telefon'): S[a]=f'{D}/flow/{a}.mp4'
-FLOW={'doviz','cuzdan','telefon'}
+MAP={'B':{'doviz':'telefon','cuzdan':'doviz','telefon':'cuzdan'},'C':{'doviz':'cuzdan','cuzdan':'telefon','telefon':'doviz'}}.get(VAR,{})
+for a in ('doviz','cuzdan','telefon'): S[a]=f'{D}/flow/{MAP.get(a,a)}.mp4'
+if VAR!='A' and os.path.exists(f'{D}/flow/open_{VAR}.mp4'): S['open']=f'{D}/flow/open_{VAR}.mp4'
+FLOW={'doviz','cuzdan','telefon','open'}
 DUR0=67.94
 SEG0=[(0,7.82,'AVH',0),(7.82,10.0,'doviz',0.3),(10.0,12.22,'cuzdan',0.5),(12.22,16.30,'tanim',0),(16.30,20.36,'AVA',8.22),
       (20.36,31.58,'hesap',0),(31.58,37.40,'faiz',0),(37.40,44.85,'borc',0),(44.85,48.36,'telefon',0.5),(48.36,54.0,'y2018',0),
       (54.0,60.20,'kkm',0),(60.20,DUR0,'AVA',12.68)]
 sh=lambda x: x if x==0 else x+dd
 SEG=[(0,b+dd,k,s) if i==0 else (a+dd,b+dd,k,s) for i,(a,b,k,s) in enumerate(SEG0)]
+if 'open' in S:
+    SEG=[(0,4.2+dd,'open',0),(4.2+dd,7.82+dd,'AVH',4.2+dd)]+SEG[1:]
 DUR=DUR0+dd
 os.makedirs(f'{D}/seg',exist_ok=True); lst=[]
 for i,(a,b,k,src) in enumerate(SEG):
@@ -64,7 +68,7 @@ sw=lambda s:[sh(s),'p_whoosh_kisa',0.22]
 cues={"muzik":0.14,"sus":[[sh(59.9),sh(60.2)]],"sfx":[[0.0,"p_boom",0.3],sw(7.82),sw(10.0),sw(12.22),[sh(14.8),"p_boom",0.26],sw(16.30),sw(20.36),[sh(22.3),"p_tik",0.2],[sh(24.1),"p_tik",0.2],[sh(26.4),"p_boom",0.26],[sh(30.8),"p_tik",0.2],
       sw(31.58),[sh(34.2),"p_boom",0.24],sw(37.40),[sh(41.3),"p_tik",0.2],[sh(44.1),"p_boom",0.24],sw(44.85),sw(48.36),[sh(52.2),"p_boom",0.26],sw(54.0),[sh(59.5),"p_boom",0.28],sw(60.20)]}
 json.dump(cues,open(f'{V}/cues{VAR}.json','w'),ensure_ascii=False)
-subprocess.run(['python3',f'{K}/tools/ses_tasarim.py',f'{D}/tts/ana_{VAR}.wav',f'{K}/kit/muzik/muzik_A2.m4a',f'{V}/cues{VAR}.json',f'{D}/mix{VAR}.wav'],check=True,stdout=subprocess.DEVNULL)
+subprocess.run(['python3',f'{K}/tools/ses_tasarim.py',f'{D}/tts/ana_{VAR}.wav',f'{K}/kit/muzik/'+{'A':'muzik_A2','B':'muzik_A3','C':'muzik_A5'}[VAR]+'.m4a',f'{V}/cues{VAR}.json',f'{D}/mix{VAR}.wav'],check=True,stdout=subprocess.DEVNULL)
 OUT=f'{D}/Deval_{VAR}.mp4'
 subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f'{D}/broll{VAR}.mp4','-i',f'{D}/mix{VAR}.wav','-vf',f'ass={D}/subs{VAR}.ass:fontsdir=/usr/share/fonts/truetype/google-fonts','-af','loudnorm=I=-14:TP=-1.5:LRA=11','-c:v','libx264','-crf','20','-maxrate','6M','-bufsize','12M','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart','-shortest',OUT],check=True)
 print(' | '.join(e.split(',,')[-1] for e in ev if ',Cap,' in e and 'Görseller' not in e))
