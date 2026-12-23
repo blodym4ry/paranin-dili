@@ -21,6 +21,7 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 - Kazanan "herkesle paylaş" ile profile alınır (eşik: 48 sa izlenme ≥ deneme medyanının 2 katı). FB/TT/YT gönderileri eskisi gibi ayrı zamanlanır.
 - Yapay zekâ/teknoloji konuları devam (Ata durdurmayı onaylamadı).
 - Varyasyon sayısı sınırı YOK (Ata: "aynı videoyu 20 kere deneme atanlar var"); 0 izlenme sorunu çözülene kadar varyasyonlar arası ≥24 sa ve günde en fazla 5 deneme. Bkz. refs/izlenme_dususu_raporu_2026-12-23.md.
+- VARYASYON TARİFİ (Ata'nın gösterdiği referans, 23 Ara): her varyasyonda kanca + açılış görüntüsü + b-roll sırası/klipleri + müzik değişir; gövde metni ve ses aynı kalabilir. Amaç algoritmanın yeni video görmesi. Togg B2/C2 bu tarifle ilk deney (28/29/30 Ara 12:45). tbuild.py: VAR=B/C → open_{VAR}.mp4 açılışı, MAP ile b-roll değişimi, farklı müzik.
 
 ## KARUSEL VE HİKAYEDE SADECE GERÇEK GÖRÜNEN FOTOĞRAF (Ata 22 Ara 00:47 ve 21:59, kesin)
 - Karusel ve hikayelerde navy/olive/hoodie kesikleri (kapak/*_cut.png, dosya/olive.png, navy.png) KULLANILMAZ; "yapay zekâya çok benziyor".

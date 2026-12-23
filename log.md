@@ -336,3 +336,7 @@
 ## 23 Ara 2026 22:40 · Ata: her video önce deneme
 - 4 direkt profil REEL'i TRIAL_REEL'e çevrildi: 24 Ara 20:45 Nvidia (483034960), 26 Ara 19:45 2027 (483035001), 27 Ara 19:45 kredi faizi (483034984), 30 Ara 20:45 emekli (483035018; caption '5 Ocak' → '4 Ocak' düzeltildi). FB/TT/YT ayrı gönderiler değişmedi.
 - Madde 1 (varyasyon sınırı) ve 3 (AI durdurma) onaylanmadı.
+
+## 23 Ara 2026 23:00 · Varyasyon deneyi (Ata onayı)
+- Togg A 28 Ara 12:45 (483039753), B2 29 Ara 12:45 (483068343), C2 30 Ara 12:45 (483068385). B2/C2: yeni Flow açılış sahnesi (far yakın plan / stüdyo yan profil), b-roll sırası değişti, müzik A3/A2. kanca_govde_qa PASS, bozuk_kare 0.
+- Referans DhRil5ChzpZ dökümü refs/'e kaydedildi.

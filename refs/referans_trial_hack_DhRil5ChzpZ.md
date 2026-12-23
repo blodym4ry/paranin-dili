@@ -1,0 +1,3 @@
+# Referans: DhRil5ChzpZ (Ata 23 Ara 22:44) — "100k follower trial reel" tüyosu
+Döküm özeti: 9 ayda 100 bin takipçi. 1) Bir "hesap fragmanı" (account trailer) deneme videosu senaryosu yaz, kırmızı yerleri kendine göre doldur. 2) Aynı videonun olabildiğince çok varyasyonunu yap: CapCut'ta b-roll kliplerini ve müziği değiştir (çok değil, birkaçını). Amaç algoritmaya tamamen yeni video gibi göstermek. 3) Kendi deneyimi: her 1.000 izlenmede ~10 takipçi; günde 10 deneme → günde ~100 takipçi, ~15 dk emek.
+Bizim için çıkarım: varyasyonlarda sadece kanca cümlesi değil b-roll ve müzik de değişmeli (0 izlenme alan varyasyonlarımızda görüntü/müzik birebir aynıydı). Ayrıca "Paranın Dili hesap fragmanı" deneme videosu fikri.
