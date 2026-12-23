@@ -340,3 +340,7 @@
 ## 23 Ara 2026 23:00 · Varyasyon deneyi (Ata onayı)
 - Togg A 28 Ara 12:45 (483039753), B2 29 Ara 12:45 (483068343), C2 30 Ara 12:45 (483068385). B2/C2: yeni Flow açılış sahnesi (far yakın plan / stüdyo yan profil), b-roll sırası değişti, müzik A3/A2. kanca_govde_qa PASS, bozuk_kare 0.
 - Referans DhRil5ChzpZ dökümü refs/'e kaydedildi.
+
+## 23 Ara 2026 23:45 · Devalüasyon denemeleri zamanlandı (Ata: 'dediğin gibi yap')
+- IG TRIAL_REEL: A 25 Ara 12:45 (483137409), B2 26 Ara 12:45 (483137452), C2 27 Ara 12:45 (483137511). B2/C2: yeni Flow açılışları (LED kur tabelası / eriyen kavanoz), b-roll değişimi, müzik A3/A5. kanca_govde_qa PASS ×3, bozuk_kare 0.
+- FB/TT/YT gönderisi (25 Ara 19:45) açık onay olmadığı için oluşturulmadı; Ata'ya soruldu.
