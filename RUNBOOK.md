@@ -16,6 +16,12 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 5. Doğrudan atılan video tutmazsa aynısı tekrar atılmaz; birkaç gün sonra yeni kanca + yeni kurguyla deneme olarak denenir.
 6. 25 Ara'da seçim denemelerinin sonucuna bakılır: denemeler izleniyorsa oran deneme lehine artırılır.
 
+## YAYIN YOLU: HER VİDEO ÖNCE DENEME (Ata 23 Ara 2026 22:36, kesin; 20 Ara "güncel finans direkt profile" kuralının yerine geçer)
+- Instagram'da her video önce TRIAL_REEL (shareTrialAutomatically false). Profile direkt REEL yok.
+- Kazanan "herkesle paylaş" ile profile alınır (eşik: 48 sa izlenme ≥ deneme medyanının 2 katı). FB/TT/YT gönderileri eskisi gibi ayrı zamanlanır.
+- Yapay zekâ/teknoloji konuları devam (Ata durdurmayı onaylamadı).
+- Varyasyon sayısı sınırı YOK (Ata: "aynı videoyu 20 kere deneme atanlar var"); 0 izlenme sorunu çözülene kadar varyasyonlar arası ≥24 sa ve günde en fazla 5 deneme. Bkz. refs/izlenme_dususu_raporu_2026-12-23.md.
+
 ## KARUSEL VE HİKAYEDE SADECE GERÇEK GÖRÜNEN FOTOĞRAF (Ata 22 Ara 00:47 ve 21:59, kesin)
 - Karusel ve hikayelerde navy/olive/hoodie kesikleri (kapak/*_cut.png, dosya/olive.png, navy.png) KULLANILMAZ; "yapay zekâya çok benziyor".
 - Kullanılacak: dijital ikiz kareleri kit/foto_gercek/t1.jpg (ikiz 1), t7.jpg (ikiz 7), t8.jpg (ikiz 8). İkiz 6 karesinde "manus" logosu var, kullanılmaz.

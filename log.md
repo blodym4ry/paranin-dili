@@ -332,3 +332,7 @@
 
 ## 22 Ara 2026 21:55 · Kanca–gövde uyumu kuralı RUNBOOK'a eklendi (Ata onayı)
 - tools/kanca_govde_qa.py eklendi. Test: BK_T2 FAIL (beklenen), Deval_B PASS, Togg_B PASS.
+
+## 23 Ara 2026 22:40 · Ata: her video önce deneme
+- 4 direkt profil REEL'i TRIAL_REEL'e çevrildi: 24 Ara 20:45 Nvidia (483034960), 26 Ara 19:45 2027 (483035001), 27 Ara 19:45 kredi faizi (483034984), 30 Ara 20:45 emekli (483035018; caption '5 Ocak' → '4 Ocak' düzeltildi). FB/TT/YT ayrı gönderiler değişmedi.
+- Madde 1 (varyasyon sınırı) ve 3 (AI durdurma) onaylanmadı.
