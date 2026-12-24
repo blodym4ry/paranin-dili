@@ -37,7 +37,7 @@ def build(inp, out, seed):
     cw, ch = int(w * (1 - P['crop'])) // 2 * 2, int(h * (1 - P['crop'])) // 2 * 2
     x = int((w - cw) * P['cx']); y = int((h - ch) * P['cy'])
     # nokta: güvenli bölge dışına taşmayan, altyazı/arayüzle çakışmayan küçük köşe
-    pos = {'tl': ('70', '250'), 'tr': ('w-tw-260', '250'), 'br': ('w-tw-260', 'h-th-520')}[P['corner']]
+    pos = {'tl': ('70', '340'), 'tr': ('w-tw-260', '250'), 'br': ('w-tw-260', 'h-th-520')}[P['corner']]
     vf = (f"crop={cw}:{ch}:{x}:{y},scale={w}:{h}:flags=lanczos,"
           f"eq=contrast={P['contrast']}:saturation={P['saturation']}:brightness={P['brightness']}:gamma={P['gamma']},"
           f"colortemperature=temperature={P['temp']}:mix=0.6,"
