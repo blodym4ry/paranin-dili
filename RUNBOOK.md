@@ -432,3 +432,12 @@ Kaynak: @abdulkadrgenc'in 8 videosu (2 videonun tam metni + kareler, 3 videonun 
 - Flow sahnelerinde köşede "Görseller temsilidir" notu. "Yapay zekâ" yazılmaz, platform AI etiketi açılmaz.
 - Gerçek kişi, gerçek kurum binası veya gerçek bir olayın kendisi Flow ile üretilmez (yanıltıcı olur). Bunlar için gerçek görüntü ya da animasyon.
 - İndirme: editörde indir → 720p "Orijinal boyut". Pexels yalnızca Flow'un gereksiz kaldığı genel planlarda.
+
+## 30 GÜN BÜYÜME PLANI (Ata 24 Ara 23:44–23:57; başlangıç 7 Oca 2027, HeyGen yenilenince)
+Hedef: 30 günde +10.000 takipçi. Teşhis: refs/buyume_plani_30gun_2026-12-24.md.
+- DÖRT KİTLE (Ata: "araba, YZ, finans, teknoloji izleyen adam da beni takip etsin"): her kitleye kendi dilinden AYRI video. Formül her kitlede aynı: izleyicinin kaybı/riski/fırsatı + somut rakam. Konu havuzu: plan/ocak_dort_kitle.md. Kitleleri finansa zorlama.
+- SERİ + KAPANIŞ: Bankanın sana söylemediği #N · Galericinin söylemediği #N · Telefonunun senden sakladığı #N · Yapay zekâ cebine dokunuyor #N. Son cümle: "Takip et, yarın #N+1."
+- DENEME VARYANTI: kanca + açılış + b-roll + müzik değişir (eski tarif) VE en sonda `python3 tools/fark_katmani.py girdi.mp4 cikti.mp4 --seed <varyant no>` (küçük nokta + kontrast/sıcaklık/doygunluk + %1–2,5 kırpma; referans eceemaltayy DhG77yPBoWy). Ölçüm: katman tek başına pHash farkı ~3/64, yeni açılış+b-roll ~24/64 → katman EK, tek başına çözüm değil. Aynı seed iki varyantta kullanılmaz.
+- YORUM→DM: Her videoda tek anahtar kelime ("RASYO yaz…"). Her video için dm/icerik/<konu>.json → `python3 dm/pdf_uret.py` ile PDF, dm/kurallar.json'a kural. Sunucu: dm/sunucu.py (Meta uygulaması kurulana kadar pasif). KVKK onayı olmadan lead toplanmaz.
+- PROFİL: plan/profil_onerisi.md (bio + sabit 3 reel) — Ata kendisi uygular.
+- Collab ve ücretli reklam plandan çıkarıldı (Ata). Ata kendi çekimi şimdilik ertelendi.
