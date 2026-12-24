@@ -1,0 +1,8 @@
+{"baslik":"Altın/gümüş rasyosu: senaryo tablosu","alt":"1 ons altınla kaç ons gümüş alınıyor ve bu rakam ne anlatıyor (24 Aralık 2026 kapanışı)",
+"bloklar":[
+ {"baslik":"Bugün","maddeler":["Altın 3.660 $, gümüş 42,62 $ → rasyo 85,9","2000'den beri günlerin %89'unda rasyo bundan düşüktü (medyan 68,6)","80/50 kuralı 16 Kasım'da yeniden tetiklendi (rasyo 82,4); sonra gümüş %9 daha düştü"]},
+ {"baslik":"Altın 3.660 $'da sabit kalırsa gümüş kaç olur","tablo":[["Rasyo","Gümüş ($/ons)","Not"],["75","48,8",""],["68,6","53,4","2000 sonrası medyan"],["90","40,7",""],["100","36,6",""],["105","34,9","2024 zirvesi"]]},
+ {"baslik":"Tarih ne gösteriyor (2000–2025)","maddeler":["Rasyo 85 üstündeyken günlerin %72'sinde gümüş sonraki 12 ayda altından iyi getiri verdi","Ama 2019'da 85'i geçen rasyo 2020'de ~126'ya çıktı; gümüş önce %24 daha düştü"]},
+ {"baslik":"Almadan önce","maddeler":["Kuyumcuya alış ve satış fiyatını ayrı sor","Makas = (satış − alış) / satış; fiziki gümüşte %10'a çıkabilir","Rasyo avantajı makasla eriyebilir"]}],
+"not":"Bu belge bilgilendirme amaçlıdır, yatırım tavsiyesi değildir. Geçmiş getiriler geleceği garanti etmez. Fiyatlar vadeli kontrat kapanışıdır, spot fiyattan biraz farklı olabilir.",
+"kaynak":"Yahoo Finance GC=F / SI=F günlük kapanış; FXStreet; Silver Institute (Kasım 2026)"}
