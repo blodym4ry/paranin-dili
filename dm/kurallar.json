@@ -1,8 +1,9 @@
 {
-  "varsayilan_herkese_acik_yanit": "DM'ine gönderdim 📩",
+  "herkese_acik": "DM'ine gönderdim 📩",
+  "dosya_base": "https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/dm/pdf",
   "kurallar": [
     {"anahtar": ["RASYO"], "video": "2027-01-rasyo-gumus",
-     "dm": "Selam! Altın/gümüş rasyosu senaryo tablosu ekte. Rakamlar videonun çekildiği günün kapanışıyla; yatırım tavsiyesi değildir.",
-     "dosya": "dm/pdf/rasyo_gumus.pdf"}
+     "dm": "Selam! Altın/gümüş rasyosu senaryo tablosu aşağıdaki linkte. Rakamlar videonun çekildiği günün kapanışıyla; yatırım tavsiyesi değildir.",
+     "dosya": "rasyo_gumus.pdf"}
   ]
 }
