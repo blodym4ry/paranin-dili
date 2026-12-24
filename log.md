@@ -347,3 +347,5 @@
 - 23 Ara 23:43: Ata onayıyla FB REEL/TikTok/YouTube Short 25 Ara 19:45 zamanlandı (483138429), AI etiketleri kapalı.
 
 - 2026-12-24 12:39: Stopaj hikâyesi yazı yüzü kapattığı için yeniden yapıldı (foto yukarı, sade metin, "Kısa Kısa Para" etiketi kaldırıldı). Metricool IG STORY 483925435, 12:45. 27/28 Ara kisa hikâyeleri de aynı düzene çevrilecek.
+
+- 2026-12-25 02:30: Ata DM botunu Mac Mini'de kendi sistemimiz olarak istedi. Webhook yerine 90 sn yoklama (tünel gerekmez), bağımlılıksız bot.py + launchd kur.sh; sahte API testi geçti. Paket Windows Downloads\dmbot.zip. Bekleyen: Meta uygulaması + token, Mac Mini'ye kopyalama.
