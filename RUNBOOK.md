@@ -450,3 +450,15 @@ Veri (107 reel): geçme oranı <%45 → medyan 5.680 izlenme, 16'nın 6'sı >20 
 4. `python3 tools/kanca_puan.py "kanca"` → 70 altı yayına çıkmaz (filtre; 9 bilinen örnekte 7 doğru — son karar veri).
 5. Kredi harcamadan düzeltme: gövdeden rakamlı cümleyi başa al (kanca–gövde kuralına uygun), ekrana büyük rakam kartı.
 6. 24 saat sonra her denemenin IGRE30'una bak: >%55 ise o gövdeden yeni varyant yok; <%45 ise yeni tarifle 2 varyant daha.
+
+## 7 OCAK SONRASI: HER VİDEO İZLENMELİ (Ata 26 Ara 02:19 — "analizi kuvvetli yapalım, her videomuz izlenmeli")
+YAYIN ÖNCESİ — KAPI (atlanamaz): `python3 tools/yayin_kapisi.py video.mp4 --kanca "…" --konu "…" --kw "…" --tarih YYYY-AA-GG [--seed N]`
+ kanca puanı ≥70 · kanca–gövde PASS · 25–60 sn · aynı konu 7 günde yok · günde ≤5 deneme · yeni fark katmanı seed'i. KALAN zamanlanmaz.
+ Her konu için en az 3 kanca yazılır, puanlanır, en iyisi A, ikincisi B varyantının kancası olur (aynı gövde, farklı açılış).
+YAYIN SONRASI — ANALİZ:
+ 24. saat: Metricool IGRE02,06,23,11,24,26,30 → `python3 tools/deneme_karar.py veri.json` → ÖLÇEKLE / BEKLE / DURDUR.
+  ÖLÇEKLE (≥10 bin veya geçme <%45): yeni tarifle 2 varyant + profile paylaşım adayı (Ata onayıyla).
+  DURDUR (geçme >%55): o gövdeden varyant yok; neden (kanca türü, konu, açılış görüntüsü) log.md'ye.
+ 72. saat: BEKLE'ler tekrar.
+ Haftalık (Pazartesi): kanca_veri.tsv ile kanca puanı kurallarını yeniden ayarla; hangi kanca türü/kitle/konu kazandı → o hafta konu havuzunu buna göre değiştir. Rapor Ata'ya.
+ Hedef çizgi: deneme medyanı ≥5.000 izlenme, geçme medyanı <%48. Bir hafta tutmazsa formatı değiştir, aynı şeyi daha çok basma.
