@@ -441,3 +441,12 @@ Hedef: 30 günde +10.000 takipçi. Teşhis: refs/buyume_plani_30gun_2026-12-24.m
 - YORUM→DM: Her videoda tek anahtar kelime ("RASYO yaz…"). Her video için dm/icerik/<konu>.json → `python3 dm/pdf_uret.py` ile PDF, dm/kurallar.json'a kural. Sunucu: dm/sunucu.py (Meta uygulaması kurulana kadar pasif). KVKK onayı olmadan lead toplanmaz.
 - PROFİL: plan/profil_onerisi.md (bio + sabit 3 reel) — Ata kendisi uygular.
 - Collab ve ücretli reklam plandan çıkarıldı (Ata). Ata kendi çekimi şimdilik ertelendi.
+
+## İLK 3 SANİYE KURALI (Ata 25 Ara: "ilk 5 saniye tüm gücümüzle izleyiciyi tutmalıyız")
+Veri (107 reel): geçme oranı <%45 → medyan 5.680 izlenme, 16'nın 6'sı >20 bin; >%58 → 32 reelde hiç 20 bin yok. İlk 10 videonun geçme medyanı %41, izleme 22,7 sn; genel %54,7, 12,6 sn. HEDEF: geçme <%45.
+1. İlk cümle: ilk 8 kelimede somut rakam + izleyicinin kendi parası/kaybı/hakkı ("bırakıyor olabilirsin", "eridi", "fazla ödüyorsun"). İstisna: şok olay (kilitli PC'den mail atan YZ) — rakamsız da olur ama olay ilk 2 sn'de görünmeli.
+2. Yasak açılış: "Yapay zekâ …" soyut, "Önce…/Eğer…/Neden…", rakamsız soru, tavsiye cümlesi, reklam.
+3. Kare 1: rakam ekranda büyük + hareket; logo/giriş yok; 1,5 sn'de ilk kesme.
+4. `python3 tools/kanca_puan.py "kanca"` → 70 altı yayına çıkmaz (filtre; 9 bilinen örnekte 7 doğru — son karar veri).
+5. Kredi harcamadan düzeltme: gövdeden rakamlı cümleyi başa al (kanca–gövde kuralına uygun), ekrana büyük rakam kartı.
+6. 24 saat sonra her denemenin IGRE30'una bak: >%55 ise o gövdeden yeni varyant yok; <%45 ise yeni tarifle 2 varyant daha.
