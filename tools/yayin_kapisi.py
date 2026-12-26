@@ -27,9 +27,9 @@ def main():
     if os.path.exists(zf): gun = sum(1 for l in open(zf, encoding='utf-8') if l.startswith(x.tarih) and '\tTRIAL' in l)
     sonuc.append(('Günde ≤5 deneme', gun < 5, f'o gün zaten {gun}'))
     # 9) Boşlukları kes (referans createcontent.club #11): 0,45 sn üstü sessizlik sayısı
-    sd = subprocess.run(['ffmpeg','-hide_banner','-i',x.ses or x.video,'-af','silencedetect=noise=-35dB:d=0.45','-f','null','-'],capture_output=True,text=True).stderr
+    sd = subprocess.run(['ffmpeg','-hide_banner','-i',x.ses or x.video,'-af','silencedetect=noise=-35dB:d=1.0','-f','null','-'],capture_output=True,text=True).stderr
     bos = [float(m) for m in re.findall(r'silence_duration: ([\d.]+)', sd)]
-    sonuc.append(('Ölü boşluk ≤2 (0,45 sn+)', len(bos) <= 2, f'{len(bos)} boşluk' + (f', en uzun {max(bos):.2f} sn' if bos else '')))
+    sonuc.append(('1 sn üstü ölü boşluk yok', len(bos) == 0, f'{len(bos)} boşluk' + (f', en uzun {max(bos):.2f} sn' if bos else '')))
     if x.seed is not None:
         sf = os.path.join(R, 'plan/seed.tsv'); used = open(sf).read().split() if os.path.exists(sf) else []
         sonuc.append(('Fark katmanı seed yeni', str(x.seed) not in used, f'seed {x.seed}'))
