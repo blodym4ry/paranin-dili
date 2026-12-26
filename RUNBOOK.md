@@ -472,5 +472,5 @@ EKLENENLER:
 - (8) YORUMA ÇAĞRI: son cümle DM anahtar kelimesi ("RASYO yaz, tabloyu DM'den atayım") — DM botu ile birleşik.
 - (9) TON: avatar sesinde expressivenessBoost 0.5→0.7 dene (A/B); düz okuma hissi yok.
 - (10, 12) KANITLANMIŞ KONU + KANCA: konu ya bizim ≥20 bin videomuzun türünden ya rakip hesapta 3x üstü patlamış formatından; kanca kanca_puan ≥70.
-- (11) BOŞLUKLARI KES: kapıda otomatik (--ses ile müziksiz konuşma sesi verilir) — 0,45 sn üstü sessizlik en fazla 2.
+- (11) BOŞLUKLARI KES: TTS sesi birleştirilince `python3 tools/bosluk_kisalt.py ana.wav ana_kisa.wav` (HeyGen'e bu gider; altın sesinde 60,4→51,6 sn, en uzun boşluk 0,33 sn, transkript birebir aynı). kapıda otomatik (--ses ile müziksiz konuşma sesi verilir) — 0,45 sn üstü sessizlik en fazla 2.
 - (14) BASİT DİL: cümle ≤14 kelime, terim varsa hemen günlük karşılığı.
