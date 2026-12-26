@@ -13,7 +13,7 @@ def sure(p):
     return float(json.loads(o)['format']['duration'])
 def main():
     a = argparse.ArgumentParser(); a.add_argument('video'); a.add_argument('--kanca', required=True); a.add_argument('--konu', required=True)
-    a.add_argument('--kw', required=True); a.add_argument('--tarih', required=True); a.add_argument('--seed', type=int)
+    a.add_argument('--kw', required=True); a.add_argument('--tarih', required=True); a.add_argument('--seed', type=int); a.add_argument('--ses', help='müziksiz konuşma sesi (wav); boşluk kontrolü bunda yapılır')
     x = a.parse_args(); sonuc = []
     p, n = puan(x.kanca); sonuc.append(('Kanca puanı ≥70', p >= 70, f'{p} {"; ".join(n)}'))
     q = subprocess.run([sys.executable, os.path.join(R, 'tools/kanca_govde_qa.py'), x.video, x.kw], capture_output=True, text=True)
@@ -27,7 +27,7 @@ def main():
     if os.path.exists(zf): gun = sum(1 for l in open(zf, encoding='utf-8') if l.startswith(x.tarih) and '\tTRIAL' in l)
     sonuc.append(('Günde ≤5 deneme', gun < 5, f'o gün zaten {gun}'))
     # 9) Boşlukları kes (referans createcontent.club #11): 0,45 sn üstü sessizlik sayısı
-    sd = subprocess.run(['ffmpeg','-hide_banner','-i',x.video,'-af','silencedetect=noise=-35dB:d=0.45','-f','null','-'],capture_output=True,text=True).stderr
+    sd = subprocess.run(['ffmpeg','-hide_banner','-i',x.ses or x.video,'-af','silencedetect=noise=-35dB:d=0.45','-f','null','-'],capture_output=True,text=True).stderr
     bos = [float(m) for m in re.findall(r'silence_duration: ([\d.]+)', sd)]
     sonuc.append(('Ölü boşluk ≤2 (0,45 sn+)', len(bos) <= 2, f'{len(bos)} boşluk' + (f', en uzun {max(bos):.2f} sn' if bos else '')))
     if x.seed is not None:
