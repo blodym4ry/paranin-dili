@@ -479,3 +479,13 @@ EKLENENLER:
 Kanca cümlesinden hemen sonra (≤5 sn) tek bir alt kanca: SOSYAL KANIT / FOMO-KAYIP / HEYECAN / YENİLİK / GÜVENCE'den biri.
 Senaryo onayında Ata'ya "Kanca + Alt kanca (tür)" ayrı satırda gösterilir. Kapıda: `--altkanca "…"` boş olamaz, ≤20 kelime.
 Alt kanca cevabı VERMEZ (cevap 5. sn'de kancanın rakamıdır, çözüm gövdede). Sosyal kanıtta sadece gerçek/kaynaklı rakam.
+
+## KİŞİSEL MARKA (Ata 26 Ara — Create Content Club, "How to build a personal brand (full course)"; döküm pd_work/yt/ccc.txt)
+- ARAŞTIRMA TAHMİNLE YAPILMAZ: Konu = dikkatin zaten olduğu yer. Her hafta 4 kitlenin rakip hesaplarını izlenmeye göre sırala (ig-viral, kendi ortalamasının 3 katı üstü olanlar). Ata'nın kendi Keşfet'i 4 kitleye göre eğitilir (beğen/kaydet/"ilgileniyorum", her kitleden en iyi 5 hesabı takip).
+- YAPIYI KOPYALA, KONUYU VE ÇAĞRIYI DEĞİŞTİR: patlamış videonun yapısı (kanca, alt kanca, akış, ritim) korunur; içerik bizim, çağrı bizim hedefimize göre (takip ya da DM anahtar kelimesi). Mevcut %70/%30 kuralıyla aynı.
+- ÇAĞRI HEDEFE GÖRE: büyüme videosunda "takip et, yarın #N+1"; dosya/lead videosunda "X yaz, DM'den atayım". Herkes videoyu sonuna kadar izler, ilgilenen yorum yapar → Instagram videoyu daha çok kişiye açar.
+- KAZANANI YENİDEN KULLAN: ≥20 bin izlenen eski videolarımız en sağlam konu kaynağı. 30 günden eskiyse geliştirilmiş hâliyle (yeni kanca, yeni açılış, güncel rakam) yeniden çıkar. Sıra: emekli promosyon, altın erime, kilitli PC'den mail atan YZ, sigorta iadesi, dosya masrafı, WhatsApp.
+- BASİTLEŞTİR: uzman dili yok; bankacılık/hukuk terimi geçerse hemen günlük karşılığı.
+- PROFİL: plan/profil_onerisi.md (v2) — yüz fotoğrafı, aranabilir isim, 3 satır bio, sabitlenen tanıtım/kanıt/çağrı, kanıt ve itiraz hikâyeleri.
+- HİKÂYELER: her gün; itirazları önceden cevapla ("yatırım tavsiyesi mi?", "kaynak?"), yeni reele yönlendir.
+- İÇERİK TAKVİMİ: fikir → senaryo → üretim → kurgu → zamanlandı → yayında aşamalarıyla tek tablo (queue.md + Metricool).
