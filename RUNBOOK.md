@@ -474,3 +474,8 @@ EKLENENLER:
 - (10, 12) KANITLANMIŞ KONU + KANCA: konu ya bizim ≥20 bin videomuzun türünden ya rakip hesapta 3x üstü patlamış formatından; kanca kanca_puan ≥70.
 - (11) BOŞLUKLARI KES: doğal tempo KORUNUR (Ata 26 Ara: 0,3 sn'ye sıkıştırma aceleci ve anlaşılmaz duruldu, iptal). Sadece 1 sn üstü ölü boşluklar ~0,8 sn'ye iner: `python3 tools/bosluk_kisalt.py ana.wav ana_kisa.wav`. Kapı: 1 sn üstü boşluk 0 olmalı.
 - (14) BASİT DİL: cümle ≤14 kelime, terim varsa hemen günlük karşılığı.
+
+## ALT KANCA ZORUNLU (Ata 26 Ara — kaynak refs/alt_kanca_listesi.md)
+Kanca cümlesinden hemen sonra (≤5 sn) tek bir alt kanca: SOSYAL KANIT / FOMO-KAYIP / HEYECAN / YENİLİK / GÜVENCE'den biri.
+Senaryo onayında Ata'ya "Kanca + Alt kanca (tür)" ayrı satırda gösterilir. Kapıda: `--altkanca "…"` boş olamaz, ≤20 kelime.
+Alt kanca cevabı VERMEZ (cevap 5. sn'de kancanın rakamıdır, çözüm gövdede). Sosyal kanıtta sadece gerçek/kaynaklı rakam.

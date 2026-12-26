@@ -13,11 +13,12 @@ def sure(p):
     return float(json.loads(o)['format']['duration'])
 def main():
     a = argparse.ArgumentParser(); a.add_argument('video'); a.add_argument('--kanca', required=True); a.add_argument('--konu', required=True)
-    a.add_argument('--kw', required=True); a.add_argument('--tarih', required=True); a.add_argument('--seed', type=int); a.add_argument('--ses', help='müziksiz konuşma sesi (wav); boşluk kontrolü bunda yapılır')
+    a.add_argument('--kw', required=True); a.add_argument('--tarih', required=True); a.add_argument('--seed', type=int); a.add_argument('--altkanca', default=''); a.add_argument('--ses', help='müziksiz konuşma sesi (wav); boşluk kontrolü bunda yapılır')
     x = a.parse_args(); sonuc = []
     p, n = puan(x.kanca); sonuc.append(('Kanca puanı ≥70', p >= 70, f'{p} {"; ".join(n)}'))
     q = subprocess.run([sys.executable, os.path.join(R, 'tools/kanca_govde_qa.py'), x.video, x.kw], capture_output=True, text=True)
     sonuc.append(('Kanca–gövde QA', q.returncode == 0, q.stdout.strip().splitlines()[-1] if q.stdout.strip() else q.stderr[-200:]))
+    ak = x.altkanca.split(); sonuc.append(('Alt kanca var, ≤20 kelime', 0 < len(ak) <= 20, f'{len(ak)} kelime'))
     s = sure(x.video); sonuc.append(('Süre 25–60 sn', 25 <= s <= 60, f'{s:.1f} sn'))
     t = datetime.date.fromisoformat(x.tarih); log = open(os.path.join(R, 'log.md'), encoding='utf-8').read().lower()
     tekrar = [d for d in re.findall(r'(2\d{3}-\d\d-\d\d)[^\n]*' + re.escape(x.konu.lower()), log)
