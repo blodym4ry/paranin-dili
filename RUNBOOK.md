@@ -462,3 +462,15 @@ YAYIN SONRASI — ANALİZ:
  72. saat: BEKLE'ler tekrar.
  Haftalık (Pazartesi): kanca_veri.tsv ile kanca puanı kurallarını yeniden ayarla; hangi kanca türü/kitle/konu kazandı → o hafta konu havuzunu buna göre değiştir. Rapor Ata'ya.
  Hedef çizgi: deneme medyanı ≥5.000 izlenme, geçme medyanı <%48. Bir hafta tutmazsa formatı değiştir, aynı şeyi daha çok basma.
+
+## VİRAL KONTROL LİSTESİ (referans: createcontent.club Dg4-L0fTRWn, "1B+ izlenmenin arkasındaki liste") — 7 Ocak sonrası her senaryo/kurgu
+Bizde HAZIR: yazılı kanca kartı (1) · altyazı (5) · ışık/ses/kamera = avatar (6,7,16) · 60 sn altı (13) · görsel/b-roll (15).
+EKLENENLER:
+- (2) CEVAP 5 SANİYEDE: kancanın vaat ettiği rakam/sonuç ilk 5 sn içinde söylenir; detay sonra. "Sonunda söyleyeceğim" yok.
+- (3) NUMARALI YAPI: uygun konularda "3 şey / 5 madde" listesi; boş satırlar baştan ekranda görünür, her madde söylendikçe dolar (açık döngü — izleyici listenin bitişini bekler). Haftada en az 2 videoda kullan.
+- (4) KANIT İLE YENİDEN KANCA: 8–12. sn'de ekrana kanıt (Resmî Gazete/kurum sayfası ekran görüntüsü, hesap tablosu, grafik) + "bakın, resmi rakam bu".
+- (8) YORUMA ÇAĞRI: son cümle DM anahtar kelimesi ("RASYO yaz, tabloyu DM'den atayım") — DM botu ile birleşik.
+- (9) TON: avatar sesinde expressivenessBoost 0.5→0.7 dene (A/B); düz okuma hissi yok.
+- (10, 12) KANITLANMIŞ KONU + KANCA: konu ya bizim ≥20 bin videomuzun türünden ya rakip hesapta 3x üstü patlamış formatından; kanca kanca_puan ≥70.
+- (11) BOŞLUKLARI KES: kapıda otomatik — 0,45 sn üstü sessizlik en fazla 2.
+- (14) BASİT DİL: cümle ≤14 kelime, terim varsa hemen günlük karşılığı.
