@@ -489,3 +489,12 @@ Alt kanca cevabı VERMEZ (cevap 5. sn'de kancanın rakamıdır, çözüm gövded
 - PROFİL: plan/profil_onerisi.md (v2) — yüz fotoğrafı, aranabilir isim, 3 satır bio, sabitlenen tanıtım/kanıt/çağrı, kanıt ve itiraz hikâyeleri.
 - HİKÂYELER: her gün; itirazları önceden cevapla ("yatırım tavsiyesi mi?", "kaynak?"), yeni reele yönlendir.
 - İÇERİK TAKVİMİ: fikir → senaryo → üretim → kurgu → zamanlandı → yayında aşamalarıyla tek tablo (queue.md + Metricool).
+
+## WINDDBIZ EKLERİ (Ata 27 Ara — refs/winddbiz_rehberler_2026-12-27.md)
+- FORMAT: haftada en az 2 video avatar+b-roll dışı formattan (sıralama, A vs B, efsane çürütme, işaret listesi, hatalar, önce/sonra). Bir format 3 videodan önce yargılanmaz.
+- KANCA 3 ADIM: bağlam → eğilim (izleyicinin inandığı) → ters köşe. Ters köşe videoda kanıtlanmalı.
+- AKIŞ: ortadan başla, tek açık soru, cümle bağları "ama / o yüzden", 15 sn'de ilk zirve, sonda cevap ve bitir. Ekranda her 2 sn bir değişiklik.
+- FİKİR EŞİĞİ: rakip videosu kendi ortalamasının ≥5 katıysa fikir çalışıyor; 1–2 hafta içinde bizim versiyon.
+- PLATFORM KARNESİ: FB/TT/YT her biri kendi ortalamasıyla; birinde ≥2 kat, diğerinde kötü → kötü olanda yeni kapak/açıklama/saatle ikinci hayat.
+- KALİBRASYON: Ata'dan 3 eski videonun Instagram saniye tutma grafiği (1 patlayan, 2 sönen) → zayıf satır alışkanlığı.
+- ÖN PUAN: Higgsfield virality_predictor sadece Ata onayıyla (kredi).
