@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-16",
- "kural": "patlamis: izlenme>=2x medyan; takipcisini asmis: izlenme>=1.5x takipci; pencere 7 gun",
+ "guncelleme": "2026-12-27",
+ "kural": "patlamis: izlenme>=500.000 VE (>=2x medyan veya >=1.5x takipci); pencere 14 gun; tarama 2 gunde bir; sadece Instagram (Ata 27 Ara)",
  "elenen": [
   "vergi_gundemi",
   "ekonomist_dergisi",
@@ -16,360 +16,621 @@
  "hesaplar": [
   {
    "kategori": "finans",
+   "hesap": "caglasekerc",
+   "takipci": 557000,
+   "medyan": 598000
+  },
+  {
+   "kategori": "finans",
    "hesap": "abdulkadrgenc",
-   "takipci": 1200000,
-   "medyan": 1300000,
-   "nis_dogrulandi": true
+   "takipci": 1000000,
+   "medyan": 1500000
   },
   {
    "kategori": "finans",
    "hesap": "eemrebayirrr",
-   "takipci": 362000,
-   "medyan": 296000,
-   "nis_dogrulandi": true
+   "takipci": 370000,
+   "medyan": 286000
   },
   {
    "kategori": "finans",
    "hesap": "finansrotasi",
-   "takipci": 112000,
-   "medyan": 162000,
-   "nis_dogrulandi": true
+   "takipci": 115000,
+   "medyan": 173000
   },
   {
    "kategori": "finans",
    "hesap": "bitcosar",
-   "takipci": 76700,
-   "medyan": 89000,
-   "nis_dogrulandi": true
+   "takipci": 77000,
+   "medyan": 123000
   },
   {
    "kategori": "finans",
    "hesap": "ibrahimcosarofficial",
-   "takipci": 15800,
-   "medyan": 142000,
-   "nis_dogrulandi": false
-  },
-  {
-   "kategori": "finans",
-   "hesap": "oguzhan.guzelkaralar",
-   "takipci": 209000,
-   "medyan": 516000,
-   "nis_dogrulandi": true
+   "takipci": 16000,
+   "medyan": 123000
   },
   {
    "kategori": "finans",
    "hesap": "berenkayali",
    "takipci": 443000,
-   "medyan": 178000,
-   "nis_dogrulandi": true
+   "medyan": 378000
   },
   {
    "kategori": "finans",
    "hesap": "islammemis",
-   "takipci": 908000,
-   "medyan": 208000,
-   "nis_dogrulandi": false
-  },
-  {
-   "kategori": "finans",
-   "hesap": "emrahlafci",
-   "takipci": 83200,
-   "medyan": 12600,
-   "nis_dogrulandi": false
+   "takipci": 906000,
+   "medyan": 245000
   },
   {
    "kategori": "finans",
    "hesap": "uzmanfinance",
-   "takipci": 102000,
-   "medyan": 54200,
-   "nis_dogrulandi": false
+   "takipci": 104000,
+   "medyan": 45400
   },
   {
    "kategori": "finans",
    "hesap": "finanskafasi",
    "takipci": 362000,
-   "medyan": 144000,
-   "nis_dogrulandi": false
+   "medyan": 125000
   },
   {
    "kategori": "finans",
    "hesap": "temettuhocam",
-   "takipci": 338000,
-   "medyan": 236000,
-   "nis_dogrulandi": false
+   "takipci": 350000,
+   "medyan": 374000
   },
   {
    "kategori": "finans",
    "hesap": "berkeyeoglu.67",
-   "takipci": 147000,
-   "medyan": 111000,
-   "nis_dogrulandi": false
-  },
-  {
-   "kategori": "finans",
-   "hesap": "caglasekerc",
-   "takipci": 518000,
-   "medyan": 328000,
-   "nis_dogrulandi": false
+   "takipci": 150000,
+   "medyan": 75300
   },
   {
    "kategori": "finans",
    "hesap": "altingumusanaliz",
    "takipci": 224000,
-   "medyan": 75500,
-   "nis_dogrulandi": false
+   "medyan": 105000
   },
   {
    "kategori": "finans",
    "hesap": "akademiklink",
    "takipci": 1000000,
-   "medyan": 751000,
-   "nis_dogrulandi": false
+   "medyan": 455000
   },
   {
    "kategori": "finans",
    "hesap": "finansdelisi",
-   "takipci": 601000,
-   "medyan": 282000,
-   "nis_dogrulandi": false
+   "takipci": 600000,
+   "medyan": 361000
   },
   {
    "kategori": "finans",
    "hesap": "ilkayzaman",
    "takipci": 373000,
-   "medyan": 163000,
-   "nis_dogrulandi": false
+   "medyan": 148000
   },
   {
    "kategori": "finans",
    "hesap": "emreakyuuz",
-   "takipci": 1600000,
-   "medyan": 594000,
-   "nis_dogrulandi": false
+   "takipci": 2000000,
+   "medyan": 409000
   },
   {
    "kategori": "finans",
    "hesap": "tunakaya_yk",
    "takipci": 430000,
-   "medyan": 329000,
-   "nis_dogrulandi": false
+   "medyan": 316000
   },
   {
    "kategori": "finans",
    "hesap": "cemozuak",
-   "takipci": 284000,
-   "medyan": 61100,
-   "nis_dogrulandi": false
+   "takipci": 287000,
+   "medyan": 35900
   },
   {
    "kategori": "finans",
    "hesap": "hakkiniogren",
-   "takipci": 910000,
-   "medyan": 280000,
-   "nis_dogrulandi": false
+   "takipci": 911000,
+   "medyan": 268000
   },
   {
    "kategori": "finans",
    "hesap": "merve.demirel___",
    "takipci": 121000,
-   "medyan": 38600,
-   "nis_dogrulandi": false
+   "medyan": 49200
   },
   {
    "kategori": "finans",
    "hesap": "okuyanmehmet",
-   "takipci": 1100000,
-   "medyan": 305000,
-   "nis_dogrulandi": false
+   "takipci": 1000000,
+   "medyan": 260000
   },
   {
    "kategori": "finans",
    "hesap": "furkanxtopal",
-   "takipci": 103000,
-   "medyan": 48700,
-   "nis_dogrulandi": false
-  },
-  {
-   "kategori": "kripto",
-   "hesap": "coinmuhendisi",
-   "takipci": 126000,
-   "medyan": 26800,
-   "nis_dogrulandi": false
+   "takipci": 107000,
+   "medyan": 196000
   },
   {
    "kategori": "kripto",
    "hesap": "coinkolik",
    "takipci": 130000,
-   "medyan": 26900,
-   "nis_dogrulandi": false
-  },
-  {
-   "kategori": "kripto",
-   "hesap": "jrkripto",
-   "takipci": 130000,
-   "medyan": 16300,
-   "nis_dogrulandi": false
-  },
-  {
-   "kategori": "yz-tek",
-   "hesap": "mikes.ai",
-   "takipci": 251000,
-   "medyan": 38000,
-   "nis_dogrulandi": true
+   "medyan": 44600
   },
   {
    "kategori": "yz-tek",
    "hesap": "yunusaydintech",
-   "takipci": 236000,
-   "medyan": 181000,
-   "nis_dogrulandi": false
+   "takipci": 238000,
+   "medyan": 110000
   },
   {
    "kategori": "yz-tek",
    "hesap": "burakcakir.ai",
-   "takipci": 239000,
-   "medyan": 38000,
-   "nis_dogrulandi": false
+   "takipci": 240000,
+   "medyan": 106000
   },
   {
    "kategori": "yz-tek",
    "hesap": "guneysametgenc",
-   "takipci": 201000,
-   "medyan": 106000,
-   "nis_dogrulandi": false
+   "takipci": 202000,
+   "medyan": 278000
   },
   {
    "kategori": "yz-tek",
    "hesap": "omerfarukguley",
    "takipci": 389000,
-   "medyan": 388000,
-   "nis_dogrulandi": false
+   "medyan": 328000
   },
   {
    "kategori": "yz-tek",
    "hesap": "alppunlu",
-   "takipci": 169000,
-   "medyan": 363000,
-   "nis_dogrulandi": false
+   "takipci": 170000,
+   "medyan": 365000
   },
   {
    "kategori": "yz-tek",
    "hesap": "mertbayantemur",
-   "takipci": 1600000,
-   "medyan": 510000,
-   "nis_dogrulandi": false
+   "takipci": 2000000,
+   "medyan": 295000
   },
   {
    "kategori": "yz-tek",
    "hesap": "merdankocaoglu",
-   "takipci": 252000,
-   "medyan": 125000,
-   "nis_dogrulandi": false
+   "takipci": 253000,
+   "medyan": 70100
   },
   {
    "kategori": "yz-tek",
    "hesap": "ekinkollama",
-   "takipci": 1100000,
-   "medyan": 419000,
-   "nis_dogrulandi": false
+   "takipci": 1000000,
+   "medyan": 279000
   },
   {
    "kategori": "yz-tek",
    "hesap": "uretenmuhendis",
    "takipci": 420000,
-   "medyan": 116000,
-   "nis_dogrulandi": false
+   "medyan": 77600
   },
   {
    "kategori": "yz-tek",
    "hesap": "devamettikce",
-   "takipci": 124000,
-   "medyan": 138000,
-   "nis_dogrulandi": false
+   "takipci": 125000,
+   "medyan": 97400
   },
   {
    "kategori": "yz-tek",
    "hesap": "mehmetmangasoglu",
-   "takipci": 253000,
-   "medyan": 250000,
-   "nis_dogrulandi": false
+   "takipci": 256000,
+   "medyan": 308000
   },
   {
    "kategori": "yz-tek",
    "hesap": "kaanalasar",
    "takipci": 298000,
-   "medyan": 155000,
-   "nis_dogrulandi": false
+   "medyan": 119000
   },
   {
    "kategori": "yz-tek",
    "hesap": "basitceanlatimlar",
-   "takipci": 35800,
-   "medyan": 102000,
-   "nis_dogrulandi": false
+   "takipci": 37000,
+   "medyan": 67300
   },
   {
    "kategori": "yz-tek",
    "hesap": "desezen.ai",
-   "takipci": 88300,
-   "medyan": 188000,
-   "nis_dogrulandi": false
+   "takipci": 108000,
+   "medyan": 338000
   },
   {
    "kategori": "yz-tek",
    "hesap": "toprakhakalmaz",
-   "takipci": 112000,
-   "medyan": 318000,
-   "nis_dogrulandi": false
+   "takipci": 111000,
+   "medyan": 144000
   },
   {
    "kategori": "yz-tek",
    "hesap": "ibrahimtheunal",
-   "takipci": 162000,
-   "medyan": 129000,
-   "nis_dogrulandi": false
+   "takipci": 165000,
+   "medyan": 145000
   },
   {
    "kategori": "yz-tek",
    "hesap": "furkanlaraca",
    "takipci": 347000,
-   "medyan": 186000,
-   "nis_dogrulandi": false
+   "medyan": 146000
   },
   {
    "kategori": "yz-tek",
    "hesap": "hakansezginel",
-   "takipci": 674000,
-   "medyan": 193000,
-   "nis_dogrulandi": false
-  },
-  {
-   "kategori": "yz-tek",
-   "hesap": "esadcom",
-   "takipci": 153000,
-   "medyan": 23100,
-   "nis_dogrulandi": false
+   "takipci": 673000,
+   "medyan": 108000
   },
   {
    "kategori": "yz-tek",
    "hesap": "webtekno",
-   "takipci": 1600000,
-   "medyan": 119000,
-   "nis_dogrulandi": false
+   "takipci": 2000000,
+   "medyan": 109000
   },
   {
    "kategori": "yz-tek",
    "hesap": "donanimarsivi",
    "takipci": 340000,
-   "medyan": 248000,
-   "nis_dogrulandi": false
+   "medyan": 249000
   },
   {
    "kategori": "yz-tek",
    "hesap": "barisozcan",
-   "takipci": 1300000,
-   "medyan": 610000,
-   "nis_dogrulandi": false
+   "takipci": 1000000,
+   "medyan": 791000
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "tolga.log",
+   "takipci": 6,
+   "medyan": 49000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "pilot_garage",
+   "takipci": 1000000,
+   "medyan": 856000
+  },
+  {
+   "kategori": "finans",
+   "hesap": "pazarnabzi",
+   "takipci": 61000,
+   "medyan": 60900
+  },
+  {
+   "kategori": "yz",
+   "hesap": "muhammed_ogulcan",
+   "takipci": 40000,
+   "medyan": 37000
+  },
+  {
+   "kategori": "yz",
+   "hesap": "gokaymedia",
+   "takipci": 251000,
+   "medyan": 401000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "60_saniyede_araba",
+   "takipci": 44000,
+   "medyan": 86700
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "teknohitt",
+   "takipci": 450000,
+   "medyan": 128000
+  },
+  {
+   "kategori": "finans",
+   "hesap": "teknikmedya01",
+   "takipci": 62000,
+   "medyan": 86400
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "stellixtr",
+   "takipci": 1,
+   "medyan": 394000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "stcarservicetr",
+   "takipci": 19000,
+   "medyan": 62400
+  },
+  {
+   "kategori": "yz",
+   "hesap": "software.logs",
+   "takipci": 12000,
+   "medyan": 32100
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "semihustamm.izmer",
+   "takipci": 9,
+   "medyan": 56600
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "primecaregarage",
+   "takipci": 282000,
+   "medyan": 274000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "otoanalist",
+   "takipci": 49000,
+   "medyan": 77400
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "omurmorova",
+   "takipci": 118000,
+   "medyan": 211000
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "oguzhan_akkin",
+   "takipci": 50000,
+   "medyan": 33800
+  },
+  {
+   "kategori": "finans",
+   "hesap": "muratbekmezciofficial",
+   "takipci": 163000,
+   "medyan": 291000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "kredidoktoru",
+   "takipci": 571000,
+   "medyan": 443000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "kiyasiya_oto",
+   "takipci": 16000,
+   "medyan": 89400
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "kasakarnesi",
+   "takipci": 19000,
+   "medyan": 83400
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "galericiortak",
+   "takipci": 172000,
+   "medyan": 801000
+  },
+  {
+   "kategori": "finans",
+   "hesap": "finansadasi",
+   "takipci": 206000,
+   "medyan": 168000
+  },
+  {
+   "kategori": "yz",
+   "hesap": "enesozcanileyapayzeka",
+   "takipci": 260000,
+   "medyan": 68400
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "eko.teknikanaliz",
+   "takipci": 228000,
+   "medyan": 52000
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "daytrading",
+   "takipci": 2000000,
+   "medyan": 88300
+  },
+  {
+   "kategori": "yz",
+   "hesap": "beyazitosman",
+   "takipci": 22000,
+   "medyan": 63900
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "bekirrkucuk",
+   "takipci": 115000,
+   "medyan": 55800
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "basaritemeli",
+   "takipci": 2000000,
+   "medyan": 129000
+  },
+  {
+   "kategori": "finans",
+   "hesap": "baran.alverr",
+   "takipci": 19000,
+   "medyan": 127000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "arac_almadanonce",
+   "takipci": 28000,
+   "medyan": 18800
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "arabadanismanitr",
+   "takipci": 17000,
+   "medyan": 37500
+  },
+  {
+   "kategori": "finans",
+   "hesap": "zahid.durmus",
+   "takipci": 3,
+   "medyan": 201000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "yunusgarage",
+   "takipci": 13000,
+   "medyan": 138000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "with.mehmed",
+   "takipci": 2,
+   "medyan": 36700
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "vwtamas",
+   "takipci": 15000,
+   "medyan": 71100
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "ustasizgaraj",
+   "takipci": 101000,
+   "medyan": 58500
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "ugurgokceresmi",
+   "takipci": 81000,
+   "medyan": 175000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "ugursengulx",
+   "takipci": 290000,
+   "medyan": 1600000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "tulazmotors",
+   "takipci": 106000,
+   "medyan": 494000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "trtuning_official",
+   "takipci": 9,
+   "medyan": 46800
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "topulyurt",
+   "takipci": 12000,
+   "medyan": 91200
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "technoemre",
+   "takipci": 177000,
+   "medyan": 74200
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "taylanozgurdil",
+   "takipci": 116000,
+   "medyan": 239000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "tark.kaptan",
+   "takipci": 155000,
+   "medyan": 187000
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "salihyolusever",
+   "takipci": 250000,
+   "medyan": 194000
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "rn.donanim",
+   "takipci": 186000,
+   "medyan": 673000
+  },
+  {
+   "kategori": "finans",
+   "hesap": "piyasamuhendisi_",
+   "takipci": 16000,
+   "medyan": 19500
+  },
+  {
+   "kategori": "yz",
+   "hesap": "ozlem.ai",
+   "takipci": 10000,
+   "medyan": 8294
+  },
+  {
+   "kategori": "yz",
+   "hesap": "ozansihay",
+   "takipci": 541000,
+   "medyan": 1800000
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "kurusukurusuna",
+   "takipci": 19000,
+   "medyan": 96900
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "kriptofluencer",
+   "takipci": 16000,
+   "medyan": 34000
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "kubracetin.co",
+   "takipci": 44000,
+   "medyan": 65700
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "kubragkdemir",
+   "takipci": 70000,
+   "medyan": 254000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "ozturkmotors34",
+   "takipci": 27000,
+   "medyan": 150000
+  },
+  {
+   "kategori": "kripto",
+   "hesap": "chainwithari",
+   "takipci": 2,
+   "medyan": 30800
+  },
+  {
+   "kategori": "teknoloji",
+   "hesap": "emirkhan.qurbanov",
+   "takipci": 136000,
+   "medyan": 72900
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "izmirotoekspertiz",
+   "takipci": 102000,
+   "medyan": 45000
+  },
+  {
+   "kategori": "otomobil",
+   "hesap": "unalturann",
+   "takipci": 3000000,
+   "medyan": 2000000
   }
  ]
 }
