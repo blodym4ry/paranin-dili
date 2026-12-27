@@ -1,18 +1,18 @@
 # Karusel + hikaye planı · 28 Ara 2026 – 7 Oca 2027 (Ata onayı bekliyor, ZAMANLANMADI)
-Stil: Para Dosyası (kit/dosya_stil.py). Üretici: kit/dosya_ocak.py. IG POST karusel 12:00, hikaye a 12:30 / b 20:30 (4 Oca: a 09:30, b 12:30).
+Stil: her dosya ayrı stil (S1 krem liste, S2 kur paneli, S3 gazete, S4 grafik, S5 fiş, S6 ilan vs gerçek). Üretici: kit/karusel_stiller.py. Yüz fotoğrafı YOK (Ata HeyGen görsellerini seçene kadar). IG POST karusel 12:00, hikaye a 12:30 / b 20:30 (4 Oca: a 09:30, b 12:30).
 
 | Gün | 12:00 karusel | Hikaye a | Hikaye b |
 |---|---|---|---|
-| 28 Ara Paz | № 01 Yıl bitmeden 4 para işi (d1, 6) | h1228a promo №01 | h1228b asgari ücret 36.521 |
-| 29 Ara Pzt | № 02 Kur %20 artsa (d2, 8) | h1229a promo №02 | h1229b soru: birikim hangi kutuda |
+| 28 Ara Paz | № 01 Yıl bitmeden 4 para işi (d1, 8) | h1228a promo №01 | h1228b asgari ücret 36.521 |
+| 29 Ara Pzt | № 02 Kur %20 artsa (d2, 9) | h1229a promo №02 | h1229b soru: birikim hangi kutuda |
 | 30 Ara Sal | — | h1230a mevduat güvencesi 1,6 Mn | h1230b yıl bitmeden son 2 gün |
-| 31 Ara Çar | № 03 Ocak'ta 6 rakam (d3, 8) ⚠ 30 Ara MTV/harç CB kararını kontrol et | h1231a promo №03 | h1231b 4 Ocak TÜİK |
+| 31 Ara Çar | № 03 Ocak'ta 6 rakam (d3, 9) ⚠ 30 Ara MTV/harç CB kararını kontrol et | h1231a promo №03 | h1231b 4 Ocak TÜİK |
 | 1 Oca Per | — | h0101a 36.521 TL bugün başladı | h0101b soru: 2027 hedefin |
-| 2 Oca Cum | № 04 Altın/gümüş rasyosu (d4, 7) ⚠ fiyatları yayın günü güncelle | h0102a promo №04 | h0102b soru: altın mı gümüş mü |
+| 2 Oca Cum | № 04 Altın/gümüş rasyosu (d4, 8) ⚠ fiyatları yayın günü güncelle | h0102a promo №04 | h0102b soru: altın mı gümüş mü |
 | 3 Oca Cmt | — | h0103a rasyo ne demek | h0103b %72 |
-| 4 Oca Paz | № 05 Mevduat vergisi (d5, 6) ⚠ 2027 stopaj kararını doğrula | h0104a 09:30 TÜİK 10:00 | h0104b 12:30 promo №05 |
+| 4 Oca Paz | № 05 Mevduat vergisi (d5, 7) ⚠ 2027 stopaj kararını doğrula | h0104a 09:30 TÜİK 10:00 | h0104b 12:30 promo №05 |
 | 5 Oca Pzt | — | h0105a soru: vade kaç gün | h0105b %17,5 ⚠ stopaj doğrula |
-| 6 Oca Sal | № 06 Kredi faizi %61 (d6, 6) | h0106a promo №06 | h0106b 17 puan |
+| 6 Oca Sal | № 06 Kredi faizi %61 (d6, 7) | h0106a promo №06 | h0106b 17 puan |
 | 7 Oca Çar | — | h0107a soru: nerede oturuyorsun | h0107b kredi teklifi nasıl okunur |
 
 ## Açıklamalar (isAiGenerated=false)

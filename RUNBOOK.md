@@ -498,3 +498,9 @@ Alt kanca cevabı VERMEZ (cevap 5. sn'de kancanın rakamıdır, çözüm gövded
 - PLATFORM KARNESİ: FB/TT/YT her biri kendi ortalamasıyla; birinde ≥2 kat, diğerinde kötü → kötü olanda yeni kapak/açıklama/saatle ikinci hayat.
 - KALİBRASYON: Ata'dan 3 eski videonun Instagram saniye tutma grafiği (1 patlayan, 2 sönen) → zayıf satır alışkanlığı.
 - ÖN PUAN: Higgsfield virality_predictor sadece Ata onayıyla (kredi).
+
+## KARUSEL STİL KURALI (Ata, 27 Ara 18:51)
+- Ata'nın kendi fotoğrafları (t1/t7/t8 vb. kare yakalamaları) KULLANILMAZ. Yüz yalnızca Ata'nın adını verdiği HeyGen görselleriyle; isim yoksa yüzsüz tasarım.
+- Her karusel farklı stil: krem liste (Playfair+mavi), kur paneli (koyu+mono+çubuk), gazete (DM Serif+kırmızı), veri grafiği (gerçek veri SVG), fiş/makbuz (mono), ilan vs gerçek (Anton+sarı blok). Üretici kit/karusel_stiller.py.
+- Yapı (ig-carousel/carousel-builder): kapak ≤6–8 kelime, 2. slayt "neden önemli" (ikinci kapak), her slaytta tek fikir + görsel öğe, sondan bir önceki slayt ÖZET (ekran görüntüsü slaytı), son slayt tek çağrı.
+- Hikâyeler o günün karusel stilinde.
