@@ -504,3 +504,12 @@ Alt kanca cevabı VERMEZ (cevap 5. sn'de kancanın rakamıdır, çözüm gövded
 - Her karusel farklı stil: krem liste (Playfair+mavi), kur paneli (koyu+mono+çubuk), gazete (DM Serif+kırmızı), veri grafiği (gerçek veri SVG), fiş/makbuz (mono), ilan vs gerçek (Anton+sarı blok). Üretici kit/karusel_stiller.py.
 - Yapı (ig-carousel/carousel-builder): kapak ≤6–8 kelime, 2. slayt "neden önemli" (ikinci kapak), her slaytta tek fikir + görsel öğe, sondan bir önceki slayt ÖZET (ekran görüntüsü slaytı), son slayt tek çağrı.
 - Hikâyeler o günün karusel stilinde.
+
+## PREMIUM MARKA SİSTEMİ (Ata onayı, 27 Ara 20:10) — karusel ve hikâyede TEK sistem
+- Renk: siyah #0d0d0d, kırık beyaz #f3efe7, tek altın #c8a96a. Neon/çok renk YOK.
+- Yazı: başlık DM Serif Display (vurgu kelime altın italik), gövde Inter Tight, etiket IBM Plex Mono.
+- Slayt başına başlık ≤ 8 kelime, alt satır ≤ 14 kelime. Tonla yazı yok; tek dev rakam slaytları serbest.
+- Her slaytta aynı çerçeve: üstte PARANIN DİLİ · № XX, altta @atamertuysaler + sayfa noktaları + altın ok.
+- Kapak: başlık üstte siyah alanda; fotoğraf altta, yüzün ÜSTÜNE HİÇBİR ŞEY gelmez. Büyük altın "Kaydır →" düğmesi. Yakın çekimlerde kit/foto_onayli/kare kullanılır.
+- Çeşitlilik düzen ile sağlanır (tek cümle / dev rakam / karşılaştırma / tablo / grafik), renk ve fontla değil.
+- Üretici: kit/karusel_premium.py. Eski stiller (karusel_stiller.py, karusel_talha_stili.py) kullanılmaz.
