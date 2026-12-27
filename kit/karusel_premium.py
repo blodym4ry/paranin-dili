@@ -31,13 +31,11 @@ def foot(i, n): return ('<div class="foot"><span>@atamertuysaler</span><div styl
                         + (f'<span style="font:400 40px Inter Tight;color:{AU}">→</span>' if i < n else '') + '</div></div>')
 def slide(th, no, i, n, inner): return f'<div class="s {th}">{brand(no)}{inner}{foot(i, n)}</div>'
 
-KARE = {'balikci_yaka', 'hoodie_oda', 'yakin_notr', 'yakin_gulumseyen'}
 def cover(no, n, foto, pos, title, fs=112):
-    ph = (f'<div class="a" style="left:100px;width:880px;top:470px;height:880px;background:url({FO}kare/{foto}.jpg) center/cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)"></div>'
-          if foto in KARE else f'<div class="a" style="left:0;right:0;top:470px;bottom:0;background:url({FO}{foto}.jpg) {pos}/cover"></div>')
+    ph = (f'<div class="a" style="left:200px;width:680px;top:480px;height:680px;border-radius:340px 340px 28px 28px;border:3px solid {AU};'
+          f'background:url({FO}portre/{foto}.jpg) center/cover;box-shadow:0 30px 80px rgba(0,0,0,.5)"></div>')
     return (f'<div class="s dk">{ph}'
-            f'<div class="a" style="left:0;right:0;top:440px;height:220px;background:linear-gradient({BK},rgba(13,13,13,0))"></div>'
-            f'<div class="a" style="left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(13,13,13,0),{BK} 80%)"></div>{brand(no)}'
+            f'{brand(no)}'
             f'<div class="a H" style="left:90px;right:90px;top:150px;font-size:{fs}px">{title}</div>'
             f'<div class="a" style="left:90px;right:90px;bottom:70px;display:flex;align-items:center;justify-content:space-between">'
             f'<span style="font:500 24px \'IBM Plex Mono\';letter-spacing:2px;color:{WH}">@atamertuysaler</span>'
@@ -59,7 +57,7 @@ def rows(th, no, i, n, k, h, items, top=250):
     return slide(th, no, i, n, f'<div class="a K" style="left:90px;top:{top}px">{k}</div><div class="a H" style="left:90px;right:90px;top:{top+60}px;font-size:84px">{h}</div>'
                  f'<div class="a" style="left:90px;right:90px;top:{top+250}px">' + ''.join(f'<div class="row"><span>{a}</span><b style="{"color:"+AU if g else ""}">{b}</b></div>' for a, b, g in items) + '</div>')
 def close(no, n, h, p, foto='yakin_gulumseyen'):
-    return (f'<div class="s dk">{brand(no)}<div class="a" style="left:50%;margin-left:-170px;top:240px;width:340px;height:340px;border-radius:50%;border:6px solid {AU};background:url({FO}kare/{foto}.jpg) center/cover"></div>'
+    return (f'<div class="s dk">{brand(no)}<div class="a" style="left:50%;margin-left:-170px;top:240px;width:340px;height:340px;border-radius:50%;border:6px solid {AU};background:url({FO}portre/{foto}.jpg) center/cover"></div>'
             f'<div class="a H" style="left:90px;right:90px;top:650px;text-align:center;font-size:88px">{h}</div>'
             f'<div class="a P" style="left:90px;right:90px;top:1030px;text-align:center">{p}</div>'
             f'<div class="a" style="left:90px;right:90px;bottom:70px;text-align:center;font:500 24px \'IBM Plex Mono\';letter-spacing:2px;color:{AU}">@atamertuysaler · Yatırım tavsiyesi değildir</div></div>')
@@ -133,7 +131,7 @@ n = 7; C['d5'] = [
  close('05', n, 'Kaydet.<br><em>Vade gününde lazım olacak.</em>', 'Vadeli hesabın kaç günlük? Yorumlara yaz.'),
 ]
 n = 7; C['d6'] = [
- cover('06', n, 'yakin_notr', 'center 10%', 'Kredi faizi <em>%5</em> değil.<br><em>%61.</em>', 108),
+ cover('06', n, 'yakin_notr', 'center 10%', 'Kredi faizi <em>%5</em> değil,<br><em>%61.</em>', 104),
  stmt('lt', '06', 2, n, 'Banka krediyi<br><em>aylık</em>, mevduatı<br><em>yıllık</em> söyler.', 'Bu yüzden %5 küçük, %43 büyük görünür.'),
  comp('dk', '06', 3, n, 'İHTİYAÇ KREDİSİ · TCMB ORTALAMASI', 'İlandaki (aylık)', '%5,05', 'Gerçek boyut (yıllık)', '%60,6', 'Aylık oranı 12 ile çarp. Kaba ama yeterli.'),
  rows('lt', '06', 4, n, 'YILLIK ORTALAMA · 4 ARALIK HAFTASI', 'Kredi türlerine göre', [('İhtiyaç', '%60,6', 1), ('Ticari', '%47,9', 0), ('Taşıt', '%47,8', 0), ('Konut', '%41,1', 0), ('Mevduat', '%43,3', 0)], 200),

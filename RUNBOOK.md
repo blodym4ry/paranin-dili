@@ -510,6 +510,6 @@ Alt kanca cevabı VERMEZ (cevap 5. sn'de kancanın rakamıdır, çözüm gövded
 - Yazı: başlık DM Serif Display (vurgu kelime altın italik), gövde Inter Tight, etiket IBM Plex Mono.
 - Slayt başına başlık ≤ 8 kelime, alt satır ≤ 14 kelime. Tonla yazı yok; tek dev rakam slaytları serbest.
 - Her slaytta aynı çerçeve: üstte PARANIN DİLİ · № XX, altta @atamertuysaler + sayfa noktaları + altın ok.
-- Kapak: başlık üstte siyah alanda; fotoğraf altta, yüzün ÜSTÜNE HİÇBİR ŞEY gelmez. Büyük altın "Kaydır →" düğmesi. Yakın çekimlerde kit/foto_onayli/kare kullanılır.
+- Kapak: başlık üstte siyah alanda; fotoğraf altta, yüzün ÜSTÜNE HİÇBİR ŞEY gelmez. Büyük altın "Kaydır →" düğmesi. Kapak fotoğrafı kemerli portre çerçevesinde (kit/foto_onayli/portre, başın üstünde boşluk); yüz/saç asla kesilmez, üstüne yazı/düğme gelmez.
 - Çeşitlilik düzen ile sağlanır (tek cümle / dev rakam / karşılaştırma / tablo / grafik), renk ve fontla değil.
 - Üretici: kit/karusel_premium.py. Eski stiller (karusel_stiller.py, karusel_talha_stili.py) kullanılmaz.
