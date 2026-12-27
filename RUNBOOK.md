@@ -500,7 +500,7 @@ Alt kanca cevabı VERMEZ (cevap 5. sn'de kancanın rakamıdır, çözüm gövded
 - ÖN PUAN: Higgsfield virality_predictor sadece Ata onayıyla (kredi).
 
 ## KARUSEL STİL KURALI (Ata, 27 Ara 18:51)
-- Ata'nın kendi fotoğrafları (t1/t7/t8 vb. kare yakalamaları) KULLANILMAZ. Yüz YALNIZCA kit/foto_onayli/ içindeki 7 HeyGen görseliyle (Ata seçti, 27 Ara 19:03). Yazı yüzün üstüne gelmez; görsel boş alana yerleşir.
+- Ata'nın kendi fotoğrafları (t1/t7/t8 vb. kare yakalamaları) KULLANILMAZ. Yüz YALNIZCA kit/foto_onayli/ içindeki 7 HeyGen görseliyle (Ata seçti, 27 Ara 19:03). Yazı yüzün üstüne gelmez; görsel boş alana yerleşir. Yüz her zaman net ve tam görünür: kit/foto_onayli/kare/ içindeki yüz ortalanmış kırpımlar, YUVARLAK çerçeve + stil renginde halka. Dikdörtgen/yatay kırpma yok.
 - Her karusel farklı stil: krem liste (Playfair+mavi), kur paneli (koyu+mono+çubuk), gazete (DM Serif+kırmızı), veri grafiği (gerçek veri SVG), fiş/makbuz (mono), ilan vs gerçek (Anton+sarı blok). Üretici kit/karusel_stiller.py.
 - Yapı (ig-carousel/carousel-builder): kapak ≤6–8 kelime, 2. slayt "neden önemli" (ikinci kapak), her slaytta tek fikir + görsel öğe, sondan bir önceki slayt ÖZET (ekran görüntüsü slaytı), son slayt tek çağrı.
 - Hikâyeler o günün karusel stilinde.

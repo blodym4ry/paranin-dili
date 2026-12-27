@@ -352,3 +352,4 @@
 - 27 Ara 18:50 Ata: 'karusel ve hikayeleri de hazırla, ayın 7sine kadar'. Üretildi: Para Dosyası №01–06 (№01/02/03 güncellendi: asgari ücret 36.521 TL, dolar 51,6, MTV %21 beklentisi) + 22 hikaye → public/karusel/2027-01/ (plan.md). ZAMANLANMADI, Ata onayı bekleniyor.
 - 27 Ara 19:10 Ata: 'görseller çok kötü, hepsi aynı tarz, yamuk yumuk baktıklarımı seçmişsin'. Karuseller 6 farklı stilde yeniden yapıldı, yüz fotoğrafı tamamen çıkarıldı, özet slaytı eklendi; 22 hikâye günün stilinde. RUNBOOK'a KARUSEL STİL KURALI eklendi. ZAMANLANMADI.
 - 27 Ara 19:15 Ata 7 HeyGen görseli seçti → kit/foto_onayli/ (README'de look ID'leri). Karusellerin 2. ve son slaytlarına (gazetede kapak) yerleştirildi. ZAMANLANMADI.
+- 27 Ara 19:25 Ata: 'yüzüm net gözükmeli, saçma kırpma yapma, yuvarlak frame'. Yüz ortalanmış kare kırpımlar (kit/foto_onayli/kare) + yuvarlak halkalı çerçeve.

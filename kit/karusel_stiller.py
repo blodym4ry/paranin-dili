@@ -246,28 +246,28 @@ D6 = [
 ]
 
 
-# =============== Ata'nın onayladığı HeyGen görselleri (kit/foto_onayli)
-FO = 'file:///home/claude/paranin-dili/kit/foto_onayli/'
-POS = {'olive_studio':'center 30%','yakin_notr':'center 40%','nyc_pencere':'74% 30%','balikci_yaka':'center 32%','yakin_gulumseyen':'center 42%','hoodie_oda':'center 30%','hoodie_ofis':'center 26%'}
-STY = {'p1':'border-radius:28px;box-shadow:0 20px 40px rgba(0,0,0,.18)','p2':'border-radius:16px;border:3px solid #2b3c5e','p3':'filter:grayscale(1) contrast(1.08);border:3px solid #141414',
-       'p4':'border-radius:28px','p5':'border:16px solid #fffdf6;transform:rotate(3deg);box-shadow:0 30px 60px rgba(0,0,0,.45)','p6':'border:8px solid #ffd400'}
-def foto(cls, name, l, t, w, h):
-    return f'<div class="abs" style="left:{l}px;top:{t}px;width:{w}px;height:{h}px;background:url({FO}{name}.jpg) {POS[name]}/cover;{STY[cls]}"></div>'
-def ek(slide, cls, html):  # foto, el/handle'dan önce eklenir (yazının altında kalmaz, boş alana yerleştirilir)
+# =============== Ata'nın onayladığı HeyGen görselleri — yuvarlak çerçeve, yüz ortalanmış (kit/foto_onayli/kare)
+FO = 'file:///home/claude/paranin-dili/kit/foto_onayli/kare/'
+RING = {'p1':'#1589EE','p2':'#2ee6a6','p3':'#141414','p4':'#c9a227','p5':'#f2c14e','p6':'#ffd400'}
+def foto(cls, name, l, t, d):
+    gs = 'filter:grayscale(1) contrast(1.08);' if cls == 'p3' else ''
+    return (f'<div class="abs" style="left:{l}px;top:{t}px;width:{d}px;height:{d}px;border-radius:50%;border:12px solid {RING[cls]};'
+            f'background:url({FO}{name}.jpg) center/cover;{gs}box-shadow:0 18px 40px rgba(0,0,0,.25)"></div>')
+def ek(slide, cls, html):
     i = slide.rfind('<div class="abs" style="left:84px;bottom:56px')
     return slide[:i] + html + slide[i:]
-D1[1] = ek(D1[1], 'p1', foto('p1', 'olive_studio', 84, 900, 912, 360))
-D1[-1] = ek(D1[-1], 'p1', foto('p1', 'yakin_gulumseyen', 600, 930, 396, 330))
-D2[1] = ek(D2[1], 'p2', foto('p2', 'nyc_pencere', 84, 820, 912, 420))
-D2[-1] = ek(D2[-1], 'p2', foto('p2', 'yakin_notr', 600, 800, 396, 430))
-D3[0] = ek(D3[0], 'p3', foto('p3', 'balikci_yaka', 690, 930, 320, 260))
-D3[-1] = ek(D3[-1], 'p3', foto('p3', 'balikci_yaka', 640, 920, 370, 300))
-D4[1] = ek(D4[1], 'p4', foto('p4', 'hoodie_ofis', 84, 780, 912, 460))
-D4[-1] = ek(D4[-1], 'p4', foto('p4', 'nyc_pencere', 560, 880, 436, 360))
-D5[1] = ek(D5[1], 'p5', foto('p5', 'olive_studio', 540, 1020, 360, 230))
-D5[-1] = ek(D5[-1], 'p5', foto('p5', 'yakin_gulumseyen', 360, 980, 360, 280))
-D6[1] = ek(D6[1], 'p6', foto('p6', 'olive_studio', 84, 900, 912, 360))
-D6[-1] = ek(D6[-1], 'p6', foto('p6', 'balikci_yaka', 600, 920, 396, 330))
+D1[1] = ek(D1[1], 'p1', foto('p1', 'olive_studio', 340, 870, 400))
+D1[-1] = ek(D1[-1], 'p1', foto('p1', 'yakin_gulumseyen', 600, 880, 380))
+D2[1] = ek(D2[1], 'p2', foto('p2', 'nyc_pencere', 330, 790, 420))
+D2[-1] = ek(D2[-1], 'p2', foto('p2', 'yakin_notr', 600, 800, 380))
+D3[0] = ek(D3[0], 'p3', foto('p3', 'balikci_yaka', 760, 990, 250))
+D3[-1] = ek(D3[-1], 'p3', foto('p3', 'olive_studio', 640, 890, 360))
+D4[1] = ek(D4[1], 'p4', foto('p4', 'hoodie_ofis', 320, 770, 440))
+D4[-1] = ek(D4[-1], 'p4', foto('p4', 'nyc_pencere', 600, 860, 380))
+D5[1] = ek(D5[1], 'p5', foto('p5', 'olive_studio', 440, 1088, 200))
+D5[-1] = ek(D5[-1], 'p5', foto('p5', 'yakin_gulumseyen', 400, 1010, 270))
+D6[1] = ek(D6[1], 'p6', foto('p6', 'hoodie_oda', 340, 880, 400))
+D6[-1] = ek(D6[-1], 'p6', foto('p6', 'balikci_yaka', 600, 900, 380))
 
 # =============== Hikayeler — o günün stilinde, yüzsüz
 def st_promo(cls, inner_top, img, alt, fg):
