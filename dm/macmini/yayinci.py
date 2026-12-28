@@ -5,7 +5,7 @@ Desteklenen türler: POST (tek görsel), CAROUSEL (2–10 görsel), STORY (görs
 İlk yorum varsa paylaşımdan sonra yazar. Bağımlılık yok. Aynı .env ve token'ı DM botuyla paylaşır.
 DRY_RUN=1 iken hiçbir şey yayınlamaz, ne yapacağını log'a yazar.
 """
-import os, json, time, sqlite3, urllib.request, urllib.parse, urllib.error, datetime, traceback
+import sys, os, json, time, sqlite3, urllib.request, urllib.parse, urllib.error, datetime, traceback
 from zoneinfo import ZoneInfo
 
 D = os.path.dirname(os.path.abspath(__file__))
@@ -17,7 +17,7 @@ def env():
             k, v = l.split('=', 1); e[k.strip()] = v.strip()
     return e
 E = env()
-G = E.get('GRAPH_HOST', 'https://graph.instagram.com') + '/' + E.get('GRAPH_VER', 'v23.0')
+G = E.get('GRAPH_HOST', 'https://graph.facebook.com') + '/' + E.get('GRAPH_VER', 'v23.0')
 IG = E['IG_USER_ID']
 DRY = E.get('DRY_RUN', '1') == '1'
 KUYRUK_URL = E.get('KUYRUK_URL', 'https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/kuyruk.json')
@@ -34,6 +34,8 @@ def log(*a):
     open(os.path.join(D, 'yayinci.log'), 'a', encoding='utf-8').write(s + '\n')
 
 def token():
+    # Unified login (graph.facebook.com): sistem kullanıcısı anahtarı süresiz, her zaman .env'deki kullanılır
+    if 'graph.instagram.com' not in G: return E['IG_TOKEN']
     r = db.execute("select v from ayar where k='token'").fetchone()
     return r[0] if r else E['IG_TOKEN']
 
@@ -47,7 +49,8 @@ def api(path, params=None, post=None):
     except urllib.error.HTTPError as ex:
         raise RuntimeError(f'{ex.code} {ex.read().decode()[:500]}')
 
-def tazele_token():  # DM botu çalışmıyorsa token'ı bu yeniler (60 günlük token, haftada bir)
+def tazele_token():  # sadece eski yöntemde (graph.instagram.com, 60 günlük token); yeni yöntemde hiçbir şey yapmaz
+    if 'graph.instagram.com' not in G: return
     r = db.execute("select v from ayar where k='token_ts'").fetchone()
     if r and time.time() - float(r[0]) < 6 * 86400: return
     j = api('refresh_access_token', {'grant_type': 'ig_refresh_token'}) if 'graph.instagram.com' in G else None
@@ -140,6 +143,21 @@ def tur_():
     # durum raporu (yerel): son 50 kayıt
     rows = db.execute('select id,durum,media_id,deneme,mesaj,ts from yayin order by ts desc limit 50').fetchall()
     json.dump([dict(zip(['id', 'durum', 'media_id', 'deneme', 'mesaj', 'ts'], r)) for r in rows], open(os.path.join(D, 'yayin_durum.json'), 'w'), ensure_ascii=False, indent=1)
+
+def test():  # sadece okuma: anahtar hangi hesaba ait, günlük paylaşım hakkı ne durumda. Hiçbir şey paylaşmaz.
+    print('Adres:', G)
+    j = api(IG, {'fields': 'id,username,name,followers_count,media_count'})
+    print('Hesap:', '@' + j.get('username', '?'), '| id', j.get('id'), '| takipçi', j.get('followers_count'), '| gönderi', j.get('media_count'))
+    try:
+        k = api(f'{IG}/content_publishing_limit', {'fields': 'config,quota_usage'})
+        d = (k.get('data') or [{}])[0]
+        print('Son 24 saat paylaşım:', d.get('quota_usage'), '/', (d.get('config') or {}).get('quota_total'))
+    except Exception as ex:
+        print('Paylaşım hakkı okunamadı (izin eksik olabilir):', ex)
+    print('TEST TAMAM — hiçbir şey paylaşılmadı.')
+
+if __name__ == '__main__' and '--test' in sys.argv:
+    test(); sys.exit(0)
 
 if __name__ == '__main__':
     log('yayıncı başladı', 'DRY_RUN' if DRY else 'CANLI')
