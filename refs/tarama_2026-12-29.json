@@ -1,0 +1,763 @@
+{
+ "tarih": "2026-12-29",
+ "not": "Downloads bu oturuma bağlı değildi; veri doğrudan sekmenin localStorage.pd_tarama'sından okundu. Sadece hesap özeti + patlayan filtresini geçen kodlar saklandı.",
+ "hesaplar": {
+  "caglasekerc": {
+   "f": 557000,
+   "med": 604000,
+   "n": 15
+  },
+  "abdulkadrgenc": {
+   "f": 1000000,
+   "med": 1500000,
+   "n": 15
+  },
+  "eemrebayirrr": {
+   "f": 371000,
+   "med": 290000,
+   "n": 15
+  },
+  "finansrotasi": {
+   "f": 115000,
+   "med": 173000,
+   "n": 15
+  },
+  "bitcosar": {
+   "f": 78000,
+   "med": 141000,
+   "n": 15
+  },
+  "ibrahimcosarofficial": {
+   "f": 17000,
+   "med": 131000,
+   "n": 15
+  },
+  "berenkayali": {
+   "f": 443000,
+   "med": 141000,
+   "n": 15
+  },
+  "islammemis": {
+   "f": 906000,
+   "med": 269000,
+   "n": 15
+  },
+  "uzmanfinance": {
+   "f": 104000,
+   "med": 45500,
+   "n": 15
+  },
+  "finanskafasi": {
+   "f": 362000,
+   "med": 142000,
+   "n": 15
+  },
+  "temettuhocam": {
+   "f": 350000,
+   "med": 388000,
+   "n": 15
+  },
+  "berkeyeoglu.67": {
+   "f": 150000,
+   "med": 75600,
+   "n": 15
+  },
+  "altingumusanaliz": {
+   "f": 224000,
+   "med": 108000,
+   "n": 15
+  },
+  "akademiklink": {
+   "f": 1000000,
+   "med": 472000,
+   "n": 15
+  },
+  "finansdelisi": {
+   "f": 600000,
+   "med": 229000,
+   "n": 15
+  },
+  "ilkayzaman": {
+   "f": 373000,
+   "med": 155000,
+   "n": 15
+  },
+  "emreakyuuz": {
+   "f": 2000000,
+   "med": 519000,
+   "n": 15
+  },
+  "tunakaya_yk": {
+   "f": 430000,
+   "med": 318000,
+   "n": 15
+  },
+  "cemozuak": {
+   "f": 288000,
+   "med": 44300,
+   "n": 15
+  },
+  "hakkiniogren": {
+   "f": 910000,
+   "med": 268000,
+   "n": 15
+  },
+  "merve.demirel___": {
+   "f": 121000,
+   "med": 44500,
+   "n": 15
+  },
+  "okuyanmehmet": {
+   "f": 1000000,
+   "med": 260000,
+   "n": 15
+  },
+  "furkanxtopal": {
+   "f": 108000,
+   "med": 222000,
+   "n": 15
+  },
+  "coinkolik": {
+   "f": 130000,
+   "med": 38900,
+   "n": 15
+  },
+  "yunusaydintech": {
+   "f": 239000,
+   "med": 76500,
+   "n": 15
+  },
+  "burakcakir.ai": {
+   "f": 241000,
+   "med": 114000,
+   "n": 15
+  },
+  "guneysametgenc": {
+   "f": 203000,
+   "med": 179000,
+   "n": 15
+  },
+  "omerfarukguley": {
+   "f": 388000,
+   "med": 317000,
+   "n": 15
+  },
+  "alppunlu": {
+   "f": 170000,
+   "med": 365000,
+   "n": 15
+  },
+  "mertbayantemur": {
+   "f": 2000000,
+   "med": 310000,
+   "n": 15
+  },
+  "merdankocaoglu": {
+   "f": 253000,
+   "med": 56800,
+   "n": 15
+  },
+  "ekinkollama": {
+   "f": 1000000,
+   "med": 187000,
+   "n": 15
+  },
+  "uretenmuhendis": {
+   "f": 420000,
+   "med": 82600,
+   "n": 15
+  },
+  "devamettikce": {
+   "f": 125000,
+   "med": 119000,
+   "n": 15
+  },
+  "mehmetmangasoglu": {
+   "f": 256000,
+   "med": 259000,
+   "n": 15
+  },
+  "kaanalasar": {
+   "f": 298000,
+   "med": 103000,
+   "n": 15
+  },
+  "basitceanlatimlar": {
+   "f": 0,
+   "med": 0,
+   "n": 0
+  },
+  "desezen.ai": {
+   "f": 110000,
+   "med": 338000,
+   "n": 15
+  },
+  "toprakhakalmaz": {
+   "f": 111000,
+   "med": 146000,
+   "n": 15
+  },
+  "ibrahimtheunal": {
+   "f": 166000,
+   "med": 146000,
+   "n": 15
+  },
+  "furkanlaraca": {
+   "f": 347000,
+   "med": 191000,
+   "n": 15
+  },
+  "hakansezginel": {
+   "f": 673000,
+   "med": 179000,
+   "n": 15
+  },
+  "webtekno": {
+   "f": 2000000,
+   "med": 109000,
+   "n": 15
+  },
+  "donanimarsivi": {
+   "f": 340000,
+   "med": 248000,
+   "n": 15
+  },
+  "barisozcan": {
+   "f": 1000000,
+   "med": 546000,
+   "n": 15
+  },
+  "tolga.log": {
+   "f": 6,
+   "med": 46200,
+   "n": 15
+  },
+  "pilot_garage": {
+   "f": 1000000,
+   "med": 869000,
+   "n": 15
+  },
+  "pazarnabzi": {
+   "f": 61000,
+   "med": 62700,
+   "n": 15
+  },
+  "muhammed_ogulcan": {
+   "f": 41000,
+   "med": 37100,
+   "n": 8
+  },
+  "gokaymedia": {
+   "f": 252000,
+   "med": 288000,
+   "n": 15
+  },
+  "60_saniyede_araba": {
+   "f": 45000,
+   "med": 103000,
+   "n": 15
+  },
+  "teknohitt": {
+   "f": 450000,
+   "med": 131000,
+   "n": 15
+  },
+  "teknikmedya01": {
+   "f": 62000,
+   "med": 91900,
+   "n": 15
+  },
+  "stellixtr": {
+   "f": 3,
+   "med": 34600,
+   "n": 15
+  },
+  "stcarservicetr": {
+   "f": 19000,
+   "med": 91700,
+   "n": 15
+  },
+  "software.logs": {
+   "f": 12000,
+   "med": 16500,
+   "n": 15
+  },
+  "semihustamm.izmer": {
+   "f": 9,
+   "med": 56700,
+   "n": 15
+  },
+  "primecaregarage": {
+   "f": 282000,
+   "med": 242000,
+   "n": 15
+  },
+  "otoanalist": {
+   "f": 49000,
+   "med": 94900,
+   "n": 15
+  },
+  "omurmorova": {
+   "f": 118000,
+   "med": 106000,
+   "n": 15
+  },
+  "oguzhan_akkin": {
+   "f": 52000,
+   "med": 16200,
+   "n": 15
+  },
+  "muratbekmezciofficial": {
+   "f": 164000,
+   "med": 287000,
+   "n": 15
+  },
+  "kredidoktoru": {
+   "f": 571000,
+   "med": 442000,
+   "n": 15
+  },
+  "kiyasiya_oto": {
+   "f": 16000,
+   "med": 100000,
+   "n": 15
+  },
+  "kasakarnesi": {
+   "f": 19000,
+   "med": 57800,
+   "n": 15
+  },
+  "galericiortak": {
+   "f": 173000,
+   "med": 771000,
+   "n": 15
+  },
+  "finansadasi": {
+   "f": 206000,
+   "med": 168000,
+   "n": 15
+  },
+  "enesozcanileyapayzeka": {
+   "f": 260000,
+   "med": 68600,
+   "n": 15
+  },
+  "eko.teknikanaliz": {
+   "f": 228000,
+   "med": 53300,
+   "n": 15
+  },
+  "daytrading": {
+   "f": 2000000,
+   "med": 99800,
+   "n": 15
+  },
+  "beyazitosman": {
+   "f": 22000,
+   "med": 58700,
+   "n": 15
+  },
+  "bekirrkucuk": {
+   "f": 116000,
+   "med": 56100,
+   "n": 15
+  },
+  "basaritemeli": {
+   "f": 2000000,
+   "med": 129000,
+   "n": 15
+  },
+  "baran.alverr": {
+   "f": 19000,
+   "med": 179000,
+   "n": 15
+  },
+  "arac_almadanonce": {
+   "f": 28000,
+   "med": 18400,
+   "n": 15
+  },
+  "arabadanismanitr": {
+   "f": 17000,
+   "med": 37500,
+   "n": 15
+  },
+  "zahid.durmus": {
+   "f": 3,
+   "med": 47000,
+   "n": 15
+  },
+  "yunusgarage": {
+   "f": 13000,
+   "med": 141000,
+   "n": 15
+  },
+  "with.mehmed": {
+   "f": 2,
+   "med": 37500,
+   "n": 9
+  },
+  "vwtamas": {
+   "f": 15000,
+   "med": 56200,
+   "n": 15
+  },
+  "ustasizgaraj": {
+   "f": 101000,
+   "med": 58800,
+   "n": 15
+  },
+  "ugurgokceresmi": {
+   "f": 85000,
+   "med": 149000,
+   "n": 15
+  },
+  "ugursengulx": {
+   "f": 290000,
+   "med": 2000000,
+   "n": 15
+  },
+  "tulazmotors": {
+   "f": 106000,
+   "med": 359000,
+   "n": 15
+  },
+  "trtuning_official": {
+   "f": 9,
+   "med": 48300,
+   "n": 15
+  },
+  "topulyurt": {
+   "f": 13000,
+   "med": 92600,
+   "n": 15
+  },
+  "technoemre": {
+   "f": 177000,
+   "med": 80300,
+   "n": 15
+  },
+  "taylanozgurdil": {
+   "f": 116000,
+   "med": 240000,
+   "n": 15
+  },
+  "tark.kaptan": {
+   "f": 155000,
+   "med": 169000,
+   "n": 15
+  },
+  "salihyolusever": {
+   "f": 250000,
+   "med": 228000,
+   "n": 15
+  },
+  "rn.donanim": {
+   "f": 187000,
+   "med": 703000,
+   "n": 15
+  },
+  "piyasamuhendisi_": {
+   "f": 17000,
+   "med": 19300,
+   "n": 15
+  },
+  "ozlem.ai": {
+   "f": 12000,
+   "med": 8547,
+   "n": 15
+  },
+  "ozansihay": {
+   "f": 543000,
+   "med": 299000,
+   "n": 15
+  },
+  "kurusukurusuna": {
+   "f": 19000,
+   "med": 97100,
+   "n": 15
+  },
+  "kriptofluencer": {
+   "f": 16000,
+   "med": 34000,
+   "n": 15
+  },
+  "kubracetin.co": {
+   "f": 44000,
+   "med": 65800,
+   "n": 15
+  },
+  "kubragkdemir": {
+   "f": 70000,
+   "med": 243000,
+   "n": 15
+  },
+  "ozturkmotors34": {
+   "f": 28000,
+   "med": 115000,
+   "n": 15
+  },
+  "chainwithari": {
+   "f": 2,
+   "med": 31000,
+   "n": 15
+  },
+  "emirkhan.qurbanov": {
+   "f": 136000,
+   "med": 72000,
+   "n": 15
+  },
+  "izmirotoekspertiz": {
+   "f": 102000,
+   "med": 45000,
+   "n": 15
+  },
+  "unalturann": {
+   "f": 3000000,
+   "med": 2000000,
+   "n": 15
+  }
+ },
+ "patlayan_kodlar": [
+  {
+   "hesap": "stellixtr",
+   "kod": "DhanrePs6Tt"
+  },
+  {
+   "hesap": "ozlem.ai",
+   "kod": "Dg-ehUuI2kY"
+  },
+  {
+   "hesap": "pazarnabzi",
+   "kod": "DhUdk57RQbk"
+  },
+  {
+   "hesap": "ozansihay",
+   "kod": "DhLnrh2olKY"
+  },
+  {
+   "hesap": "arac_almadanonce",
+   "kod": "DhIpJnqIjjm"
+  },
+  {
+   "hesap": "ozansihay",
+   "kod": "DhLm4JcIuFQ"
+  },
+  {
+   "hesap": "enesozcanileyapayzeka",
+   "kod": "Dg-bhvbNMDm"
+  },
+  {
+   "hesap": "oguzhan_akkin",
+   "kod": "DhXwA6tg7sx"
+  },
+  {
+   "hesap": "desezen.ai",
+   "kod": "DhQUlSftM2D"
+  },
+  {
+   "hesap": "burakcakir.ai",
+   "kod": "DhANvboBjWg"
+  },
+  {
+   "hesap": "tolga.log",
+   "kod": "DhAxFsrouP8"
+  },
+  {
+   "hesap": "piyasamuhendisi_",
+   "kod": "DhI8v8uz_-K"
+  },
+  {
+   "hesap": "stellixtr",
+   "kod": "DhA30FUsDyx"
+  },
+  {
+   "hesap": "bekirrkucuk",
+   "kod": "DhVylKsIAef"
+  },
+  {
+   "hesap": "teknohitt",
+   "kod": "DhIySjmoq8U"
+  },
+  {
+   "hesap": "ozturkmotors34",
+   "kod": "DhX6-lfA2iv"
+  },
+  {
+   "hesap": "burakcakir.ai",
+   "kod": "DhSJFL-NveH"
+  },
+  {
+   "hesap": "ustasizgaraj",
+   "kod": "DhNPFDJt8Sd"
+  },
+  {
+   "hesap": "teknikmedya01",
+   "kod": "DhLHVKZocYE"
+  },
+  {
+   "hesap": "salihyolusever",
+   "kod": "DhArEEKOdsH"
+  },
+  {
+   "hesap": "berkeyeoglu.67",
+   "kod": "DhLVkSbofW-"
+  },
+  {
+   "hesap": "kubracetin.co",
+   "kod": "DhGY8h0oQJY"
+  },
+  {
+   "hesap": "ibrahimcosarofficial",
+   "kod": "DhbAFN3JuIV"
+  },
+  {
+   "hesap": "kurusukurusuna",
+   "kod": "DhN3zLlIc8a"
+  },
+  {
+   "hesap": "bitcosar",
+   "kod": "DhbAFN3JuIV"
+  },
+  {
+   "hesap": "60_saniyede_araba",
+   "kod": "Dhcji6uBUtZ"
+  },
+  {
+   "hesap": "caglasekerc",
+   "kod": "DhIroNsoAgA"
+  },
+  {
+   "hesap": "ozansihay",
+   "kod": "DhUwUrGSppG"
+  },
+  {
+   "hesap": "ilkayzaman",
+   "kod": "DhdGTyIKWMw"
+  },
+  {
+   "hesap": "devamettikce",
+   "kod": "DhYVqfaylLv"
+  },
+  {
+   "hesap": "ugurgokceresmi",
+   "kod": "DhXjlnJg-lq"
+  },
+  {
+   "hesap": "topulyurt",
+   "kod": "DhXo39AtKHd"
+  },
+  {
+   "hesap": "ozansihay",
+   "kod": "DhNvFFVKc70"
+  },
+  {
+   "hesap": "kurusukurusuna",
+   "kod": "Dg-erw9IAF9"
+  },
+  {
+   "hesap": "caglasekerc",
+   "kod": "DhDmUr9o6Ee"
+  },
+  {
+   "hesap": "finansrotasi",
+   "kod": "DhAABQIPLgn"
+  },
+  {
+   "hesap": "temettuhocam",
+   "kod": "DhTLU88A0oG"
+  },
+  {
+   "hesap": "muratbekmezciofficial",
+   "kod": "DhPHq9ztwPe"
+  },
+  {
+   "hesap": "furkanxtopal",
+   "kod": "DgIRu7Atqag"
+  },
+  {
+   "hesap": "furkanlaraca",
+   "kod": "DhAsG1iBZK_"
+  },
+  {
+   "hesap": "berenkayali",
+   "kod": "DhSJgTwhJES"
+  },
+  {
+   "hesap": "baran.alverr",
+   "kod": "DhTBm-ioSuU"
+  },
+  {
+   "hesap": "tunakaya_yk",
+   "kod": "DhKlXOutloL"
+  },
+  {
+   "hesap": "okuyanmehmet",
+   "kod": "DhNwFuIOMjr"
+  },
+  {
+   "hesap": "omerfarukguley",
+   "kod": "DhDsO8WIAx_"
+  },
+  {
+   "hesap": "baran.alverr",
+   "kod": "DhQlvvvoRn5"
+  },
+  {
+   "hesap": "temettuhocam",
+   "kod": "DhD13oFxkBB"
+  },
+  {
+   "hesap": "pilot_garage",
+   "kod": "DhFoPPoIfox"
+  },
+  {
+   "hesap": "muratbekmezciofficial",
+   "kod": "DhffZ_1Ofsy"
+  },
+  {
+   "hesap": "muratbekmezciofficial",
+   "kod": "DhSbBQttAws"
+  },
+  {
+   "hesap": "ilkayzaman",
+   "kod": "DhBazU5IzCB"
+  },
+  {
+   "hesap": "furkanlaraca",
+   "kod": "DhdcTDfhoZe"
+  },
+  {
+   "hesap": "eemrebayirrr",
+   "kod": "DhNz42dIgh3"
+  },
+  {
+   "hesap": "rn.donanim",
+   "kod": "Dhae9bjhxji"
+  },
+  {
+   "hesap": "kubragkdemir",
+   "kod": "DhN2RCkokic"
+  },
+  {
+   "hesap": "taylanozgurdil",
+   "kod": "DhOA4untoac"
+  },
+  {
+   "hesap": "kubragkdemir",
+   "kod": "DhS-8UdI8XS"
+  },
+  {
+   "hesap": "tulazmotors",
+   "kod": "DhODDntzeya"
+  },
+  {
+   "hesap": "kredidoktoru",
+   "kod": "DhEJqiHxpGn"
+  },
+  {
+   "hesap": "kredidoktoru",
+   "kod": "DhPz4CQzbUL"
+  }
+ ]
+}
