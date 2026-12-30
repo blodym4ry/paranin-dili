@@ -33,7 +33,7 @@ jobs:
           DB_YOLU: yayin/yayin.sqlite
           DURUM_YOLU: yayin/yayin_durum.json
         run: |
-          if [ -z "$IG_TOKEN" ]; then echo "IG_TOKEN gizli anahtarı yok"; exit 1; fi
+          if [ -z "$IG_TOKEN" ]; then echo "IG_TOKEN gizli anahtarı henüz eklenmedi, bekleniyor"; exit 0; fi
           MOD="${{ github.event.inputs.mod || 'once' }}"
           python3 -I dm/macmini/yayinci.py --$MOD
       - name: Durumu kaydet
