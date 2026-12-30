@@ -35,7 +35,8 @@ jobs:
         run: |
           if [ -z "$IG_TOKEN" ]; then echo "IG_TOKEN gizli anahtarı henüz eklenmedi, bekleniyor"; exit 0; fi
           MOD="${{ github.event.inputs.mod || 'once' }}"
-          python3 -I dm/macmini/yayinci.py --$MOD 2>&1 | tee yayin/son_calisma.txt; exit ${PIPESTATUS[0]}
+          if [ "$MOD" = "test" ]; then python3 -I dm/macmini/yayinci.py --test 2>&1 | tee yayin/son_calisma.txt; exit ${PIPESTATUS[0]}; fi
+          python3 -I dm/macmini/yayinci.py --once
       - name: Durumu kaydet
         if: always()
         run: |
