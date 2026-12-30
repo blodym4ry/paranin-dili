@@ -9,21 +9,25 @@ import sys, os, json, time, sqlite3, urllib.request, urllib.parse, urllib.error,
 from zoneinfo import ZoneInfo
 
 D = os.path.dirname(os.path.abspath(__file__))
-def env():
+def env():  # .env (Mac Mini) + ortam değişkenleri (GitHub Actions gizli anahtarları); ortam değişkeni önceliklidir
     e = {}
-    for l in open(os.path.join(D, '.env'), encoding='utf-8'):
-        l = l.strip()
-        if l and not l.startswith('#') and '=' in l:
-            k, v = l.split('=', 1); e[k.strip()] = v.strip()
+    f = os.path.join(D, '.env')
+    if os.path.exists(f):
+        for l in open(f, encoding='utf-8'):
+            l = l.strip()
+            if l and not l.startswith('#') and '=' in l:
+                k, v = l.split('=', 1); e[k.strip()] = v.strip()
+    for k in ('IG_TOKEN', 'IG_USER_ID', 'FB_PAGE_ID', 'DRY_RUN', 'GRAPH_HOST', 'GRAPH_VER', 'KUYRUK_URL', 'KUYRUK_YOLU', 'DB_YOLU', 'DURUM_YOLU', 'GEC_KALMA_SN'):
+        if os.environ.get(k): e[k] = os.environ[k]
     return e
 E = env()
 G = E.get('GRAPH_HOST', 'https://graph.facebook.com') + '/' + E.get('GRAPH_VER', 'v23.0')
-IG = E['IG_USER_ID']
+IG = E.get('IG_USER_ID', '')  # boşsa Facebook sayfasından bulunur (ig_id())
 DRY = E.get('DRY_RUN', '1') == '1'
 KUYRUK_URL = E.get('KUYRUK_URL', 'https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/kuyruk.json')
 TZ = ZoneInfo('Europe/Istanbul')
 GEC_KALMA_SN = int(E.get('GEC_KALMA_SN', str(6 * 3600)))  # bundan fazla geciken paylaşım atlanır (bilgisayar kapalı kaldıysa)
-db = sqlite3.connect(os.path.join(D, 'bot.sqlite'))
+db = sqlite3.connect(E.get('DB_YOLU') or os.path.join(D, 'bot.sqlite'))
 db.execute('create table if not exists ayar(k text primary key, v text)')
 db.execute('create table if not exists yayin(id text primary key, durum text, media_id text, deneme int, mesaj text, ts text)')
 db.commit()
@@ -112,6 +116,8 @@ def yayinla(item):
     return mid
 
 def kuyruk():
+    if E.get('KUYRUK_YOLU'):  # GitHub Actions: repodaki dosya doğrudan okunur
+        return json.load(open(E['KUYRUK_YOLU'], encoding='utf-8'))
     try:
         with urllib.request.urlopen(KUYRUK_URL + f'?t={int(time.time())}', timeout=30) as r:
             k = json.load(r); json.dump(k, open(os.path.join(D, 'kuyruk.json'), 'w'), ensure_ascii=False); return k
@@ -142,10 +148,23 @@ def tur_():
             log('HATA', deneme, it['id'], ex)
     # durum raporu (yerel): son 50 kayıt
     rows = db.execute('select id,durum,media_id,deneme,mesaj,ts from yayin order by ts desc limit 50').fetchall()
-    json.dump([dict(zip(['id', 'durum', 'media_id', 'deneme', 'mesaj', 'ts'], r)) for r in rows], open(os.path.join(D, 'yayin_durum.json'), 'w'), ensure_ascii=False, indent=1)
+    json.dump([dict(zip(['id', 'durum', 'media_id', 'deneme', 'mesaj', 'ts'], r)) for r in rows], open(E.get('DURUM_YOLU') or os.path.join(D, 'yayin_durum.json'), 'w'), ensure_ascii=False, indent=1)
+
+def ig_id():  # IG_USER_ID verilmemişse: Facebook sayfasına bağlı Instagram işletme hesabını bul
+    global IG
+    if IG: return IG
+    sayfa = E.get('FB_PAGE_ID', '911948295568742')
+    try:
+        IG = api(sayfa, {'fields': 'instagram_business_account'})['instagram_business_account']['id']
+    except Exception:
+        for p in api('me/accounts', {'fields': 'instagram_business_account,name'}).get('data', []):
+            if p.get('instagram_business_account'): IG = p['instagram_business_account']['id']; break
+    if not IG: raise RuntimeError('Instagram hesap ID bulunamadı; IG_USER_ID ver')
+    return IG
 
 def test():  # sadece okuma: anahtar hangi hesaba ait, günlük paylaşım hakkı ne durumda. Hiçbir şey paylaşmaz.
     print('Adres:', G)
+    ig_id()
     j = api(IG, {'fields': 'id,username,name,followers_count,media_count'})
     print('Hesap:', '@' + j.get('username', '?'), '| id', j.get('id'), '| takipçi', j.get('followers_count'), '| gönderi', j.get('media_count'))
     try:
@@ -159,11 +178,15 @@ def test():  # sadece okuma: anahtar hangi hesaba ait, günlük paylaşım hakk�
 if __name__ == '__main__' and '--test' in sys.argv:
     test(); sys.exit(0)
 
+if __name__ == '__main__' and '--once' in sys.argv:  # GitHub Actions: tek tur çalış, çık
+    log('tek tur', 'DRY_RUN' if DRY else 'CANLI')
+    ig_id(); tur_(); sys.exit(0)
+
 if __name__ == '__main__':
     log('yayıncı başladı', 'DRY_RUN' if DRY else 'CANLI')
     while True:
         try:
-            tazele_token(); tur_()
+            tazele_token(); ig_id(); tur_()
         except Exception:
             log('döngü hatası', traceback.format_exc()[-800:])
         time.sleep(int(E.get('YAYIN_ARALIK_SN', '60')))
