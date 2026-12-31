@@ -2,8 +2,20 @@
  "aciklama": "Otomatik yayıncı kuyruğu (.github/workflows/yayinci.yml 10 dk'da bir okur). zaman: Europe/Istanbul. tur: POST|CAROUSEL|STORY|REEL|TRIAL_REEL. 31 Ara'da Metricool'dan taşındı; medya Metricool'un herkese açık dosyalarında (Metricool'daki paylaşımlar SİLİNMEZ, taslağa çekilir).",
  "paylasimlar": [
   {
+   "id": "mc466931554",
+   "zaman": "2026-12-31T17:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-16682685664581667797.mp4"
+   ],
+   "aciklama": "Sana yazılım öğren dediler. Web geliştiriciliği şimdi %22 küçülüyor.\n\n📌 Bunu, işini kaybetmekten korkan arkadaşına gönder.\n\nKaynak: WEF Future of Jobs Report 2027.\n\n#meslekler #yapayzeka #gelecekmeslekleri #paranindili",
+   "ilk_yorum": "Sana da yazılım öğren diyen oldu mu? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-16615958612732740790.jpeg",
+   "kaynak": "metricool 466931554 / uuid 6737381205513685089"
+  },
+  {
    "id": "mc488519899",
-   "zaman": "2026-12-31T12:00",
+   "zaman": "2026-12-31T18:15",
    "tur": "CAROUSEL",
    "medya": [
     "https://static.metricool.com/planner/202612/7491089-file-8366797667310090156.png",
@@ -18,40 +30,18 @@
    ],
    "aciklama": "Ocak'ta 6 rakam değişiyor: asgari ücret, trafik cezaları, MTV ve harçlar, mevduat güvencesi, emekli ve memur zammı.\n\n📌 Bunu, emekli anne babası olan arkadaşına gönder.\n\nKaynak: ÇSGB (22 Ara), VUK Tebliğ 599, TMSF 2026/880, TÜİK. Kesin zam oranları 4 Ocak'ta.\n\n#paradosyası #2027 #asgariücret #emeklizammı #paranındili",
    "ilk_yorum": "Hangisi seni en çok etkiliyor? Numarasını yaz 👇",
-   "kaynak": "metricool 488519899 / uuid 8844365422346125655"
+   "kaynak": "metricool 488519899 / uuid 8844365422346125655",
+   "not": "ilk saat 2026-12-31T12:00 (Metricool limiti nedeniyle kaçtı), yeniden zamanlandı"
   },
   {
    "id": "mc488520098",
-   "zaman": "2026-12-31T12:30",
+   "zaman": "2026-12-31T19:30",
    "tur": "STORY",
    "medya": [
     "https://static.metricool.com/planner/202612/7491089-file-8988177117914247637.png"
    ],
-   "kaynak": "metricool 488520098 / uuid -7033128450226567724"
-  },
-  {
-   "id": "mc466931588",
-   "zaman": "2026-12-31T14:45",
-   "tur": "TRIAL_REEL",
-   "medya": [
-    "https://static.metricool.com/planner/202612/7491089-file-690824226757763947.mp4"
-   ],
-   "aciklama": "Dedenin kahvehanesi kapandı, yerine iki yüz liralık latte satan bir kafe açıldı. 📌 Bunu, kafe açmayı düşünen arkadaşına gönder.\n\n• Kayıtlı yeme-içme iş yeri sayısı 2010'da 62 bin, 2025'te 159 bin.\n• Türkiye'de oluşan her 12 yeni kayıtlı işten biri artık bir kafe ya da lokantada.\n• Zincirlerde latte 195–290 TL; içindeki kahve çekirdeğinin maliyeti 20 TL civarında. Ama kira, personel ve makine aradaki farkı hızla yiyor.\n• En düşük gelir grubu, yüksek fiyatlar yüzünden 2016'dan beri kafelerden uzaklaşıyor.\n• Ticaret Bakanlığı verilerine göre yılın ilk dört ayında 3.000'den fazla kahvehane kapandı.\n\nKaynaklar: TEPAV, \"Cafe Latte Ekonomisi: Bir Fincanda İki Türkiye\" (Ağustos 2026); Ticaret Bakanlığı (Haziran 2026 haberleri); zincir fiyatları Kasım 2026. Maliyet yaklaşıktır.\n\n#kafe #kahve #ekonomi #girişimcilik #paranindili",
-   "ilk_yorum": "Senin sokağında kaç kafe var? Yaz 👇",
-   "kapak": "https://static.metricool.com/planner/202612/7491089-file-10755861509296561337.jpeg",
-   "kaynak": "metricool 466931588 / uuid 7925668706728362675"
-  },
-  {
-   "id": "mc466931554",
-   "zaman": "2026-12-31T17:45",
-   "tur": "TRIAL_REEL",
-   "medya": [
-    "https://static.metricool.com/planner/202612/7491089-file-16682685664581667797.mp4"
-   ],
-   "aciklama": "Sana yazılım öğren dediler. Web geliştiriciliği şimdi %22 küçülüyor.\n\n📌 Bunu, işini kaybetmekten korkan arkadaşına gönder.\n\nKaynak: WEF Future of Jobs Report 2027.\n\n#meslekler #yapayzeka #gelecekmeslekleri #paranindili",
-   "ilk_yorum": "Sana da yazılım öğren diyen oldu mu? 👇",
-   "kapak": "https://static.metricool.com/planner/202612/7491089-file-16615958612732740790.jpeg",
-   "kaynak": "metricool 466931554 / uuid 6737381205513685089"
+   "kaynak": "metricool 488520098 / uuid -7033128450226567724",
+   "not": "ilk saat 2026-12-31T12:30 (Metricool limiti nedeniyle kaçtı), yeniden zamanlandı"
   },
   {
    "id": "mc488488725",
@@ -61,6 +51,19 @@
     "https://static.metricool.com/planner/202612/7491089-file-5775527308537072367.png"
    ],
    "kaynak": "metricool 488488725 / uuid -6379114014877855964"
+  },
+  {
+   "id": "mc466931588",
+   "zaman": "2026-12-31T21:30",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-690824226757763947.mp4"
+   ],
+   "aciklama": "Dedenin kahvehanesi kapandı, yerine iki yüz liralık latte satan bir kafe açıldı. 📌 Bunu, kafe açmayı düşünen arkadaşına gönder.\n\n• Kayıtlı yeme-içme iş yeri sayısı 2010'da 62 bin, 2025'te 159 bin.\n• Türkiye'de oluşan her 12 yeni kayıtlı işten biri artık bir kafe ya da lokantada.\n• Zincirlerde latte 195–290 TL; içindeki kahve çekirdeğinin maliyeti 20 TL civarında. Ama kira, personel ve makine aradaki farkı hızla yiyor.\n• En düşük gelir grubu, yüksek fiyatlar yüzünden 2016'dan beri kafelerden uzaklaşıyor.\n• Ticaret Bakanlığı verilerine göre yılın ilk dört ayında 3.000'den fazla kahvehane kapandı.\n\nKaynaklar: TEPAV, \"Cafe Latte Ekonomisi: Bir Fincanda İki Türkiye\" (Ağustos 2026); Ticaret Bakanlığı (Haziran 2026 haberleri); zincir fiyatları Kasım 2026. Maliyet yaklaşıktır.\n\n#kafe #kahve #ekonomi #girişimcilik #paranindili",
+   "ilk_yorum": "Senin sokağında kaç kafe var? Yaz 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-10755861509296561337.jpeg",
+   "kaynak": "metricool 466931588 / uuid 7925668706728362675",
+   "not": "ilk saat 2026-12-31T14:45 (Metricool limiti nedeniyle kaçtı), yeniden zamanlandı"
   },
   {
    "id": "mc488488751",
