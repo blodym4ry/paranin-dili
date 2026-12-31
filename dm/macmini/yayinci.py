@@ -151,20 +151,25 @@ def tur_():
     rows = db.execute('select id,durum,media_id,deneme,mesaj,ts from yayin order by ts desc limit 50').fetchall()
     json.dump([dict(zip(['id', 'durum', 'media_id', 'deneme', 'mesaj', 'ts'], r)) for r in rows], open(E.get('DURUM_YOLU') or os.path.join(D, 'yayin_durum.json'), 'w'), ensure_ascii=False, indent=1)
 
-def ig_id():  # IG_USER_ID verilmemişse: Facebook sayfasına bağlı Instagram işletme hesabını bul
+def gorunen():  # sistem kullanıcısı anahtarının gördüğü Instagram hesapları (Unified login)
+    try: return api('me/assigned_instagram_accounts', {'fields': 'id,username', 'limit': 100}).get('data', [])
+    except Exception as ex: log('assigned_instagram_accounts okunamadı:', ex); return []
+
+def ig_id():  # IG_USER_ID verilmemişse: anahtarın gördüğü hesaplardan IG_USERNAME (varsayılan atamertuysaler) seçilir
     global IG
     if IG: return IG
-    sayfa = E.get('FB_PAGE_ID', '911948295568742')
-    try:
-        IG = api(sayfa, {'fields': 'instagram_business_account'})['instagram_business_account']['id']
-    except Exception:
-        for p in api('me/accounts', {'fields': 'instagram_business_account,name'}).get('data', []):
-            if p.get('instagram_business_account'): IG = p['instagram_business_account']['id']; break
-    if not IG: raise RuntimeError('Instagram hesap ID bulunamadı; IG_USER_ID ver')
+    ad = E.get('IG_USERNAME', 'atamertuysaler').lower()
+    for a in gorunen():
+        if str(a.get('username', '')).lower() == ad: IG = a['id']; return IG
+    try:  # yedek: Facebook sayfasına bağlı işletme hesabı
+        IG = api(E.get('FB_PAGE_ID', '911948295568742'), {'fields': 'instagram_business_account'})['instagram_business_account']['id']
+    except Exception as ex: log('sayfa üzerinden bulunamadı:', ex)
+    if not IG: raise RuntimeError(f'@{ad} bu anahtarla görünmüyor; görünen hesaplar: ' + ', '.join('@' + str(a.get('username')) for a in gorunen()))
     return IG
 
 def test():  # sadece okuma: anahtar hangi hesaba ait, günlük paylaşım hakkı ne durumda. Hiçbir şey paylaşmaz.
     print('Adres:', G)
+    print('Anahtarın gördüğü hesaplar:', ', '.join('@' + str(a.get('username')) for a in gorunen()) or '-')
     ig_id()
     j = api(IG, {'fields': 'id,username,name,followers_count,media_count'})
     print('Hesap:', '@' + j.get('username', '?'), '| id', j.get('id'), '| takipçi', j.get('followers_count'), '| gönderi', j.get('media_count'))
