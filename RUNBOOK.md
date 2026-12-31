@@ -8,6 +8,22 @@ Ata'ya sorulacak kimse yok; karar gerekirse en makul yolu seç, `log.md`'ye yaz.
 
 - **DENEME KAPASİTESİ (Ata 7 Ara 13:40: "daha çok takipçi/izlenme/etkileşim getirecekse yapalım" → karar Claude'da):** haftanın en güçlü 1–2 videosu 20 deneme, diğerleri 6–8. 20'nin ~6'sı yeni sesli kanca (HeyGen ~6 kredi/kanca), ~14'ü kredisiz kurgu farkı (ilk kare, uzunluk, sahne sırası, müzik, kapak, hız/renk; tools/deneme_kanca.py + deneme_kurgu.py/hizli.py; deneme_donustur.py hız değiştirdiği için YASAK). Hesap toplamı: 1. hafta günde 2–3 deneme, 2. hafta 4, sonra en fazla 5. ~~Aynı videonun iki versiyonu aynı gün yok~~ (8 Ara'da kaldırıldı, bkz. DENEME STRATEJİSİ v4). "Daha önce paylaştınız" uyarısı görülürse o tür değişikliği bırak.
 
+## YAYIN ÖNCESİ 6 SORU + VİRAL MEKANİZMALAR (Ata 31 Ara 2026: "evet sisteme ekle" — kaynak: X 0xfJuan "20 tricks", vladsvitanko "How Algorithms Decide What Goes Viral")
+Senaryo yazılınca, kurgudan ÖNCE: `python3 tools/yayin_oncesi.py videos/<klasör>` — KALDI ise kurguya geçilmez. Video klasöründe `yayin_meta.json` zorunlu (şablon: videos/_sablon/yayin_meta.json). Senaryo onayında Ata'ya "Kime gönderir" ve "Kapanış kartı" satırları da gösterilir.
+1. İLK 2 SANİYE NET Mİ: ilk cümlede rakam/sonuç, selam yok, ≤12 kelime.
+2. KİME GÖNDERİR: "Bu videoyu izleyen bunu kime DM'den atar?" Cevap yoksa video yapılmaz. Instagram'da takip etmeyenlere erişimde DM'den gönderme en güçlü sinyal. Son cümlelerde açık gönderme çağrısı ("Kredi düşünen birine at").
+3. KAYDEDİLECEK KAPANIŞ KARTI: son 3 sn ekranda kalan 2–4 maddelik özet (rakamlar/kontrol listesi). Kaydetme beğeniden değerli.
+4. DUYGU: hayret / kaygı / haklılık / merak. Hüzün ve kabullenme paylaşılmaz. Korku satmak yok.
+5. SÖZ KARŞILANIYOR MU: kancanın vaadi videoda teslim edilir; tuzak kalıp yok ("sonunda söyleyeceğim", "şok olacaksınız"). Vaadi karşılanmayan kanca "ilgilenmiyorum"/hızlı kaydırma biriktirir, hesabın erişimini düşürür.
+6. TEK CÜMLE: video ≤16 kelimelik tek cümlede özetlenebilmeli; olmuyorsa iki video var.
+EK KURALLAR:
+- TETİKLEYİCİ GÜN: haftada en az 2 video insanların zaten konuştuğu güne bağlanır (refs/tetikleyici_takvim_2027-01.md: 4 Oca TÜİK, 21 Oca PPK, maaş günü, MTV ayı, Cuma kapanışı). O sabah hazır, veriden 1–3 saat içinde yayında.
+- NET TAVIR: uygun videolarda tartışma açan tek cümle (siyaset ve kişiye özel tavsiye yok). Sıralama/liste formatı yorum getirir.
+- PRATFALL: Ata'nın GERÇEK para hatası/tecrübesi güven getirir. Uydurma hikâye kesinlikle yok.
+- FORMAT ÖMRÜ: aynı format en fazla 3 hafta üst üste; radar yeni patlayan formatı söyler.
+- İLK SAAT: yayın kitlenin aktif saatinde; ilk saatteki yorumlara yanıt (DM botu gelince anahtar kelimeyle kapanış kartı DM'den).
+- ÖLÇÜM: her videonun başarısı hesabın son 10 videosunun medyanına göre; 3x üstü olanın yapısı yeni hikâyeyle tekrarlanır.
+
 ## YAYIN YOLU KARARI (Ata 20 Ara 22:43 onayladı) — çelişkide aşağıdaki deneme bölümlerinin ÖNÜNE geçer
 1. Tarihi olan finans konusu (son gün, yeni karar, haber): doğrudan profile (IG REEL + FB/TT/YT). Hız testten değerli.
 2. Tarihi olmayan konu ve niş dışı konu: önce deneme. 2–3 farklı kanca (tarif v4), 1–3 güne yayılır; öne çıkan "herkesle paylaş" ile profile alınır. Hiçbiri tutmazsa konu profile çıkmaz.
