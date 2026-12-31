@@ -179,6 +179,13 @@ def test():  # sadece okuma: anahtar hangi hesaba ait, günlük paylaşım hakk�
         print('Son 24 saat paylaşım:', d.get('quota_usage'), '/', (d.get('config') or {}).get('quota_total'))
     except Exception as ex:
         print('Paylaşım hakkı okunamadı (izin eksik olabilir):', ex)
+    try:
+        m = api(f'{IG}/media', {'fields': 'id,media_product_type,timestamp', 'limit': 1}).get('data', [])
+        if m:
+            ins = api(f"{m[0]['id']}/insights", {'metric': 'reach,saved,shares,views'}).get('data', [])
+            print('İstatistik izni: VAR (son gönderi:', ', '.join(f"{x['name']}={x['values'][0]['value']}" for x in ins), ')')
+    except Exception as ex:
+        print('İstatistik izni: YOK ya da eksik →', str(ex)[:200])
     print('TEST TAMAM — hiçbir şey paylaşılmadı.')
 
 if __name__ == '__main__' and '--test' in sys.argv:
