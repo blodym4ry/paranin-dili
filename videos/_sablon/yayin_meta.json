@@ -1,11 +1,16 @@
 {
   "kime_gonderir": "",
   "gonder_cagrisi": "",
-  "kapanis_karti": ["", ""],
+  "kapanis_karti": [
+    "",
+    ""
+  ],
   "duygu": "hayret",
   "soz": "",
   "tek_cumle": "",
   "tetikleyici": "yok",
   "tavir": "",
-  "format": ""
+  "format": "",
+  "kanca_turu": "gizli_para",
+  "ilk_kare": "ekstre satırı, kesinti tutarı kırmızı daire"
 }

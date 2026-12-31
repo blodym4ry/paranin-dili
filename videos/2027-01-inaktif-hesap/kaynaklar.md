@@ -1,0 +1,3 @@
+- TCMB Ücretler Tebliği md.13: vadesiz/vadeli mevduat hesabının açılışı, işletilmesi, işletime hazır tutulması, saklama için ücret alınamaz. md.5(3): her ücret için onay, ispatı yoksa onay yok sayılır. md.7(1): artış 30 gün önce bildirilir, 15 gün vazgeçme hakkı. (aynı PDF)
+- "İnaktif hesap yönetim ücreti" haberi (30 gün işlemsiz + eşik altı bakiye): urfanatik.com, 17.01.2026, TGRT Haber kaynaklı; banka adı ve tutar yok.
+- DİKKAT: Bir bankanın bu ücreti hangi gerekçeyle aldığını doğrulayamadım. Senaryo "dayanağı tartışmalı, itiraz et" diyor, "yasadışı" demiyor. Karar Hakem Heyeti'nin. Üretimden önce bir bankanın güncel tarifesinde bu kalem aranacak; bulunamazsa video "hesap işletim ücreti" genel açısına çevrilir.

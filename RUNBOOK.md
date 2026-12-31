@@ -22,6 +22,8 @@ EK KURALLAR:
 - PRATFALL: Ata'nın GERÇEK para hatası/tecrübesi güven getirir. Uydurma hikâye kesinlikle yok.
 - FORMAT ÖMRÜ: aynı format en fazla 3 hafta üst üste; radar yeni patlayan formatı söyler.
 - İLK SAAT: yayın kitlenin aktif saatinde; ilk saatteki yorumlara yanıt (DM botu gelince anahtar kelimeyle kapanış kartı DM'den).
+- KANCA TÜRÜ (swipe 31 Ara, refs/swipe_2026-12-31.md, 37 reel/34 hesap): üst üçte birde "gizli para / bedava hak" 6/12 ve "herkes yapıyor ama işe yaramıyor / senden habersiz" 3/12; "haber/makro/kurum açıklaması" 0/12 (altta 6/13). Haber konusu bile olsa kanca "senin cebinden ne gidiyor / ne geri alırsın" diye kurulur. Kelime sayısı, soru, rakam ayırt etmiyor; konu ayırt ediyor.
+- İLK KARE KALIP KIRICI: ilk karede somut nesne (tablo, ekstre, telefon ekranı, banknot). Sadece konuşan kafa yok; avatar alt yarıda, üst yarıda nesne/veri kartı. yayin_meta.json'da "kanca_turu" ve "ilk_kare" zorunlu.
 - ÖLÇÜM: her videonun başarısı hesabın son 10 videosunun medyanına göre; 3x üstü olanın yapısı yeni hikâyeyle tekrarlanır.
 
 ## YAYIN YOLU KARARI (Ata 20 Ara 22:43 onayladı) — çelişkide aşağıdaki deneme bölümlerinin ÖNÜNE geçer

@@ -16,7 +16,9 @@ yayin_meta.json örneği (videos/_sablon/yayin_meta.json):
   "tek_cumle": "Emekli zammı 4 Ocak'ta belli oluyor, tahmin %18.",  # 5) videonun tek cümlelik özeti (≤16 kelime)
   "tetikleyici": "4 Ocak TÜİK enflasyon",                    # 6) bağlandığı gün/an (yoksa "yok" — haftada en az 2 video bağlı olmalı)
   "tavir": "Bu faizle kredi çeken zarar eder.",              # isteğe bağlı: tartışma açan net cümle (siyaset/kişisel tavsiye yok)
-  "format": "sayac-liste"                                    # radar format adı; aynı format 3 haftadan fazla üst üste olmaz
+  "format": "sayac-liste",                                   # radar format adı; aynı format 3 haftadan fazla üst üste olmaz
+  "kanca_turu": "gizli_para",                                # 7) gizli_para | ise_yaramiyor | habersiz | tablo | haber (swipe 31 Ara: haber 0/12 üstte)
+  "ilk_kare": "ekstre satırı, kesinti tutarı kırmızı daire"  # 8) ilk karede görünen SOMUT nesne; "konuşan kafa" tek başına olmaz
 }
 """
 import sys, os, re, json
@@ -24,6 +26,7 @@ import sys, os, re, json
 YASAK_DUYGU = {'hüzün', 'huzun', 'kabullenme', 'umutsuzluk'}
 GECERLI_DUYGU = {'hayret', 'kaygı', 'kaygi', 'haklılık', 'haklilik', 'merak', 'öfke', 'ofke', 'heyecan', 'güven', 'guven'}
 TUZAK = ['sonunda söyleyeceğim', 'sonuna kadar izle', 'kimse bilmiyor ama', 'şok olacaksınız', 'inanamayacaksınız', 'herkes yanılıyor']
+KANCA_TURLERI = {'gizli_para', 'ise_yaramiyor', 'habersiz', 'tablo', 'haber'}
 TR = str.maketrans('İIŞĞÜÖÇ', 'iışğüöç')
 
 def low(s): return s.translate(TR).lower()
@@ -70,6 +73,16 @@ def main(klasor):
     tc = m.get('tek_cumle', '').strip()
     if not tc: sorun.append('6) "tek_cumle" boş — tek cümlede anlatılamıyorsa iki video var demektir')
     elif len(tc.split()) > 16: sorun.append(f'6) Tek cümle {len(tc.split())} kelime (≤16)')
+
+    # 7) Kanca türü (refs/swipe_2026-12-31.md): gizli para / işe yaramıyor üstte, haber altta
+    kt = low(m.get('kanca_turu', ''))
+    if kt not in KANCA_TURLERI: sorun.append('7) "kanca_turu" yok/tanımsız (gizli_para|ise_yaramiyor|habersiz|tablo|haber)')
+    elif kt == 'haber': uyari.append('7) Kanca türü "haber": swipe\'ta 2–4x\'te kaldı. Haberi "senin cebine ne oluyor"a çevir (gizli_para/habersiz)')
+
+    # 8) İlk kare somut nesne mi (kalıp kırıcı)
+    ik = low(m.get('ilk_kare', ''))
+    if not ik.strip(): sorun.append('8) "ilk_kare" boş: ilk karede görünen somut nesneyi yaz (tablo, ekstre, telefon...)')
+    elif re.fullmatch(r'\s*(konuşan kafa|avatar|yüz|talking head)\s*', ik): sorun.append('8) İlk kare sadece konuşan kafa: üstte somut nesne/veri kartı olmalı')
 
     # Ek: cümle uzunluğu, tetikleyici, tavır
     uzun = [c for c in cumleler if len(c.split()) > 14]

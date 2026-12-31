@@ -1,0 +1,5 @@
+- TCMB Finansal Tüketicilerden Alınacak Ücretler Tebliği, güncel hali (18/12/2026, 2026/15 ile güncellenmiş): md.11(3) banka/sanal karttan yıllık ücret yok; md.11(4) ek kart ≤ %50; md.11(6) 180 gün hareketsiz kart, hareketsizken yıllık ücret yansıtılamaz; md.11(7) tahsil edilemeyen ücrete faiz, icra, KKB bildirimi yok.
+  https://www.tcmb.gov.tr/wps/wcm/connect/989f1997-5a78-4aa3-99f7-ae816978999d/2026-15%2Bsay%C4%B1l%C4%B1%2BFT%2BTebli%C4%9Fi-18%2BAral%C4%B1k%2B2026.pdf
+- Aidat tutarı (Ekim 2026): Akbank Axess Klasik 1.190, Garanti Bonus 1.101, Yapı Kredi Worldcard 1.107, İş Visa Klasik 1.114 TL. https://www.karekod.org/blog/kredi-karti-aidatlari/  (üretim günü bankaların tarifelerinden yeniden kontrol; Ocak zammı olabilir)
+- TÜDER: 180 gün kullanılmayan karttan aidat alınamaz. https://finans.mynet.com/haber/detay/ekonomi/kredi-karti-aidatlarina-yuzde-70-zam-geldi/561882.md/
+- Not: banka-iade (16 Ara) videosu "hiç kullanılmamış kart"ı anlattı; bu video "kullanılmış ama 6 aydır duran kart". Çakışma yok, tema aynı (en iyi temamız).

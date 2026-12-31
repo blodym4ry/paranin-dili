@@ -358,3 +358,5 @@
 - 27 Ara 20:40 Ata: 'kafam görsellerde sığmıyor'. Kapak: kemerli portre çerçeve (kit/foto_onayli/portre, baş üstü boşluk), kapanış yuvarlağı da portre. public/karusel/2027-01-p2. Metricool güncel ID: karusel 488519841, 488519868, 488519899, 488519939, 488519967, 488520000; promo hikâyeler 488520022 (28a), 488520060 (29a), 488520098 (31a), 488520121 (2a), 488520150 (4b), 488520186 (6a). Diğer hikâye ID'leri 20:17 satırındaki gibi.
 
 - 2026-12-29 radar: 103 hesap, 9 yeni patlayan (refs/klon_kuyrugu_2026-12-29.md). Instagram CSP eval engelliyor → pd_scan blob script ile yüklendi. Downloads klasörü oturuma bağlı değildi → veri sekmeden okundu, Downloads/pd_tarama.json silinemedi. Takipçi ayrıştırması bazı hesaplarda bozuk (f<1000) → eski değer korundu.
+
+- 2026-12-31 19:45 ig-viral swipe (37 reel) + 3 senaryo (promosyon-nakit, hareketsiz-kart, inaktif-hesap) yayin_oncesi GEÇTİ. yayin_oncesi.py: kanca_turu + ilk_kare zorunlu. Ses/avatar Ata onayına kadar yok.

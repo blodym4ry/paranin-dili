@@ -1,0 +1,18 @@
+{
+  "kime_gonderir": "çekmecesinde kullanmadığı kartı olan anne, baba, arkadaş",
+  "gonder_cagrisi": "Çekmecesinde unuttuğu kartı olan birine at.",
+  "kapanis_karti": [
+    "180 gün = hareketsiz",
+    "Aidat yansıtılamaz",
+    "Ek kart: en fazla %50",
+    "İtiraz → Hakem Heyeti"
+  ],
+  "duygu": "haklılık",
+  "soz": "kullanmadığın karttan aidat kesilemeyeceği ve nasıl itiraz edileceği",
+  "tek_cumle": "180 gün kullanılmayan karttan aidat kesilemez, kesildiyse itiraz et.",
+  "tetikleyici": "yok",
+  "tavir": "Kullanmadığın karta aidat ödüyorsan bankaya bağış yapıyorsun.",
+  "format": "kural-kart",
+  "kanca_turu": "gizli_para",
+  "ilk_kare": "çekmecede tozlu kredi kartı, üstünde kırmızı 'AİDAT' etiketi üstü çizili"
+}

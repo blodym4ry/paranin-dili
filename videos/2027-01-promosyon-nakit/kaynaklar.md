@@ -1,0 +1,5 @@
+- Banka banka nakit/toplam tablo, 21.12.2026: gazetevatan.com (Şekerbank 12/35, Akbank 15/35, ING 15/32, Yapı Kredi 15/30, DenizBank 12/30, Garanti 15/25, İş 15/25, QNB 20/20, Halkbank 12/15,5, Ziraat 12/12, VakıfBank 12/12 bin TL).
+- Şekerbank 35 bin içinde 12 bin temel promosyon: 24saatgazetesi.com, 18.12.2026.
+- SGK-banka 3 yıllık protokol Mart 2027'de bitiyor: sozcu.com.tr.
+- ZORUNLU: Ocak zammından sonra (4 Ocak TÜİK) kampanyalar değişecek; tablo üretim günü bankaların kendi sitelerinden yeniden alınır. Bazı kampanyalar 31 Aralık'ta bitti.
+- Banka adı vermek karşılaştırma, tavsiye değil. Ekranda "Kampanya tarihleri değişebilir, bankanın sitesinden kontrol et" notu.

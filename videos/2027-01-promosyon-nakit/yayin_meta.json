@@ -1,0 +1,18 @@
+{
+  "kime_gonderir": "emekli anne, baba, akraba",
+  "gonder_cagrisi": "Emekli annene, babana at, kafası karışmasın.",
+  "kapanis_karti": [
+    "Nakit sütununa bak",
+    "En yüksek nakit: 20 bin",
+    "3 yıl taahhüt",
+    "Protokol Mart 2027'de bitiyor"
+  ],
+  "duygu": "hayret",
+  "soz": "ilan edilen promosyonun ne kadarının nakit olduğu",
+  "tek_cumle": "Emekli promosyonunda büyük rakam değil, nakit kısmı önemli.",
+  "tetikleyici": "Ocak emekli zammı (3–4 Ocak) sonrası promosyon güncellemeleri",
+  "tavir": "Puanla verilen promosyon, promosyon değil reklamdır.",
+  "format": "tablo",
+  "kanca_turu": "tablo",
+  "ilk_kare": "tam ekran tablo: banka | nakit | toplam, nakit sütunu altın renkte"
+}

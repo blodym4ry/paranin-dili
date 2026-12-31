@@ -2,6 +2,10 @@
 İşaretler: `[ ]` sırada · `[x] tarih slug` yapıldı · `[~] neden` atlandı. Ata dönünce bu listeyi yeniden sıralayabilir.
 Kanıt = rakip reelin kendi hesap medyanına göre kaç kat izlendiği (outlier). Hook = tools/hookscore_tr.py puanı.
 
+<!-- 31 Ara 2026 — ig-viral swipe (refs/swipe_2026-12-31.md): "gizli para / habersiz kesinti" üstte, haber altta. Ata 19:38 "olur ... her şeyi yapalım". Senaryolar hazır, Ata onayı bekliyor. Bu blok listenin EN ÖNÜNDE. -->
+- [ ] ONAY BEKLİYOR 9 Oca 18:15 2027-01-promosyon-nakit — "35 bin liralık emekli promosyonunun sadece 12 bini nakit." hook 84 — tablo formatı — tablo 5-8 Oca arası yeniden alınacak — TRIAL_REEL
+- [ ] ONAY BEKLİYOR 10 Oca 18:15 2027-01-hareketsiz-kart — "6 aydır kullanmadığın karta neden 1.100 lira aidat ödüyorsun?" hook ~90 — TRIAL_REEL
+- [ ] ONAY BEKLİYOR 11 Oca 18:15 2027-01-inaktif-hesap — "30 gün işlem yapmadın diye vadesiz hesabından ücret mi kesiliyor?" hook 80 — banka tarifesinde kalem doğrulanmadan çekilmez — TRIAL_REEL
 - [x] 2026-10-20 2026-10-24-altin-reel-faiz — Altın neden düştü: ABD reel faizi + 2013 (YouTube kaynak analizi, Ata'nın isteği)
 - [x] 2026-10-20 2026-10-26-para-pahalandi — Kredi faizin neden düşmüyor: dünyada para pahalandı, 3 halkalı zincir
 <!-- 20 Eki: Ata'nın isteğiyle yeni konu araştırması. Sıra = otomatik slot sırası (9 Kas'tan itibaren). Puanlar 1-10: V=viral/paylaşım, İ=izlenme, E=etkileşim, T=takipçi. Rakamlar üretim günü YENİDEN doğrulanacak. -->
