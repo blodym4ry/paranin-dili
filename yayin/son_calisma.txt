@@ -1,0 +1,6 @@
+Adres: https://graph.facebook.com/v23.0
+Anahtarın gördüğü hesaplar: @atamertuysaler
+Hesap: @atamertuysaler | id 17841401385437972 | takipçi 25309 | gönderi 170
+Son 24 saat paylaşım: 0 / 100
+İstatistik izni: YOK ya da eksik → 400 {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AA9XaF6JOQQrN21Z4VkMfmO"}}
+TEST TAMAM — hiçbir şey paylaşılmadı.
