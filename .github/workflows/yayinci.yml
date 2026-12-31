@@ -1,24 +1,27 @@
-# Paranın Dili otomatik yayıncı (Metricool yerine, ücretsiz). 10 dakikada bir yayin/kuyruk.json'a bakar.
-# Gizli anahtar: Settings > Secrets and variables > Actions > IG_TOKEN (zorunlu), IG_USER_ID (isteğe bağlı).
-# Canlıya almak için: Settings > Secrets and variables > Actions > Variables > DRY_RUN = 0
+# Paranın Dili otomatik yayıncı (Metricool yerine, ücretsiz).
+# GitHub'ın zamanlayıcısı bu repoda saatlerce gecikebildiği için asıl çalışma "dongu" modudur:
+# tek iş ~5,5 saat boyunca 3 dakikada bir kuyruğa bakar, bitince kendini yeniden başlatır.
+# Zamanlayıcı (cron) sadece döngü bir sebeple durursa yeniden başlatmak içindir.
+# Gizli anahtar: Settings > Secrets and variables > Actions > IG_TOKEN. Canlı: Variables > DRY_RUN = 0
 name: yayinci
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       mod:
-        description: 'test = sadece okuma, once = bir tur'
+        description: 'test = sadece okuma, once = bir tur, dongu = 5,5 saat sürekli'
         default: test
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: yayinci
   cancel-in-progress: false
 jobs:
   yayinla:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,18 +42,30 @@ jobs:
           KUYRUK_YOLU: yayin/kuyruk.json
           DB_YOLU: yayin/yayin.sqlite
           DURUM_YOLU: yayin/yayin_durum.json
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ -z "$IG_TOKEN" ]; then echo "IG_TOKEN gizli anahtarı henüz eklenmedi, bekleniyor"; exit 0; fi
-          MOD="${{ github.event.inputs.mod || 'once' }}"
-          if [ "$MOD" = "test" ]; then python3 -I dm/macmini/yayinci.py --test 2>&1 | tee yayin/son_calisma.txt; exit ${PIPESTATUS[0]}; fi
-          python3 -I dm/macmini/yayinci.py --once
-      - name: Durumu kaydet
-        if: always()
-        run: |
           git config user.name "yayinci-bot"
           git config user.email "yayinci-bot@users.noreply.github.com"
-          git add yayin/yayin.sqlite yayin/yayin_durum.json yayin/son_calisma.txt 2>/dev/null || true
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "yayın durumu" -q
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
-          exit 1
+          kaydet() {
+            git add yayin/yayin.sqlite yayin/yayin_durum.json 2>/dev/null || true
+            git diff --cached --quiet && return 0
+            git commit -qm "yayın durumu"
+            for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && return 0; sleep 5; done
+            echo "UYARI: durum kaydedilemedi"
+          }
+          MOD="${{ github.event.inputs.mod || 'dongu' }}"
+          if [ "$MOD" = "test" ]; then
+            python3 -I dm/macmini/yayinci.py --test 2>&1 | tee yayin/son_calisma.txt; r=${PIPESTATUS[0]}
+            git add yayin/son_calisma.txt; kaydet; exit $r
+          fi
+          if [ "$MOD" = "once" ]; then python3 -I dm/macmini/yayinci.py --once; kaydet; exit 0; fi
+          # dongu: ~5,5 saat, 3 dakikada bir
+          BIT=$(( $(date +%s) + 19800 ))
+          while [ $(date +%s) -lt $BIT ]; do
+            git pull --rebase -q || true          # kuyruktaki son değişiklikleri al
+            python3 -I dm/macmini/yayinci.py --once || echo "tur hata verdi, devam"
+            kaydet
+            sleep 180
+          done
+          gh api -X POST repos/${{ github.repository }}/actions/workflows/yayinci.yml/dispatches -f ref=main -f 'inputs[mod]=dongu' && echo "döngü yeniden başlatıldı"
