@@ -16,7 +16,7 @@ permissions:
   contents: write
   actions: write
 concurrency:
-  group: yayinci
+  group: yayinci-${{ github.event.inputs.mod == 'test' && 'test' || 'yayin' }}
   cancel-in-progress: false
 jobs:
   yayinla:
