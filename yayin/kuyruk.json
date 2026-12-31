@@ -1,1 +1,424 @@
-{"aciklama":"Otomatik yayıncı kuyruğu (dm/macmini/yayinci.py okur). zaman: Europe/Istanbul. tur: POST|CAROUSEL|STORY|REEL|TRIAL_REEL","paylasimlar":[]}
+{
+ "aciklama": "Otomatik yayıncı kuyruğu (.github/workflows/yayinci.yml 10 dk'da bir okur). zaman: Europe/Istanbul. tur: POST|CAROUSEL|STORY|REEL|TRIAL_REEL. 31 Ara'da Metricool'dan taşındı; medya Metricool'un herkese açık dosyalarında (Metricool'daki paylaşımlar SİLİNMEZ, taslağa çekilir).",
+ "paylasimlar": [
+  {
+   "id": "mc488519899",
+   "zaman": "2026-12-31T12:00",
+   "tur": "CAROUSEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-8366797667310090156.png",
+    "https://static.metricool.com/planner/202612/7491089-file-1664044382891467859.png",
+    "https://static.metricool.com/planner/202612/7491089-file-4266130745222516728.png",
+    "https://static.metricool.com/planner/202612/7491089-file-10842177304295558821.png",
+    "https://static.metricool.com/planner/202612/7491089-file-2872280077506981307.png",
+    "https://static.metricool.com/planner/202612/7491089-file-11882830333054364264.png",
+    "https://static.metricool.com/planner/202612/7491089-file-14465234618110422606.png",
+    "https://static.metricool.com/planner/202612/7491089-file-924552047858631307.png",
+    "https://static.metricool.com/planner/202612/7491089-file-2013764051452539676.png"
+   ],
+   "aciklama": "Ocak'ta 6 rakam değişiyor: asgari ücret, trafik cezaları, MTV ve harçlar, mevduat güvencesi, emekli ve memur zammı.\n\n📌 Bunu, emekli anne babası olan arkadaşına gönder.\n\nKaynak: ÇSGB (22 Ara), VUK Tebliğ 599, TMSF 2026/880, TÜİK. Kesin zam oranları 4 Ocak'ta.\n\n#paradosyası #2027 #asgariücret #emeklizammı #paranındili",
+   "ilk_yorum": "Hangisi seni en çok etkiliyor? Numarasını yaz 👇",
+   "kaynak": "metricool 488519899 / uuid 8844365422346125655"
+  },
+  {
+   "id": "mc488520098",
+   "zaman": "2026-12-31T12:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-8988177117914247637.png"
+   ],
+   "kaynak": "metricool 488520098 / uuid -7033128450226567724"
+  },
+  {
+   "id": "mc466931588",
+   "zaman": "2026-12-31T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-690824226757763947.mp4"
+   ],
+   "aciklama": "Dedenin kahvehanesi kapandı, yerine iki yüz liralık latte satan bir kafe açıldı. 📌 Bunu, kafe açmayı düşünen arkadaşına gönder.\n\n• Kayıtlı yeme-içme iş yeri sayısı 2010'da 62 bin, 2025'te 159 bin.\n• Türkiye'de oluşan her 12 yeni kayıtlı işten biri artık bir kafe ya da lokantada.\n• Zincirlerde latte 195–290 TL; içindeki kahve çekirdeğinin maliyeti 20 TL civarında. Ama kira, personel ve makine aradaki farkı hızla yiyor.\n• En düşük gelir grubu, yüksek fiyatlar yüzünden 2016'dan beri kafelerden uzaklaşıyor.\n• Ticaret Bakanlığı verilerine göre yılın ilk dört ayında 3.000'den fazla kahvehane kapandı.\n\nKaynaklar: TEPAV, \"Cafe Latte Ekonomisi: Bir Fincanda İki Türkiye\" (Ağustos 2026); Ticaret Bakanlığı (Haziran 2026 haberleri); zincir fiyatları Kasım 2026. Maliyet yaklaşıktır.\n\n#kafe #kahve #ekonomi #girişimcilik #paranindili",
+   "ilk_yorum": "Senin sokağında kaç kafe var? Yaz 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-10755861509296561337.jpeg",
+   "kaynak": "metricool 466931588 / uuid 7925668706728362675"
+  },
+  {
+   "id": "mc466931554",
+   "zaman": "2026-12-31T17:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-16682685664581667797.mp4"
+   ],
+   "aciklama": "Sana yazılım öğren dediler. Web geliştiriciliği şimdi %22 küçülüyor.\n\n📌 Bunu, işini kaybetmekten korkan arkadaşına gönder.\n\nKaynak: WEF Future of Jobs Report 2027.\n\n#meslekler #yapayzeka #gelecekmeslekleri #paranindili",
+   "ilk_yorum": "Sana da yazılım öğren diyen oldu mu? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-16615958612732740790.jpeg",
+   "kaynak": "metricool 466931554 / uuid 6737381205513685089"
+  },
+  {
+   "id": "mc488488725",
+   "zaman": "2026-12-31T20:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-5775527308537072367.png"
+   ],
+   "kaynak": "metricool 488488725 / uuid -6379114014877855964"
+  },
+  {
+   "id": "mc488488751",
+   "zaman": "2027-01-01T12:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-8203658084693391161.png"
+   ],
+   "kaynak": "metricool 488488751 / uuid -4333058808242747238"
+  },
+  {
+   "id": "mc466931645",
+   "zaman": "2027-01-01T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-2622755239673887098.mp4"
+   ],
+   "aciklama": "Neden her köşeye bir kafe açılıyor? Cevap kahvede değil.\n\n📌 Bunu, kafe açmayı düşünen arkadaşına gönder.\n\nKaynak: TEPAV, Cafe Latte Ekonomisi (2026).\n\n#kafe #kahve #ekonomi #paranindili",
+   "ilk_yorum": "Sence neden her yerde kafe açılıyor? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-1521327323894585733.jpeg",
+   "kaynak": "metricool 466931645 / uuid -4413435547993290331"
+  },
+  {
+   "id": "mc488488772",
+   "zaman": "2027-01-01T20:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-14706765811186602798.png"
+   ],
+   "kaynak": "metricool 488488772 / uuid -1627069746373639881"
+  },
+  {
+   "id": "mc465702910",
+   "zaman": "2027-01-01T21:00",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-13911276266190537950.mp4"
+   ],
+   "aciklama": "5 milyon emeklinin eline geçen para, asıl maaşı değil.\n\n📌 Bunu, taban maaş alan emekli anne babası olan arkadaşına gönder.\n\n#emeklizammı #tabanmaaş #emekli #paranindili",
+   "ilk_yorum": "Kök maaş diye bir şey olduğunu biliyor muydun? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-11502685016099539098.jpeg",
+   "kaynak": "metricool 465702910 / uuid -4429235515707142701"
+  },
+  {
+   "id": "mc488519939",
+   "zaman": "2027-01-02T12:00",
+   "tur": "CAROUSEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-985988201983591944.png",
+    "https://static.metricool.com/planner/202612/7491089-file-1808695654870628043.png",
+    "https://static.metricool.com/planner/202612/7491089-file-11210138733041509687.png",
+    "https://static.metricool.com/planner/202612/7491089-file-18131427467147753103.png",
+    "https://static.metricool.com/planner/202612/7491089-file-3010565342006547960.png",
+    "https://static.metricool.com/planner/202612/7491089-file-9213354240148330105.png",
+    "https://static.metricool.com/planner/202612/7491089-file-17571623123543110992.png",
+    "https://static.metricool.com/planner/202612/7491089-file-3787982829050685556.png"
+   ],
+   "aciklama": "1 ons altın = 86 ons gümüş. Bu oran son 26 yılın %89'unda daha düşüktü. Tarih ne yaptı?\n\nVeri: altın ve gümüş vadeli günlük kapanışlar, 2000–2026. Geçmiş getiri geleceği göstermez, yatırım tavsiyesi değildir.\n\n#paradosyası #altın #gümüş #paranındili",
+   "ilk_yorum": "Altın mı gümüş mü? 👇",
+   "kaynak": "metricool 488519939 / uuid -2052291755003196044"
+  },
+  {
+   "id": "mc488520121",
+   "zaman": "2027-01-02T12:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-15331416474526525414.png"
+   ],
+   "kaynak": "metricool 488520121 / uuid -349328483363634167"
+  },
+  {
+   "id": "mc466931686",
+   "zaman": "2027-01-02T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-11363102833748563613.mp4"
+   ],
+   "aciklama": "İki yüz liralık lattenin içindeki kahve, yirmi lira.\n\n📌 Bunu, kafe açmayı düşünen arkadaşına gönder.\n\nMaliyet yaklaşıktır; kira, personel ve makine dahil değildir.\n\n#kafe #kahve #latte #paranindili",
+   "ilk_yorum": "En son kaç liraya latte içtin? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-1706147669584500392.jpeg",
+   "kaynak": "metricool 466931686 / uuid 2341111211286547016"
+  },
+  {
+   "id": "mc488489528",
+   "zaman": "2027-01-02T20:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-5837407301530658290.png"
+   ],
+   "kaynak": "metricool 488489528 / uuid -562134934649748600"
+  },
+  {
+   "id": "mc465702927",
+   "zaman": "2027-01-02T21:00",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-17524447893147354526.mp4"
+   ],
+   "aciklama": "Ocak'ta emekliye zam geliyor, ama 5 milyon kişinin maaşı aynı kalabilir.\n\n📌 Bunu, taban maaş alan emekli anne babası olan arkadaşına gönder.\n\n#emeklizammı #tabanmaaş #emekli #paranindili",
+   "ilk_yorum": "Sence Meclis bu sefer ne zaman kanun çıkarır? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-11304745612651128631.jpeg",
+   "kaynak": "metricool 465702927 / uuid -1868763934810223215"
+  },
+  {
+   "id": "mc488489553",
+   "zaman": "2027-01-03T12:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-15390663815111915449.png"
+   ],
+   "kaynak": "metricool 488489553 / uuid 4415423059241156975"
+  },
+  {
+   "id": "mc466931735",
+   "zaman": "2027-01-03T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-10759940795981206467.mp4"
+   ],
+   "aciklama": "Mahallendeki terzi kapandı, yerine bir kafe açıldı. Karşısında bir tane daha var.\n\n📌 Bunu, kafe açmayı düşünen arkadaşına gönder.\n\nKaynak: TEPAV, Cafe Latte Ekonomisi (2026).\n\n#kafe #kahve #ekonomi #paranindili",
+   "ilk_yorum": "Senin mahallende en son ne kapandı, yerine ne açıldı? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-8783750291037905575.jpeg",
+   "kaynak": "metricool 466931735 / uuid -1080200015812278142"
+  },
+  {
+   "id": "mc488489584",
+   "zaman": "2027-01-03T20:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-7721933213160987457.png"
+   ],
+   "kaynak": "metricool 488489584 / uuid 5361856682993339335"
+  },
+  {
+   "id": "mc465702936",
+   "zaman": "2027-01-03T21:00",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-1231130181775195599.mp4"
+   ],
+   "aciklama": "Emekliysen ve en düşük maaşı alıyorsan, zam kök maaşına ekleniyor.\n\n📌 Bunu, taban maaş alan emekli anne babası olan arkadaşına gönder.\n\n#emeklizammı #tabanmaaş #emekli #paranindili",
+   "ilk_yorum": "Zammın kök maaşa eklendiğini biliyor muydun? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-7919992811374623433.jpeg",
+   "kaynak": "metricool 465702936 / uuid 9217822302066397035"
+  },
+  {
+   "id": "mc488489606",
+   "zaman": "2027-01-04T09:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-193509030081452163.png"
+   ],
+   "kaynak": "metricool 488489606 / uuid -2895388066944302549"
+  },
+  {
+   "id": "mc488519967",
+   "zaman": "2027-01-04T12:00",
+   "tur": "CAROUSEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-1016716764868544556.png",
+    "https://static.metricool.com/planner/202612/7491089-file-11449275775339743084.png",
+    "https://static.metricool.com/planner/202612/7491089-file-18223294583857896801.png",
+    "https://static.metricool.com/planner/202612/7491089-file-5149556295881180991.png",
+    "https://static.metricool.com/planner/202612/7491089-file-10411679694738961736.png",
+    "https://static.metricool.com/planner/202612/7491089-file-7073911905688000783.png",
+    "https://static.metricool.com/planner/202612/7491089-file-16697975612292144466.png"
+   ],
+   "aciklama": "Mevduat faizinin hepsi senin değil. Banka faizi yatırmadan önce ne kadar kesiyor?\n\nÖrnek hesap: 100.000 TL, 32 gün, yıllık brüt %43. Kaynak: GVK Geçici 67, CB kararı. Yatırım tavsiyesi değildir.\n\n#paradosyası #mevduat #stopaj #paranındili",
+   "ilk_yorum": "Vadeli hesabın kaç günlük? 👇",
+   "kaynak": "metricool 488519967 / uuid 147556984855545673"
+  },
+  {
+   "id": "mc488520150",
+   "zaman": "2027-01-04T12:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-7828993496929952004.png"
+   ],
+   "kaynak": "metricool 488520150 / uuid -7899250233139575939"
+  },
+  {
+   "id": "mc466931781",
+   "zaman": "2027-01-04T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-7476071905261240504.mp4"
+   ],
+   "aciklama": "Kafeler dolu sanıyorsun, ama dar gelirli kesim kafelerden giderek uzaklaşıyor.\n\n📌 Bunu, kafe açmayı düşünen arkadaşına gönder.\n\nKaynak: TEPAV, Cafe Latte Ekonomisi (2026).\n\n#kafe #kahve #ekonomi #paranindili",
+   "ilk_yorum": "Kafeye gitmeyi azalttın mı? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-12927908417204294378.jpeg",
+   "kaynak": "metricool 466931781 / uuid -109166380190512098"
+  },
+  {
+   "id": "mc465702951",
+   "zaman": "2027-01-04T21:00",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-15887798244590384853.mp4"
+   ],
+   "aciklama": "Babanın maaşı 23 bin görünüyor. Kök maaşı ise 9 bin olabilir.\n\n📌 Bunu, taban maaş alan emekli anne babası olan arkadaşına gönder.\n\n#emeklizammı #tabanmaaş #emekli #paranindili",
+   "ilk_yorum": "Babanın kök maaşı kaç, hiç sordun mu? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-5894274336472750738.jpeg",
+   "kaynak": "metricool 465702951 / uuid 1075559887181070457"
+  },
+  {
+   "id": "mc488489657",
+   "zaman": "2027-01-05T12:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-14309262653377589910.png"
+   ],
+   "kaynak": "metricool 488489657 / uuid 5901423334601998915"
+  },
+  {
+   "id": "mc466931810",
+   "zaman": "2027-01-05T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-16076543290103517826.mp4"
+   ],
+   "aciklama": "Kafe açmayı düşünüyorsan, iki yüz liralık lattenin sadece yirmi lirası kahve.\n\n📌 Bunu, kafe açmayı düşünen arkadaşına gönder.\n\nMaliyet yaklaşıktır; kira, personel ve makine dahil değildir.\n\n#kafe #kahve #girişimcilik #paranindili",
+   "ilk_yorum": "Kafe açmayı hiç düşündün mü? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-11289530701699290903.jpeg",
+   "kaynak": "metricool 466931810 / uuid -2012476919596627622"
+  },
+  {
+   "id": "mc488489686",
+   "zaman": "2027-01-05T20:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-18192843731257568232.png"
+   ],
+   "kaynak": "metricool 488489686 / uuid 5267168085287715967"
+  },
+  {
+   "id": "mc488520000",
+   "zaman": "2027-01-06T12:00",
+   "tur": "CAROUSEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-330448499634759461.png",
+    "https://static.metricool.com/planner/202612/7491089-file-10226825527963281979.png",
+    "https://static.metricool.com/planner/202612/7491089-file-9270156997965803356.png",
+    "https://static.metricool.com/planner/202612/7491089-file-6588750162290458116.png",
+    "https://static.metricool.com/planner/202612/7491089-file-11001431141003734763.png",
+    "https://static.metricool.com/planner/202612/7491089-file-3086350824155776001.png",
+    "https://static.metricool.com/planner/202612/7491089-file-11010370786392800432.png"
+   ],
+   "aciklama": "Kredi faizi %5 değil, %61. Banka krediyi aylık, mevduatı yıllık söyler. Aynı birime çevirdik.\n\nKaynak: TCMB PPK özeti (4 Aralık haftası ortalamaları). \"12 ile çarp\" kaba hesaptır, bileşik değildir. Yatırım tavsiyesi değildir.\n\n#paradosyası #kredi #faiz #paranındili",
+   "ilk_yorum": "Son kredi teklifinde aylık oran kaçtı? 👇",
+   "kaynak": "metricool 488520000 / uuid 4296249855398726065"
+  },
+  {
+   "id": "mc488520186",
+   "zaman": "2027-01-06T12:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-16297326320539154192.png"
+   ],
+   "kaynak": "metricool 488520186 / uuid 7531159883532289650"
+  },
+  {
+   "id": "mc467576823",
+   "zaman": "2027-01-06T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-189575081175536718.mp4"
+   ],
+   "aciklama": "Amerika faizi artırdı, Türkiye indirdi. Faturayı ise sen ödüyorsun.\n📌 Bunu, kredi için faizlerin düşmesini bekleyen arkadaşına gönder.\n\nYatırım tavsiyesi değildir.\n\n#faiz #fed #dolar #paranindili",
+   "ilk_yorum": "Sence faizler ne zaman iner? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-8207830368255803048.jpeg",
+   "kaynak": "metricool 467576823 / uuid -3194272941752758685"
+  },
+  {
+   "id": "mc467576926",
+   "zaman": "2027-01-06T18:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-15081666593817159543.mp4"
+   ],
+   "aciklama": "Limitin artınca sevindiysen, asgari ödemen de yüzde elli arttı.\n📌 Bunu, limiti artınca sevinen arkadaşına gönder.\n\nYatırım tavsiyesi değildir.\n\n#kredikartı #asgariödeme #paranindili",
+   "ilk_yorum": "Bankan sana sormadan limit artırdı mı? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-5945677743279459471.jpeg",
+   "kaynak": "metricool 467576926 / uuid -3866104352202211212"
+  },
+  {
+   "id": "mc488489732",
+   "zaman": "2027-01-06T20:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-16504258359234036180.png"
+   ],
+   "kaynak": "metricool 488489732 / uuid -3387306184595124464"
+  },
+  {
+   "id": "mc488489759",
+   "zaman": "2027-01-07T12:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-7976832953666003126.png"
+   ],
+   "kaynak": "metricool 488489759 / uuid 4733781738389324250"
+  },
+  {
+   "id": "mc467576855",
+   "zaman": "2027-01-07T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-17227219745904713142.mp4"
+   ],
+   "aciklama": "Mevduatın varsa bu haber sana iyi, kredin varsa kötü.\n📌 Bunu, kredi için faizlerin düşmesini bekleyen arkadaşına gönder.\n\nYatırım tavsiyesi değildir.\n\n#faiz #mevduat #kredi #paranindili",
+   "ilk_yorum": "Sen hangi taraftasın: mevduat mı kredi mi? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-14986383377950191670.jpeg",
+   "kaynak": "metricool 467576855 / uuid 4017865775325464017"
+  },
+  {
+   "id": "mc467577010",
+   "zaman": "2027-01-07T18:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-6907196036512424632.mp4"
+   ],
+   "aciklama": "Beş milyonluk bir ev için bugün kredi çeksen, taksidin aynı evin kirasının neredeyse dört katı.\n\n📌 Bunu, ev almayı düşünen arkadaşına gönder.\n\nYatırım tavsiyesi değildir.\n\n#evkredisi #konut #kira #paranindili",
+   "ilk_yorum": "Senin şehrinde 2+1 kira kaç lira? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-11680244435748187726.jpeg",
+   "kaynak": "metricool 467577010 / uuid -5815189082077704706"
+  },
+  {
+   "id": "mc488489774",
+   "zaman": "2027-01-07T20:30",
+   "tur": "STORY",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-12744186369412817205.png"
+   ],
+   "kaynak": "metricool 488489774 / uuid 7752890963015780861"
+  },
+  {
+   "id": "mc467576877",
+   "zaman": "2027-01-08T14:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-2066603080827001544.mp4"
+   ],
+   "aciklama": "Kart borcun varsa, faiz indirimi sana bir süre gelmeyecek.\n📌 Bunu, kredi için faizlerin düşmesini bekleyen arkadaşına gönder.\n\nYatırım tavsiyesi değildir.\n\n#kredikartı #faiz #kartborcu #paranindili",
+   "ilk_yorum": "Kart borcunu nasıl kapatıyorsun? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-2452186117938930757.jpeg",
+   "kaynak": "metricool 467576877 / uuid -4512481813727196591"
+  },
+  {
+   "id": "mc467577077",
+   "zaman": "2027-01-08T18:45",
+   "tur": "TRIAL_REEL",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7491089-file-3983980836075870253.mp4"
+   ],
+   "aciklama": "Maaşla ev alma devri kapandı mı? Tek bir hesapla göstereyim.\n\n📌 Bunu, ev almayı düşünen arkadaşına gönder.\n\nYatırım tavsiyesi değildir.\n\n#evkredisi #konut #maaş #paranindili",
+   "ilk_yorum": "Sence maaşla ev almak hâlâ mümkün mü? 👇",
+   "kapak": "https://static.metricool.com/planner/202612/7491089-file-17527279753926773392.jpeg",
+   "kaynak": "metricool 467577077 / uuid -1876069737379247381"
+  }
+ ]
+}

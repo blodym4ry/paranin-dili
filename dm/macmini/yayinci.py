@@ -140,6 +140,7 @@ def tur_():
             log('ATLANDI (geç):', it['id']); continue
         try:
             mid = yayinla(it)
+            if mid == 'dry': continue  # deneme modu kuyruğu tüketmez; canlıya geçince zamanı gelen (≤6 sa) paylaşılır
             db.execute('insert or replace into yayin values(?,?,?,?,?,?)', (it['id'], 'dry' if mid == 'dry' else 'tamam', mid, deneme, '', simdi.isoformat())); db.commit()
             log('YAYINLANDI:', it['id'], it['tur'], mid)
         except Exception as ex:
