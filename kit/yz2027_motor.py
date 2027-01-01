@@ -90,7 +90,7 @@ function item(S,t){const it=D.items[S.i], lt=S.lt;
   X.save();X.beginPath();X.rect(226,1028,(850-226)*bw,400);X.clip();
   X.fillStyle=BK;X.font='400 62px Anton';L.forEach((l,k)=>X.fillText(l,248,1096+k*70));X.restore();
   // oran kutuları
-  const yb=1250, c=ease((lt-0.9)/0.9);
+  const yb=Math.max(1250,1028+Math.max(100,L.length*70+30)+36), c=ease((lt-0.9)/0.9);
   box(60,yb,380,'YAPAY ZEKÂ','%'+Math.round(it.ai*c),'Claude\'un olasılığı',GOLD,lt);
   box(460,yb,380,D.market_label,it.mk,it.mks,WH,lt);
   // sayaç
@@ -110,7 +110,7 @@ function intro(S,t){const lt=S.lt;const a=cl(0,1,(lt-1.2)/0.4)*cl(0,1,(INTRO-lt)
 function outro(S,t){const lt=S.lt;const a=cl(0,1,(lt-0.5)/0.5);X.globalAlpha=a;
   X.fillStyle='rgba(11,11,12,.86)';X.fillRect(40,250,1000,1260);
   X.fillStyle=WH;X.font='400 64px Anton';X.textAlign='left';X.fillText('2027, '+N+' BAŞLIKTA',70,340);
-  X.font='500 22px "IBM Plex Mono"';X.fillStyle='rgba(244,241,234,.6)';X.textAlign='right';X.fillText('YZ',800,340);X.fillText(D.market_label==='PİYASA'?'PİYASA':'PİYASA',990,340);
+  X.font='500 22px "IBM Plex Mono"';X.fillStyle='rgba(244,241,234,.6)';X.textAlign='right';X.fillText('YZ',800,340);X.fillText('PİYASA',990,340);
   const rh=Math.min(104,1000/N);
   D.items.forEach((it,k)=>{const y=400+k*rh; const ra=cl(0,1,(lt-0.7-k*0.12)/0.3);X.globalAlpha=a*ra;
     X.fillStyle='rgba(244,241,234,.12)';X.fillRect(70,y+rh-12,920,2);
@@ -139,7 +139,7 @@ async def main():
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--allow-file-access-from-files'])
         pg = await b.new_page(viewport={'width': W, 'height': H})
         await pg.goto('file://' + OUT + '/p.html')
-        await pg.evaluate("Promise.all(['400 40px Anton','500 20px \"IBM Plex Mono\"','600 20px \"Inter Tight\"','500 20px \"Inter Tight\"','400 40px \"DM Serif Display\"'].map(f=>document.fonts.load(f)))")
+        await pg.evaluate("Promise.all(['400 40px Anton','500 20px \"IBM Plex Mono\"','600 20px \"Inter Tight\"','500 20px \"Inter Tight\"','400 40px \"DM Serif Display\"'].flatMap(f=>[document.fonts.load(f,'abc'),document.fonts.load(f,'İŞĞÜÇÖışğüçöâ₿')]))")
         await pg.evaluate('prep()')
         times = ([1.5, INTRO + 2.5, INTRO + 3 * ITEM + 2.5, DUR - 1.0] if preview else [i / FPS for i in range(int(DUR * FPS))])
         cv = await pg.query_selector('#c')
