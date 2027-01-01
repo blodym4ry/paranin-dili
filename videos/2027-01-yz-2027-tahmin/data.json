@@ -1,116 +1,224 @@
 {
  "tr": {
-  "hook": "Yapay zekâya Türkiye'nin 2027'sini sordum.",
-  "sub": "Ay'a iniş, şampiyonluk, dolar, yapay zekâ · 10 tahmin",
-  "market_label": "PİYASA / HEDEF",
+  "hook": "",
+  "sub": "",
+  "label": "YAPAY ZEKÂ SİMÜLASYONU · TÜRKİYE",
   "music": "onayli_1",
-  "ticker": "AY ARACI HEDEFİ: 2027 BAŞI  ·  SÜPER LİG İLK YARI: GALATASARAY LİDER (+4)  ·  GRAM 5.952 TL  ·  POLİTİKA FAİZİ %36  ·  2027 ENFLASYON BEKLENTİSİ %24,11  ·  12 AY SONRA DOLAR BEKLENTİSİ 61,89",
+  "ticker": "ASGARİ ÜCRET 36.521 TL  ·  DOLAR 51,70  ·  EURO 55,10  ·  GRAM ALTIN 5.952 TL  ·  BENZİN 77,40 TL  ·  30'LU YUMURTA ~185 TL  ·  200 G EKMEK 17,50 TL  ·  İŞSİZLİK %9,3  ·  SICAKLIK REKORU 50,5°C",
   "items": [
+   {
+    "m": "ŞUB",
+    "d": "3",
+    "cat": "ENFLASYON",
+    "t": "v",
+    "h": "Ocak enflasyonu beklentiyi aştı",
+    "shape": "%4,1",
+    "aiv": "%4,1",
+    "mkl": "BEKLENTİ",
+    "mk": "%3,85",
+    "mks": "TCMB anketi",
+    "soz": "Şubat. Ocak enflasyonu yüzde dört virgül bir geliyor, beklentinin üstünde."
+   },
    {
     "m": "MAR",
     "d": "20",
     "cat": "UZAY",
+    "t": "p",
     "h": "Türkiye'nin Ay aracı fırlatıldı",
     "shape": "AY",
     "ai": 70,
+    "mkl": "RESMÎ HEDEF",
     "mk": "2027 başı",
-    "mks": "resmî hedef · Bakan Kacır"
+    "mks": "Sanayi Bakanlığı",
+    "soz": "Mart. Türkiye'nin Ay aracı fırlatılıyor. Olasılık yüzde yetmiş."
+   },
+   {
+    "m": "NİS",
+    "d": "1",
+    "cat": "EKMEK",
+    "t": "v",
+    "h": "İstanbul'da 200 gram ekmek",
+    "shape": "23,50",
+    "aiv": "23,50 TL",
+    "mkl": "BUGÜN",
+    "mk": "17,50 TL",
+    "mks": "resmî tarife",
+    "soz": "Nisan. İstanbul'da ekmek yirmi üç buçuk liraya çıkıyor."
    },
    {
     "m": "MAY",
     "d": "18",
     "cat": "UZAY",
+    "t": "p",
     "h": "Türkiye Ay'a dokunan 9. ülke oldu",
     "shape": "9.",
     "ai": 45,
+    "mkl": "RESMÎ HEDEF",
     "mk": "2. çeyrek",
-    "mks": "sert iniş hedefi"
+    "mks": "sert iniş",
+    "soz": "Mayıs. Türkiye Ay'a dokunan dokuzuncu ülke oluyor. Olasılık yüzde kırk beş."
    },
    {
     "m": "MAY",
     "d": "30",
     "cat": "FUTBOL",
-    "h": "Süper Lig'de şampiyon Galatasaray",
+    "t": "p",
+    "h": "Süper Lig şampiyonu Galatasaray",
     "shape": "GS",
     "ai": 55,
-    "mk": "+4 puan",
-    "mks": "ilk yarı lideri"
+    "mkl": "BUGÜN",
+    "mk": "Lider",
+    "mks": "ilk yarı, 4 puan önde",
+    "soz": "Mayıs sonu. Süper Lig'de şampiyon Galatasaray. Olasılık yüzde elli beş."
    },
    {
     "m": "HAZ",
     "d": "21",
     "cat": "YAPAY ZEKÂ",
+    "t": "p",
     "h": "Yapay zekâ YKS birincisini geçti",
     "shape": "YKS",
     "ai": 65,
+    "mkl": "PİYASA",
     "mk": "—",
-    "mks": "piyasa yok"
+    "mks": "veri yok",
+    "soz": "Haziran. Bir yapay zekâ, YKS'de Türkiye birincisinden fazla net yapıyor."
+   },
+   {
+    "m": "TEM",
+    "d": "24",
+    "cat": "HAVA",
+    "t": "p",
+    "h": "Türkiye'nin sıcaklık rekoru kırıldı",
+    "shape": "51°",
+    "ai": 20,
+    "mkl": "REKOR",
+    "mk": "50,5°C",
+    "mks": "Silopi, 2025",
+    "soz": "Temmuz. Sıcaklık rekoru yeniden kırılıyor. Olasılık yüzde yirmi."
+   },
+   {
+    "m": "TEM",
+    "d": "31",
+    "cat": "AKARYAKIT",
+    "t": "v",
+    "h": "Benzinin litresi",
+    "shape": "95",
+    "aiv": "95 TL",
+    "mkl": "BUGÜN",
+    "mk": "77,40 TL",
+    "mks": "İstanbul Avrupa",
+    "soz": "Temmuz sonu. Benzinin litresi doksan beş lira."
+   },
+   {
+    "m": "EYL",
+    "d": "15",
+    "cat": "MARKET",
+    "t": "v",
+    "h": "Markette 30'lu yumurta",
+    "shape": "235",
+    "aiv": "235 TL",
+    "mkl": "BUGÜN",
+    "mk": "~185 TL",
+    "mks": "M boy ortalama",
+    "soz": "Eylül. Markette otuzlu yumurta iki yüz otuz beş lira."
+   },
+   {
+    "m": "EKİ",
+    "d": "1",
+    "cat": "BERBER",
+    "t": "v",
+    "h": "İstanbul'da saç tıraşı",
+    "shape": "700",
+    "aiv": "700 TL",
+    "mkl": "BUGÜN",
+    "mk": "500 TL",
+    "mks": "Berberler Odası tarifesi",
+    "soz": "Ekim. İstanbul'da saç tıraşı yedi yüz lira."
    },
    {
     "m": "EKİ",
     "d": "9",
     "cat": "DİZİ",
+    "t": "p",
     "h": "Türk dizisi Netflix'te dünya 1 numarası",
     "shape": "#1",
     "ai": 50,
+    "mkl": "PİYASA",
     "mk": "—",
-    "mks": "piyasa yok"
+    "mks": "veri yok",
+    "soz": "Ekim. Bir Türk dizisi Netflix'te dünya birincisi oluyor. Yarı yarıya."
    },
    {
-    "m": "AĞU",
-    "d": "14",
-    "cat": "DÖVİZ",
-    "h": "Dolar/TL 60 lirayı geçti",
-    "shape": "60",
-    "ai": 55,
-    "mk": "61,89",
-    "mks": "12 ay sonrası beklenti · TCMB"
-   },
-   {
-    "m": "NİS",
-    "d": "8",
-    "cat": "ALTIN",
-    "h": "Gram altın 7.000 TL'yi gördü",
-    "shape": "7.000",
-    "ai": 40,
-    "mk": "—",
-    "mks": "31 Ara: 5.952 TL"
-   },
-   {
-    "m": "TEM",
-    "d": "1",
-    "cat": "ÇALIŞMA HAYATI",
-    "h": "Asgari ücrete ara zam geldi",
-    "shape": "ARA ZAM",
-    "ai": 15,
-    "mk": "—",
-    "mks": "piyasa verisi yok"
-   },
-   {
-    "m": "EYL",
-    "d": "3",
-    "cat": "ENFLASYON",
-    "h": "Yıllık enflasyon %25'in altına indi",
-    "shape": "%25",
-    "ai": 40,
-    "mk": "%24,11",
-    "mks": "yıl sonu beklentisi · TCMB"
+    "m": "KAS",
+    "d": "30",
+    "cat": "İŞ HAYATI",
+    "t": "v",
+    "h": "İşsizlik oranı",
+    "shape": "%9,6",
+    "aiv": "%9,6",
+    "mkl": "BUGÜN",
+    "mk": "%9,3",
+    "mks": "TÜİK, Kasım 2026",
+    "soz": "Kasım. İşsizlik yüzde dokuz virgül altı."
    },
    {
     "m": "ARA",
-    "d": "24",
-    "cat": "FAİZ",
-    "h": "Politika faizi yılı %30'un altında bitirdi",
-    "shape": "%29",
-    "ai": 45,
-    "mk": "%29,23",
-    "mks": "yıl sonu beklentisi · TCMB"
+    "d": "22",
+    "cat": "MAAŞ",
+    "t": "v",
+    "h": "2028 asgari ücreti açıklandı",
+    "shape": "45.500",
+    "aiv": "45.500 TL",
+    "mkl": "BUGÜN",
+    "mk": "36.521 TL",
+    "mks": "2027 net",
+    "soz": "Aralık. 2028 asgari ücreti kırk beş bin beş yüz lira oluyor."
+   },
+   {
+    "m": "ARA",
+    "d": "31",
+    "cat": "ALTIN",
+    "t": "v",
+    "h": "Gram altın yıl sonu",
+    "shape": "7.100",
+    "aiv": "7.100 TL",
+    "mkl": "BUGÜN",
+    "mk": "5.952 TL",
+    "mks": "31 Aralık 2026",
+    "soz": "Yıl sonu. Gram altın yedi bin yüz lira."
+   },
+   {
+    "m": "ARA",
+    "d": "31",
+    "cat": "DÖVİZ",
+    "t": "v",
+    "h": "Dolar/TL yıl sonu",
+    "shape": "62,5",
+    "aiv": "62,50",
+    "mkl": "BUGÜN",
+    "mk": "51,70",
+    "mks": "piyasa beklentisi 61,89",
+    "soz": "Yıl sonu. Dolar altmış iki buçuk lira."
+   },
+   {
+    "m": "ARA",
+    "d": "31",
+    "cat": "ENFLASYON",
+    "t": "v",
+    "h": "Yıllık enflasyon yıl sonu",
+    "shape": "%26",
+    "aiv": "%26",
+    "mkl": "BEKLENTİ",
+    "mk": "%24,11",
+    "mks": "TCMB anketi",
+    "soz": "Ve yıl sonu enflasyonu yüzde yirmi altı. Piyasanın beklentisinin üstünde."
    }
   ]
  },
  "gl": {
-  "hook": "Yapay zekâya dünyanın 2027'sini sordum.",
-  "sub": "Fed, OpenAI, Barcelona, GTA VI, Ay · 10 tahmin",
+  "hook": "",
+  "sub": "",
   "market_label": "BAHİS PİYASASI",
   "music": "muzik_A6",
   "ticker": "POLYMARKET 2027  ·  ŞAMPİYONLAR LİGİ: BARCELONA %21,5  ·  AY'A İNSAN İNER %6  ·  ABD RESESYONU %30  ·  OPENAI HALKA ARZ (30 HAZ) %48  ·  APPLE DÜNYANIN 1 NUMARASI %50  ·  KALSHI: BITCOIN 100 BİN $ %25",
@@ -123,7 +231,9 @@
     "shape": "FED",
     "ai": 85,
     "mk": "%91",
-    "mks": "Polymarket"
+    "mks": "Polymarket",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "HAZ",
@@ -133,7 +243,9 @@
     "shape": "ŞL",
     "ai": 22,
     "mk": "%21,5",
-    "mks": "Polymarket"
+    "mks": "Polymarket",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "HAZ",
@@ -143,7 +255,9 @@
     "shape": "IPO",
     "ai": 55,
     "mk": "%48",
-    "mks": "Polymarket"
+    "mks": "Polymarket",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "AĞU",
@@ -153,7 +267,9 @@
     "shape": "GTA VI",
     "ai": 40,
     "mk": "—",
-    "mks": "konsolda 19 Kas 2026'da çıktı"
+    "mks": "konsolda 19 Kas 2026'da çıktı",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "EYL",
@@ -163,7 +279,9 @@
     "shape": "%30",
     "ai": 25,
     "mk": "%30",
-    "mks": "Polymarket"
+    "mks": "Polymarket",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "EKİ",
@@ -173,7 +291,9 @@
     "shape": "₿",
     "ai": 20,
     "mk": "%25",
-    "mks": "Kalshi"
+    "mks": "Kalshi",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "KAS",
@@ -183,7 +303,9 @@
     "shape": "CEO?",
     "ai": 15,
     "mk": "%27",
-    "mks": "Polymarket"
+    "mks": "Polymarket",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "KAS",
@@ -193,7 +315,9 @@
     "shape": "FİLM",
     "ai": 12,
     "mk": "—",
-    "mks": "piyasa yok"
+    "mks": "piyasa yok",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "ARA",
@@ -203,7 +327,9 @@
     "shape": "AY",
     "ai": 4,
     "mk": "%6",
-    "mks": "Polymarket"
+    "mks": "Polymarket",
+    "t": "p",
+    "mkl": "PİYASA"
    },
    {
     "m": "ARA",
@@ -213,8 +339,11 @@
     "shape": "#1",
     "ai": 45,
     "mk": "%50",
-    "mks": "Polymarket"
+    "mks": "Polymarket",
+    "t": "p",
+    "mkl": "PİYASA"
    }
-  ]
+  ],
+  "label": "YAPAY ZEKÂ SİMÜLASYONU · DÜNYA"
  }
 }

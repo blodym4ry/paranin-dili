@@ -5,7 +5,7 @@ import asyncio, json, os, subprocess, sys
 KIT = '/home/claude/paranin-dili/kit'
 SFX = '/home/claude/pd_work/sfx'
 W, H, FPS = 1080, 1920, 24
-INTRO, ITEM, OUTRO = 3.6, 4.6, 7.5
+INTRO, ITEM, OUTRO = 2.6, 3.6, 8.0
 
 ver = sys.argv[1]
 preview = '--preview' in sys.argv
@@ -75,57 +75,67 @@ function ustBant(t){
   const tk=D.ticker+'   ·   '; const tw=X.measureText(tk).width; let off=-(t*90)%tw;
   for(let x=off;x<W;x+=tw)X.fillText(tk,x+30,197); X.restore();
 }
+
+function wrapW(txt,font,maxw){return wrap(txt,font,maxw);}
+function fitText(txt,font,maxw){X.font=font;let t=txt;while(X.measureText(t).width>maxw&&t.length>3)t=t.slice(0,-2)+'…';return t;}
+const BX=60, BR=850; // sağ 230 px IG arayüzüne açık kalır
 function item(S,t){const it=D.items[S.i], lt=S.lt;
-  const a=cl(0,1,(lt-0.35)/0.35)*cl(0,1,(ITEM-lt)/0.25);
-  X.globalAlpha=a;
-  // tarih rozeti
-  const sl=(1-ease((lt-0.35)/0.5))*-120;
-  X.fillStyle=RED;X.fillRect(60+sl,980,150,52);X.fillStyle=WH;X.font='400 38px Anton';X.textAlign='center';X.fillText(it.m,135+sl,1020);
-  X.fillStyle=WH;X.fillRect(60+sl,1032,150,96);X.fillStyle=BK;X.font='400 84px Anton';X.fillText(it.d,135+sl,1116);
-  X.fillStyle=GOLD;X.font='500 26px "IBM Plex Mono"';X.textAlign='left';X.letterSpacing='4px';X.fillText(it.cat,236,1012);X.letterSpacing='0px';
-  // başlık bandı
-  const L=wrap(it.h.toLocaleUpperCase('tr-TR'),'400 62px Anton',560);
-  const bw=ease((lt-0.45)/0.45);
-  X.fillStyle=WH;X.fillRect(226,1028,(850-226)*bw,Math.max(100,L.length*70+30));
-  X.save();X.beginPath();X.rect(226,1028,(850-226)*bw,400);X.clip();
-  X.fillStyle=BK;X.font='400 62px Anton';L.forEach((l,k)=>X.fillText(l,248,1096+k*70));X.restore();
-  // oran kutuları
-  const yb=Math.max(1250,1028+Math.max(100,L.length*70+30)+36), c=ease((lt-0.9)/0.9);
-  box(60,yb,380,'YAPAY ZEKÂ','%'+Math.round(it.ai*c),'Claude\'un olasılığı',GOLD,lt);
-  box(460,yb,380,D.market_label,it.mk,it.mks,WH,lt);
-  // sayaç
-  X.fillStyle='rgba(244,241,234,.5)';X.font='500 24px "IBM Plex Mono"';X.textAlign='left';X.fillText(`${S.i+1}/${N}`,60,1470);
-  X.globalAlpha=1;
-}
-function box(x,y,w,lab,val,sub,col,lt){const a=cl(0,1,(lt-0.8)/0.3);X.save();X.globalAlpha*=a;
-  X.strokeStyle='rgba(244,241,234,.25)';X.lineWidth=2;X.strokeRect(x,y,w,170);
-  X.fillStyle=col;X.fillRect(x,y,w,6);
-  X.fillStyle='rgba(244,241,234,.7)';X.font='500 24px "IBM Plex Mono"';X.textAlign='left';X.letterSpacing='3px';X.fillText(lab,x+22,y+44);X.letterSpacing='0px';
-  X.fillStyle=col;X.font='400 76px "DM Serif Display"';X.fillText(val,x+22,y+124);
-  X.fillStyle='rgba(244,241,234,.55)';X.font='500 22px "Inter Tight"';X.fillText(sub,x+22,y+156);X.restore();}
-function intro(S,t){const lt=S.lt;const a=cl(0,1,(lt-1.2)/0.4)*cl(0,1,(INTRO-lt)/0.3);X.globalAlpha=a;
-  const L=wrap(D.hook,'400 76px Anton',900);X.fillStyle=WH;X.fillRect(60,990,960,L.length*86+40);
-  X.fillStyle=BK;X.font='400 76px Anton';X.textAlign='left';L.forEach((l,k)=>X.fillText(l.toLocaleUpperCase('tr-TR'),84,1070+k*86));
-  X.fillStyle=GOLD;X.font='500 32px "Inter Tight"';X.fillText(D.sub,62,1070+L.length*86+50);X.globalAlpha=1;}
-function outro(S,t){const lt=S.lt;const a=cl(0,1,(lt-0.5)/0.5);X.globalAlpha=a;
-  X.fillStyle='rgba(11,11,12,.86)';X.fillRect(40,250,1000,1260);
-  X.fillStyle=WH;X.font='400 64px Anton';X.textAlign='left';X.fillText('2027, '+N+' BAŞLIKTA',70,340);
-  X.font='500 22px "IBM Plex Mono"';X.fillStyle='rgba(244,241,234,.6)';X.textAlign='right';X.fillText('YZ',800,340);X.fillText('PİYASA',990,340);
-  const rh=Math.min(104,1000/N);
-  D.items.forEach((it,k)=>{const y=400+k*rh; const ra=cl(0,1,(lt-0.7-k*0.12)/0.3);X.globalAlpha=a*ra;
-    X.fillStyle='rgba(244,241,234,.12)';X.fillRect(70,y+rh-12,920,2);
-    X.textAlign='left';X.fillStyle=GOLD;X.font='500 24px "IBM Plex Mono"';X.fillText(it.m+' '+it.d,70,y+38);
-    const L=wrap(it.h,'600 30px "Inter Tight"',520);X.fillStyle=WH;X.font='600 30px "Inter Tight"';L.slice(0,2).forEach((l,j)=>X.fillText(l,200,y+38+j*36));
-    X.textAlign='right';X.fillStyle=GOLD;X.font='400 44px "DM Serif Display"';X.fillText('%'+it.ai,800,y+46);
-    X.fillStyle=WH;X.fillText(it.mk,990,y+46);});
-  X.globalAlpha=a*cl(0,1,(lt-2.2)/0.4);X.textAlign='left';X.fillStyle='rgba(244,241,234,.7)';X.font='500 26px "Inter Tight"';
-  X.fillText('Simülasyondur. Yatırım tavsiyesi değildir.',70,1430);
-  X.fillStyle=GOLD;X.font='400 44px Anton';X.fillText('31 ARALIK 2027: KİM HAKLI ÇIKTI?',70,1485);
+  const a=cl(0,1,(lt-0.25)/0.3)*cl(0,1,(ITEM-lt)/0.22); X.globalAlpha=a;
+  const HF='400 68px Anton', LH=78, L=wrap(it.h.toLocaleUpperCase('tr-TR'),HF,BR-BX-56);
+  const hH=L.length*LH+34, boxH=176, gap=18, rowA=58;
+  const total=rowA+gap+hH+gap+boxH, top=1440-total;
+  // satır A: tarih rozeti + kategori + sayaç
+  const sl=(1-ease((lt-0.25)/0.45))*-80;
+  X.fillStyle=RED;X.fillRect(BX+sl,top,190,rowA);
+  X.fillStyle=WH;X.font='400 40px Anton';X.textAlign='center';X.textBaseline='middle';X.fillText(it.m+' '+it.d,BX+95+sl,top+rowA/2+2);
+  X.textAlign='left';X.fillStyle=GOLD;X.font='500 28px "IBM Plex Mono"';X.letterSpacing='4px';X.fillText(it.cat,BX+214,top+rowA/2+1);X.letterSpacing='0px';
+  X.textAlign='right';X.fillStyle='rgba(244,241,234,.8)';X.font='500 26px "IBM Plex Mono"';X.fillText(`${S.i+1}/${N}`,BR,top+rowA/2+1);
+  X.textBaseline='alphabetic';
+  // satır B: başlık bandı
+  const yB=top+rowA+gap, bw=ease((lt-0.35)/0.4);
+  X.fillStyle=WH;X.fillRect(BX,yB,(BR-BX)*bw,hH);
+  X.save();X.beginPath();X.rect(BX,yB,(BR-BX)*bw,hH);X.clip();X.fillStyle=BK;X.font=HF;X.textAlign='left';
+  L.forEach((l,k)=>X.fillText(l,BX+28,yB+17+LH*(k+1)-14));X.restore();
+  // satır C: iki kutu
+  const yC=yB+hH+gap, c=ease((lt-0.7)/0.7), w2=(BR-BX-gap)/2;
+  const v1=it.t==='p'?('%'+Math.round(it.ai*c)):it.aiv;
+  box(BX,yC,w2,boxH,it.t==='p'?'YZ OLASILIĞI':'YZ TAHMİNİ',v1,'Claude · 2027',GOLD,lt);
+  box(BX+w2+gap,yC,w2,boxH,it.mkl,it.mk,it.mks,WH,lt);
+  X.globalAlpha=1;}
+function box(x,y,w,h,lab,val,sub,col,lt){const a=cl(0,1,(lt-0.6)/0.3);X.save();X.globalAlpha*=a;
+  X.fillStyle='rgba(11,11,12,.78)';X.fillRect(x,y,w,h);
+  X.strokeStyle='rgba(244,241,234,.28)';X.lineWidth=2;X.strokeRect(x,y,w,h);X.fillStyle=col;X.fillRect(x,y,w,6);
+  X.textAlign='left';X.fillStyle='rgba(244,241,234,.9)';X.font='500 25px "IBM Plex Mono"';X.letterSpacing='3px';X.fillText(fitText(lab,'500 25px "IBM Plex Mono"',w-40),x+22,y+46);X.letterSpacing='0px';
+  let vf=72;X.font=`400 ${vf}px "DM Serif Display"`;while(X.measureText(val).width>w-40&&vf>40){vf-=4;X.font=`400 ${vf}px "DM Serif Display"`;}
+  X.fillStyle=col;X.fillText(val,x+22,y+120);
+  X.fillStyle='rgba(244,241,234,.82)';X.font='500 24px "Inter Tight"';X.fillText(fitText(sub,'500 24px "Inter Tight"',w-40),x+22,y+158);X.restore();}
+function intro(S,t){const a=cl(0,1,(S.lt-1.0)/0.4)*cl(0,1,(INTRO-S.lt)/0.3);X.globalAlpha=a;
+  X.textAlign='center';X.fillStyle=GOLD;X.font='500 30px "IBM Plex Mono"';X.letterSpacing='6px';X.fillText(D.label,W/2,1020);X.letterSpacing='0px';X.globalAlpha=1;}
+function outro(S,t){const lt=S.lt, per=(N<=10?N:8), pages=Math.ceil(N/per), pd=OUTRO/pages;
+  const pg=Math.min(pages-1,Math.floor(lt/pd)), plt=lt-pg*pd;
+  const a=cl(0,1,plt/0.35)*(pg<pages-1?cl(0,1,(pd-plt)/0.3):1);X.globalAlpha=a;
+  X.fillStyle='rgba(11,11,12,.9)';X.fillRect(40,250,1000,1230);
+  X.textAlign='left';X.fillStyle=WH;X.font='400 66px Anton';X.fillText('2027, '+N+' TAHMİN',70,345);
+  X.fillStyle='rgba(244,241,234,.75)';X.font='500 24px "IBM Plex Mono"';X.fillText((pg+1)+'/'+pages,70,385);
+  X.textAlign='right';X.fillText('YZ',760,385);X.fillText('BUGÜN',990,385);
+  const rows=D.items.slice(pg*per,pg*per+per), rh=Math.min(118,Math.floor(980/per));
+  rows.forEach((it,k)=>{const y=410+k*rh, ra=cl(0,1,(plt-0.3-k*0.09)/0.25);X.globalAlpha=a*ra;
+    X.fillStyle='rgba(244,241,234,.14)';X.fillRect(70,y+rh-8,920,2);
+    X.textAlign='left';X.fillStyle=GOLD;X.font='500 24px "IBM Plex Mono"';X.fillText(it.m+' '+it.d,70,y+40);
+    const L=wrap(it.h,'600 32px "Inter Tight"',430);X.fillStyle=WH;X.font='600 32px "Inter Tight"';L.slice(0,2).forEach((l,j)=>X.fillText(l,70,y+80+j*36-(L.length>1?0:0)));
+    const v1=it.t==='p'?('%'+it.ai):it.aiv;
+    X.textAlign='right';let f=46;X.font=`400 ${f}px "DM Serif Display"`;while(X.measureText(v1).width>220&&f>28){f-=3;X.font=`400 ${f}px "DM Serif Display"`;}
+    X.fillStyle=GOLD;X.fillText(v1,760,y+72);
+    f=40;X.font=`400 ${f}px "DM Serif Display"`;while(X.measureText(it.mk).width>200&&f>26){f-=3;X.font=`400 ${f}px "DM Serif Display"`;}
+    X.fillStyle=WH;X.fillText(it.mk,990,y+72);});
+  X.globalAlpha=(pg===pages-1)?a*cl(0,1,(plt-1.0)/0.4):0;X.textAlign='left';
+  X.fillStyle='rgba(244,241,234,.85)';X.font='500 28px "Inter Tight"';X.fillText('Simülasyondur. Yatırım tavsiyesi değildir.',70,1410);
+  X.fillStyle=GOLD;X.font='400 46px Anton';X.fillText('31 ARALIK 2027: KİM HAKLI ÇIKACAK?',70,1462);
   X.globalAlpha=1;}
 window.render=function(t){X.fillStyle=BK;X.fillRect(0,0,W,H);glow();const S=seg(t);particles(t,S);ustBant(t);
   if(S.k==='intro')intro(S,t);else if(S.k==='item')item(S,t);else outro(S,t);
   // görseller temsilidir
-  X.fillStyle='rgba(244,241,234,.35)';X.font='500 20px "Inter Tight"';X.textAlign='left';X.fillText('@atamertuysaler · Görseller temsilidir',60,1520);};
+  X.fillStyle='rgba(244,241,234,.6)';X.font='500 22px "Inter Tight"';X.textAlign='left';X.fillText('@atamertuysaler · Görseller temsilidir',60,1500);};
 """
 JS = JS.replace('%INTRO%', str(INTRO)).replace('%ITEM%', str(ITEM)).replace('%OUTRO%', str(OUTRO))
 html = f"""<!doctype html><html><head><meta charset=utf-8><style>{fonts} body{{margin:0;background:#000}}</style></head>
@@ -141,7 +151,7 @@ async def main():
         await pg.goto('file://' + OUT + '/p.html')
         await pg.evaluate("Promise.all(['400 40px Anton','500 20px \"IBM Plex Mono\"','600 20px \"Inter Tight\"','500 20px \"Inter Tight\"','400 40px \"DM Serif Display\"'].flatMap(f=>[document.fonts.load(f,'abc'),document.fonts.load(f,'İŞĞÜÇÖışğüçöâ₿')]))")
         await pg.evaluate('prep()')
-        times = ([1.5, INTRO + 2.5, INTRO + 3 * ITEM + 2.5, DUR - 1.0] if preview else [i / FPS for i in range(int(DUR * FPS))])
+        times = ([1.8, INTRO + 2.5, INTRO + 6 * ITEM + 2.5, INTRO + 12 * ITEM + 2.5, INTRO + N*ITEM + 2.0, DUR - 0.5] if preview else [i / FPS for i in range(int(DUR * FPS))])
         cv = await pg.query_selector('#c')
         for k, t in enumerate(times):
             await pg.evaluate(f'render({t})')
@@ -159,7 +169,7 @@ mus = f"{KIT}/muzik/{D['music']}.m4a"
 ev = [(0.15, 'p_whoosh_bas', 0.9)]
 for j in range(N):
     t0 = INTRO + j * ITEM
-    ev += [(t0, 'p_whoosh_kisa', 0.8), (t0 + 0.9, 'p_tik', 0.5)]
+    ev += [(t0, 'p_whoosh_kisa', 0.7), (t0 + 0.7, 'p_tik', 0.45)]
 ev += [(INTRO + N * ITEM, 'p_boom', 0.8)]
 inputs = ['-i', mus] + sum([['-i', f'{SFX}/{e[1]}.wav'] for e in ev], [])
 flt = [f"[0:a]atrim=0:{DUR},afade=t=in:d=0.5,afade=t=out:st={DUR-1.5}:d=1.5,volume=0.55[m]"]
