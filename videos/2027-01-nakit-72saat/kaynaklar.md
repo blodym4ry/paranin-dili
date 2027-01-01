@@ -1,0 +1,7 @@
+- İtalya CSE (223 banka): Noel'de saldırı, ~5 milyon müşteri; CEO: para ve veri alınmadı; önleyici kapatma 31 Ara 18:00 – 4 Oca 07:00 (85 saat). techjuice.pk, secure.com, ciso.com.sa, coinpedia (1 Oca 2027). Kartların çalışmaya devam etmesi bekleniyor (matrixnews).
+- En az 18 banka, 6 ülke, 31 Ara'da biten iki hafta: tmcnet, the420, misryoum.
+- ECB Denetim Kurulu üyesi Anneli Tuominen: bankaların bildirdiği siber olaylar 2026'da 45'ten 90'a; evde sınırlı nakit (Handelsblatt 14 Ara, ECB 21 Ara yayımladı). dcnetworkturkiye, ekonomipolitikasi.
+- Hollanda MB: 72 saate kadar kesinti için yetişkin 70 €, çocuk 30 €. İsveç MB: yetişkin başı ~1.000 kron (bir haftalık gıda). busabahmalatya, meydanhaber, boldmedya.
+- İsveç "In case of crisis or war" (Kasım 2024, her haneye): "aid must be primarily focused on those who need it the most... most of us must be able to manage on our own for at least a week." mcf.se, studylib kopyası.
+- Esin kaynağı (klon: konu + merak döngüsü yapısı): YouTube "Sadece ENES" iJ49Tkuk-k8, 1 Oca 2027. Kelime ve rakamlar bizim, kaynaklar ayrı doğrulandı.
+- DİKKAT: "Türkiye'de böyle bir çağrı yok/var" denmedi; doğrulanmadı.
