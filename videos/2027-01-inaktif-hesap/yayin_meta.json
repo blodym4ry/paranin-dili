@@ -1,7 +1,12 @@
 {
   "kime_gonderir": "bankada unutulmuş vadesiz hesabı olan arkadaş, emekli ebeveyn",
   "gonder_cagrisi": "Bankada unuttuğu hesabı olan birine at.",
-  "kapanis_karti": ["Vadesiz hesap işletimi: ücret yok", "Onay ispatı bankada", "Zam: 30 gün önce bildirim", "İtiraz → Hakem Heyeti"],
+  "kapanis_karti": [
+    "Vadesiz hesap işletimi: ücret yok",
+    "Onay ispatı bankada",
+    "Zam: 30 gün önce bildirim",
+    "İtiraz → Hakem Heyeti"
+  ],
   "duygu": "öfke",
   "soz": "inaktif hesap ücretine dayanak olup olmadığı ve itiraz yolu",
   "tek_cumle": "Vadesiz hesabı işletmek için ücret alınamaz, kesinti varsa itiraz edilebilir.",
@@ -9,5 +14,6 @@
   "tavir": "Hesabını kullanmıyorsan banka senden değil, sen bankadan para istemelisin.",
   "format": "kural-kart",
   "kanca_turu": "habersiz",
-  "ilk_kare": "telefonda banka ekstresi, 'İnaktif hesap yönetim ücreti' satırı kırmızı daire"
+  "ilk_kare": "telefonda banka ekstresi, 'İnaktif hesap yönetim ücreti' satırı kırmızı daire",
+  "test_sorusu": "\"Senden habersiz kesinti\" türü kanca, \"gizli para\" kadar gönderilir mi?"
 }

@@ -18,7 +18,8 @@ yayin_meta.json örneği (videos/_sablon/yayin_meta.json):
   "tavir": "Bu faizle kredi çeken zarar eder.",              # isteğe bağlı: tartışma açan net cümle (siyaset/kişisel tavsiye yok)
   "format": "sayac-liste",                                   # radar format adı; aynı format 3 haftadan fazla üst üste olmaz
   "kanca_turu": "gizli_para",                                # 7) gizli_para | ise_yaramiyor | habersiz | tablo | haber (swipe 31 Ara: haber 0/12 üstte)
-  "ilk_kare": "ekstre satırı, kesinti tutarı kırmızı daire"  # 8) ilk karede görünen SOMUT nesne; "konuşan kafa" tek başına olmaz
+  "ilk_kare": "ekstre satırı, kesinti tutarı kırmızı daire", # 8) ilk karede görünen SOMUT nesne; "konuşan kafa" tek başına olmaz
+  "test_sorusu": "Rakamla açılan kanca, soruyla açılandan daha az kaydırılır mı?"  # 9) bu video tek neyi test ediyor (soru işaretiyle biter)
 }
 """
 import sys, os, re, json
@@ -83,6 +84,11 @@ def main(klasor):
     ik = low(m.get('ilk_kare', ''))
     if not ik.strip(): sorun.append('8) "ilk_kare" boş: ilk karede görünen somut nesneyi yaz (tablo, ekstre, telefon...)')
     elif re.fullmatch(r'\s*(konuşan kafa|avatar|yüz|talking head)\s*', ik): sorun.append('8) İlk kare sadece konuşan kafa: üstte somut nesne/veri kartı olmalı')
+
+    # 9) Test sorusu: her deneme tek bir şeyi öğretmeli (refs/plan_8_ocak_sonrasi.md)
+    ts = (m.get('test_sorusu') or '').strip()
+    if not ts: sorun.append('9) "test_sorusu" boş: bu video tek neyi test ediyor? (ör. kanca türü, ilk kare, süre)')
+    elif not ts.endswith('?'): uyari.append('9) test_sorusu bir soru olmalı ("?" ile bitsin), sonuç log.md\'de bu soruya cevap olarak yazılır')
 
     # Ek: cümle uzunluğu, tetikleyici, tavır
     uzun = [c for c in cumleler if len(c.split()) > 14]

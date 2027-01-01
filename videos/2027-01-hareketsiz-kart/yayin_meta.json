@@ -14,5 +14,6 @@
   "tavir": "Kullanmadığın karta aidat ödüyorsan bankaya bağış yapıyorsun.",
   "format": "kural-kart",
   "kanca_turu": "gizli_para",
-  "ilk_kare": "çekmecede tozlu kredi kartı, üstünde kırmızı 'AİDAT' etiketi üstü çizili"
+  "ilk_kare": "çekmecede tozlu kredi kartı, üstünde kırmızı 'AİDAT' etiketi üstü çizili",
+  "test_sorusu": "Soru kalıbında kanca (\"neden ... ödüyorsun?\") 3 sn kaydırmayı düz iddiadan daha çok düşürür mü?"
 }

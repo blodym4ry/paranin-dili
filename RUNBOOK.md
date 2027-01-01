@@ -23,6 +23,8 @@ EK KURALLAR:
 - FORMAT ÖMRÜ: aynı format en fazla 3 hafta üst üste; radar yeni patlayan formatı söyler.
 - İLK SAAT: yayın kitlenin aktif saatinde; ilk saatteki yorumlara yanıt (DM botu gelince anahtar kelimeyle kapanış kartı DM'den).
 - KANCA TÜRÜ (swipe 31 Ara, refs/swipe_2026-12-31.md, 37 reel/34 hesap): üst üçte birde "gizli para / bedava hak" 6/12 ve "herkes yapıyor ama işe yaramıyor / senden habersiz" 3/12; "haber/makro/kurum açıklaması" 0/12 (altta 6/13). Haber konusu bile olsa kanca "senin cebinden ne gidiyor / ne geri alırsın" diye kurulur. Kelime sayısı, soru, rakam ayırt etmiyor; konu ayırt ediyor.
+- TEST SORUSU: her videonun yayin_meta.json'unda "test_sorusu" zorunlu, tek değişken. 24 saat sonra log.md'ye cevabı yazılır (evet/hayır + 3 sn kaydırma, ort. izleme, gönderme, TAKİP/1000 erişim).
+- HEDEF METRİK: 100 bin (3 ay, günde ~830 takip). Her videonun birinci başarı ölçüsü takip/1000 erişim; ikincisi gönderme/1000 erişim.
 - İLK KARE KALIP KIRICI: ilk karede somut nesne (tablo, ekstre, telefon ekranı, banknot). Sadece konuşan kafa yok; avatar alt yarıda, üst yarıda nesne/veri kartı. yayin_meta.json'da "kanca_turu" ve "ilk_kare" zorunlu.
 - ÖLÇÜM: her videonun başarısı hesabın son 10 videosunun medyanına göre; 3x üstü olanın yapısı yeni hikâyeyle tekrarlanır.
 

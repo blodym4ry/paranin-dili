@@ -14,5 +14,6 @@
   "tavir": "Puanla verilen promosyon, promosyon değil reklamdır.",
   "format": "tablo",
   "kanca_turu": "tablo",
-  "ilk_kare": "tam ekran tablo: banka | nakit | toplam, nakit sütunu altın renkte"
+  "ilk_kare": "tam ekran tablo: banka | nakit | toplam, nakit sütunu altın renkte",
+  "test_sorusu": "Tam ekran tablo ile açılan ilk kare, avatarla açılandan daha uzun izlenir mi?"
 }

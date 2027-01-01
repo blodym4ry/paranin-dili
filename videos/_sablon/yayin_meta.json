@@ -12,5 +12,6 @@
   "tavir": "",
   "format": "",
   "kanca_turu": "gizli_para",
-  "ilk_kare": "ekstre satırı, kesinti tutarı kırmızı daire"
+  "ilk_kare": "ekstre satırı, kesinti tutarı kırmızı daire",
+  "test_sorusu": "Rakamla açılan kanca, soruyla açılandan daha az kaydırılır mı?"
 }
