@@ -75,6 +75,24 @@
    "kaynak": "metricool 488488751 / uuid -4333058808242747238"
   },
   {
+   "id": "k07-harclar",
+   "zaman": "2027-01-01T13:57",
+   "tur": "CAROUSEL",
+   "medya": [
+    "https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/medya/k07/k07_1.png",
+    "https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/medya/k07/k07_2.png",
+    "https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/medya/k07/k07_3.png",
+    "https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/medya/k07/k07_4.png",
+    "https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/medya/k07/k07_5.png",
+    "https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/medya/k07/k07_6.png",
+    "https://raw.githubusercontent.com/blodym4ry/paranin-dili/main/yayin/medya/k07/k07_7.png"
+   ],
+   "aciklama": "Vergi, harç ve cezalar bugünden itibaren %27,83 arttı. Pasaport, ehliyet, MTV ve telefon kaydında eski ve yeni rakamlar slaytlarda.\n\n6. slayta bak: harcını 2026'da ödediysen ve 10 Ocak sonuna kadar yurt dışına çıkıyorsan fark ödemiyorsun.\n\nKaynak: 31 Aralık 2026 tarihli Resmî Gazete (5. mükerrer).\nPasaport ya da ehliyet alacak birine gönder.\n\n#pasaport #ehliyet #mtv",
+   "ilk_yorum": "Pasaport, ehliyet, MTV, telefon kaydı: sana en çok hangisi dokunuyor? Yaz 👇",
+   "kaynak": "kit/karusel_k07_harclar.py",
+   "not": "Ata 1 Oca 13:41 onay: 'Etkileşim alacak bir post ise yolla direk'"
+  },
+  {
    "id": "mc466931645",
    "zaman": "2027-01-01T14:45",
    "tur": "TRIAL_REEL",
