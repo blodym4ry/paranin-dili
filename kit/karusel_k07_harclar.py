@@ -27,7 +27,7 @@ def veri(th, i, k, h, items, not_='', fs=84):
             f'<div class="a H" style="left:90px;right:90px;top:250px;font-size:{fs}px">{h}</div>'
             + tablo(items, 560, not_) + foot2(i) + '</div>')
 kapak = (f'<div class="s dk">{brand(NO)}'
-         f'<div class="a" style="right:90px;top:170px;width:170px;height:170px;border-radius:50%;border:5px solid {AU};background:url({FO}portre/yakin_notr.jpg) center 25%/cover"></div>'
+         f'<div class="a" style="right:90px;top:170px;width:170px;height:170px;border-radius:50%;border:5px solid {AU};background:url({FO}kare/balikci_yaka.jpg) center/cover"></div>'
          f'<div class="a K" style="left:90px;top:200px">VERGİ VE HARÇLAR · {TARIH.upper()}</div>'
          f'<div class="a H" style="left:90px;right:300px;top:262px;font-size:92px">Bugün hepsine<br><em>%27,83</em> zam.</div>'
          + tablo([('10 yıllık pasaport', '13.410', '17.142'), ('B sınıfı ehliyet', '6.755', '8.634'), ('Yurt dışı çıkış', '1.250', '1.590')], 600, 'Harç tutarları, TL. Kaynak: 31 Aralık 2026 Resmî Gazete.')
@@ -46,7 +46,7 @@ S = [
   f'<div class="a" style="left:90px;right:90px;top:880px"><div class="rule"></div>'
   f'<div class="K" style="margin-top:34px">HARÇ HİÇ ÖDEMEYENLER</div>'
   f'<div class="P" style="margin-top:18px;font-size:36px;line-height:1.6;opacity:.8">7 yaşından küçük çocuklar · Kimlikle KKTC\'ye gidenler · Yurt dışında oturma izni olanlar</div></div>{foot2(6)}</div>'),
- close(NO, n, 'Sence en çok hangisi<br><em>cebini yakıyor?</em>', 'Yorumlara yaz. Pasaport ya da ehliyet alacak birine gönder.'),
+ close(NO, n, 'Sence en çok hangisi<br><em>cebini yakıyor?</em>', 'Yorumlara yaz. Pasaport ya da ehliyet alacak birine gönder.').replace('portre/yakin_gulumseyen.jpg', 'kare/nyc_pencere.jpg'),
 ]
 async def main():
     from playwright.async_api import async_playwright
