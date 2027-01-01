@@ -360,3 +360,4 @@
 - 2026-12-29 radar: 103 hesap, 9 yeni patlayan (refs/klon_kuyrugu_2026-12-29.md). Instagram CSP eval engelliyor → pd_scan blob script ile yüklendi. Downloads klasörü oturuma bağlı değildi → veri sekmeden okundu, Downloads/pd_tarama.json silinemedi. Takipçi ayrıştırması bazı hesaplarda bozuk (f<1000) → eski değer korundu.
 
 - 2026-12-31 19:45 ig-viral swipe (37 reel) + 3 senaryo (promosyon-nakit, hareketsiz-kart, inaktif-hesap) yayin_oncesi GEÇTİ. yayin_oncesi.py: kanca_turu + ilk_kare zorunlu. Ses/avatar Ata onayına kadar yok.
+- 2027-01-01 18:15 rasyo kontrolü: 31 Ara altın ~3.577 $, gümüş 42,15 $ → rasyo 84,9 (kartta 85,9 / '86'). Fark 1,0 puan < 2 → №04 ve h0103a/b değişmedi.
