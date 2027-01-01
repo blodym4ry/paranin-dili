@@ -1,5 +1,13 @@
 [
  {
+  "id": "mc488488751",
+  "durum": "hata",
+  "media_id": "",
+  "deneme": 1,
+  "mesaj": "400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Medya yayınlanmaya hazır değil. Lütfen biraz bekle\",\"error_user_title\":\"Yayınlanamıyor\",\"fbtrace_id\":\"A5BL7QLUoTDJ0GFO7y5ouKU\"}}",
+  "ts": "2027-01-01T12:32:53.876350+03:00"
+ },
+ {
   "id": "mc466931588",
   "durum": "tamam",
   "media_id": "18674247442021072",
