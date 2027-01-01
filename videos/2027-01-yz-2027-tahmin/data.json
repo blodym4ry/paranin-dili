@@ -1,0 +1,27 @@
+{
+"tr": {"hook":"Yapay zekâya Türkiye'nin 2027'sini sordum.","sub":"9 tahmin · yanında piyasanın beklentisi","market_label":"PİYASA","music":"onayli_1",
+ "ticker":"ONS ALTIN 3.577 $  ·  GRAM 5.952 TL  ·  GÜMÜŞ 42,15 $  ·  POLİTİKA FAİZİ %36  ·  2027 ENFLASYON BEKLENTİSİ %24,11  ·  12 AY SONRA DOLAR BEKLENTİSİ 61,89  ·  31 ARALIK 2026 KAPANIŞ",
+ "items":[
+  {"m":"OCA","d":"21","cat":"PARA POLİTİKASI","h":"PPK faizi %36'da sabit tuttu","shape":"%36","ai":75,"mk":"%36","mks":"Ocak beklentisi · TCMB anketi"},
+  {"m":"ŞUB","d":"3","cat":"ENFLASYON","h":"Ocak enflasyonu %3,85'in üstünde geldi","shape":"%3,85","ai":55,"mk":"%3,85","mks":"aylık beklenti · TCMB anketi"},
+  {"m":"MAR","d":"12","cat":"PARA POLİTİKASI","h":"Merkez Bankası faiz indirimine başladı","shape":"↓%","ai":60,"mk":"%34,8","mks":"Mart beklentisi · TCMB anketi"},
+  {"m":"NİS","d":"8","cat":"ALTIN","h":"Gram altın 6.500 TL'yi gördü","shape":"6.500","ai":45,"mk":"—","mks":"31 Ara: 5.952 TL"},
+  {"m":"TEM","d":"1","cat":"ÇALIŞMA HAYATI","h":"Asgari ücrete ara zam geldi","shape":"ARA ZAM","ai":15,"mk":"—","mks":"piyasa verisi yok"},
+  {"m":"EYL","d":"3","cat":"ENFLASYON","h":"Yıllık enflasyon %25'in altına indi","shape":"%25","ai":40,"mk":"%24,11","mks":"yıl sonu beklentisi · TCMB"},
+  {"m":"KAS","d":"19","cat":"KRİPTO","h":"Bitcoin 100 bin doları yeniden aştı","shape":"₿","ai":20,"mk":"%25","mks":"Kalshi oranı"},
+  {"m":"ARA","d":"24","cat":"PARA POLİTİKASI","h":"Politika faizi yılı %30'un altında bitirdi","shape":"%29","ai":45,"mk":"%29,23","mks":"yıl sonu beklentisi · TCMB"},
+  {"m":"ARA","d":"31","cat":"DÖVİZ","h":"Dolar/TL yılı 61,89'un üstünde kapattı","shape":"61,89","ai":50,"mk":"61,89","mks":"12 ay sonrası beklenti · TCMB"}
+ ]},
+"gl": {"hook":"Yapay zekâya dünyanın 2027'sini sordum.","sub":"8 tahmin · yanında bahis piyasası oranı","market_label":"BAHİS PİYASASI","music":"muzik_A6",
+ "ticker":"POLYMARKET 2027  ·  ABD RESESYONU %30  ·  FED HİÇ İNDİRMEZ %62  ·  OPENAI HALKA ARZ (30 HAZ) %48  ·  APPLE DÜNYANIN 1 NUMARASI %50  ·  ALTMAN GÖREVDEN AYRILIR %27  ·  KALSHI: BITCOIN 100 BİN $ %25",
+ "items":[
+  {"m":"OCA","d":"27","cat":"FED","h":"Fed faizi yine artırdı","shape":"FED","ai":85,"mk":"%91","mks":"Polymarket"},
+  {"m":"HAZ","d":"30","cat":"YAPAY ZEKÂ","h":"OpenAI halka arzı resmen duyurdu","shape":"IPO","ai":55,"mk":"%48","mks":"Polymarket"},
+  {"m":"EYL","d":"29","cat":"ABD EKONOMİSİ","h":"ABD resesyona girdi","shape":"%30","ai":25,"mk":"%30","mks":"Polymarket"},
+  {"m":"EKİ","d":"14","cat":"KRİPTO","h":"Bitcoin 100 bin doları yeniden aştı","shape":"₿","ai":20,"mk":"%25","mks":"Kalshi"},
+  {"m":"KAS","d":"6","cat":"YAPAY ZEKÂ","h":"Sam Altman OpenAI'dan ayrıldı","shape":"CEO?","ai":15,"mk":"%27","mks":"Polymarket"},
+  {"m":"KAS","d":"21","cat":"YAPAY ZEKÂ","h":"Yapay zekâyla çekilen bir film gişede 1 numara oldu","shape":"FİLM","ai":12,"mk":"—","mks":"piyasa yok"},
+  {"m":"ARA","d":"16","cat":"FED","h":"Fed bütün yıl tek bir indirim yapmadı","shape":"0","ai":55,"mk":"%62","mks":"Polymarket"},
+  {"m":"ARA","d":"31","cat":"BORSA","h":"Apple yılı dünyanın en değerli şirketi olarak kapattı","shape":"#1","ai":45,"mk":"%50","mks":"Polymarket"}
+ ]}
+}
