@@ -118,16 +118,16 @@ function outro(S,t){const lt=S.lt, per=(N<=10?N:8), pages=Math.ceil(N/per), pd=O
   X.textAlign='left';X.fillStyle=WH;X.font='400 66px Anton';X.fillText('2027, '+N+' TAHMİN',70,345);
   X.fillStyle='rgba(244,241,234,.75)';X.font='500 24px "IBM Plex Mono"';X.fillText((pg+1)+'/'+pages,70,385);
   X.textAlign='right';X.fillText('YZ',760,385);X.fillText('BUGÜN',990,385);
-  const rows=D.items.slice(pg*per,pg*per+per), rh=Math.min(118,Math.floor(980/per));
+  const rows=D.items.slice(pg*per,pg*per+per), rh=Math.min(118,Math.floor(920/per));
   rows.forEach((it,k)=>{const y=410+k*rh, ra=cl(0,1,(plt-0.3-k*0.09)/0.25);X.globalAlpha=a*ra;
     X.fillStyle='rgba(244,241,234,.14)';X.fillRect(70,y+rh-8,920,2);
-    X.textAlign='left';X.fillStyle=GOLD;X.font='500 24px "IBM Plex Mono"';X.fillText(it.m+' '+it.d,70,y+40);
-    const L=wrap(it.h,'600 32px "Inter Tight"',430);X.fillStyle=WH;X.font='600 32px "Inter Tight"';L.slice(0,2).forEach((l,j)=>X.fillText(l,70,y+80+j*36-(L.length>1?0:0)));
+    X.textAlign='left';X.fillStyle=GOLD;X.font='500 24px "IBM Plex Mono"';X.fillText(it.m+' '+it.d,70,y+36);
+    let tf=32;X.font=`600 ${tf}px "Inter Tight"`;while(X.measureText(it.h).width>500&&tf>22){tf-=1;X.font=`600 ${tf}px "Inter Tight"`;}X.fillStyle=WH;X.fillText(fitText(it.h,X.font,500),70,y+76);
     const v1=it.t==='p'?('%'+it.ai):it.aiv;
     X.textAlign='right';let f=46;X.font=`400 ${f}px "DM Serif Display"`;while(X.measureText(v1).width>220&&f>28){f-=3;X.font=`400 ${f}px "DM Serif Display"`;}
-    X.fillStyle=GOLD;X.fillText(v1,760,y+72);
+    X.fillStyle=GOLD;X.fillText(v1,760,y+74);
     f=40;X.font=`400 ${f}px "DM Serif Display"`;while(X.measureText(it.mk).width>200&&f>26){f-=3;X.font=`400 ${f}px "DM Serif Display"`;}
-    X.fillStyle=WH;X.fillText(it.mk,990,y+72);});
+    X.fillStyle=WH;X.fillText(it.mk,990,y+74);});
   X.globalAlpha=(pg===pages-1)?a*cl(0,1,(plt-1.0)/0.4):0;X.textAlign='left';
   X.fillStyle='rgba(244,241,234,.85)';X.font='500 28px "Inter Tight"';X.fillText('Simülasyondur. Yatırım tavsiyesi değildir.',70,1410);
   X.fillStyle=GOLD;X.font='400 46px Anton';X.fillText('31 ARALIK 2027: KİM HAKLI ÇIKACAK?',70,1462);
