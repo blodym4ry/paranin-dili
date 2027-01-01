@@ -2,6 +2,9 @@
 İşaretler: `[ ]` sırada · `[x] tarih slug` yapıldı · `[~] neden` atlandı. Ata dönünce bu listeyi yeniden sıralayabilir.
 Kanıt = rakip reelin kendi hesap medyanına göre kaç kat izlendiği (outlier). Hook = tools/hookscore_tr.py puanı.
 
+<!-- 1 Oca 2027 21:14 — Ata: "bu senin söylediğini de yapalım ... videoyu genel olarak çok beğendim". İki video, Ata'nın kendi çekimiyle (efektli). -->
+- [ ] ÇEKİM BEKLİYOR 2 Oca 2027-01-nakit-72saat — "İtalya'da 5 milyon kişi şu an parasını göremiyor..." hook 78,7 — SON GÜN 3 Oca (İtalya kesintisi 4 Oca 07:00'de bitiyor) — TRIAL_REEL
+- [ ] ÇEKİM BEKLİYOR 4-5 Oca 2027-01-siginak — "2023'te ChatGPT'nin baş bilimcisi ekibine dedi ki: önce sığınak yapacağız." hook 80 — TRIAL_REEL
 <!-- 31 Ara 2026 — ig-viral swipe (refs/swipe_2026-12-31.md): "gizli para / habersiz kesinti" üstte, haber altta. Ata 19:38 "olur ... her şeyi yapalım". Senaryolar hazır, Ata onayı bekliyor. Bu blok listenin EN ÖNÜNDE. -->
 - [ ] ONAY BEKLİYOR 9 Oca 18:15 2027-01-promosyon-nakit — "35 bin liralık emekli promosyonunun sadece 12 bini nakit." hook 84 — tablo formatı — tablo 5-8 Oca arası yeniden alınacak — TRIAL_REEL
 - [ ] ONAY BEKLİYOR 10 Oca 18:15 2027-01-hareketsiz-kart — "6 aydır kullanmadığın karta neden 1.100 lira aidat ödüyorsun?" hook ~90 — TRIAL_REEL
