@@ -1,0 +1,8 @@
+- Sutskever: "We're definitely going to build a bunker before we release AGI" (2023 toplantısı, Karen Hao, Empire of AI). Yahoo/Fortune/Futurism, Mayıs 2025.
+- Zuckerberg, Kauai Koolau Ranch: ~5.000 ft² (~465 m²) yeraltı alanı (Wired 2023); kendisi "little shelter, like a basement" dedi (Bloomberg). BBC/AOL.
+- Altman, New Yorker 2016: guns, gold, potassium iodide, antibiotics, batteries, water, IDF gas masks, Big Sur'da arazi.
+- İsveç "In case of crisis or war" (Kasım 2024, her haneye): "aid must be primarily focused on those who need it the most... most of us must be able to manage on our own for at least a week." mcf.se / kitapçık kopyaları.
+- Türkiye 81 il sığınak: Ağustos 2025 kabine/TOKİ; 120 gün hedefi; ~16 ay sonra bakanlık yazılı cevaplarında millî güvenlik ve gizlilik gerekçesi (Söz Sakarya, 27 Ara 2026; ekonomim, kocaelikentgazetesi).
+- Metro: Bakan Uraloğlu, 16 Kas 2025: 687 km metro tüneli, 1.374.000 kişi (DHA, TRT Haber, Yeni Şafak). Nüfus ~86 milyon → ~1/62 ("yaklaşık 60 kişiden biri").
+- Parti adı yok; soru önergesi verenler anılmadı (parti siyaseti kuralı).
+- Esin: Sadece ENES iJ49Tkuk-k8 (konu + "sona saklıyorum" merak döngüsü). Kelimeler bizim; Japonya köyü, 1940 siperleri, Norveç/İngiltere/Fransa alınmadı.
