@@ -99,7 +99,7 @@ function item(S,t){const it=D.items[S.i], lt=S.lt;
   // satır C: iki kutu
   const yC=yB+hH+gap, c=ease((lt-0.7)/0.7), w2=(BR-BX-gap)/2;
   const v1=it.t==='p'?('%'+Math.round(it.ai*c)):it.aiv;
-  box(BX,yC,w2,boxH,it.t==='p'?'YZ OLASILIĞI':'YZ TAHMİNİ',v1,'Claude · 2027',GOLD,lt);
+  box(BX,yC,w2,boxH,it.t==='p'?'YZ EMİNLİĞİ':'YZ TAHMİNİ',v1,'Claude · 2027',GOLD,lt);
   box(BX+w2+gap,yC,w2,boxH,it.mkl,it.mk,it.mks,WH,lt);
   X.globalAlpha=1;}
 function box(x,y,w,h,lab,val,sub,col,lt){const a=cl(0,1,(lt-0.6)/0.3);X.save();X.globalAlpha*=a;
