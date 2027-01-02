@@ -76,6 +76,12 @@ Kanıt = rakip reelin kendi hesap medyanına göre kaç kat izlendiği (outlier)
 - [ ] 3 Kas: Ocak harç zammı / pasaport tuzağı — videos/harc-ocak-tuzagi (senaryo hazır, 2 inceleme)
 - [ ] Ara günler (Sal/Per/Cmt) 2 Ara'ya kadar doldurulacak (Ata 30 Eki) — kredi kartı ve mevduat buralara
 
+## YZ 2027 TAHMİN — YENİDEN YAPILACAK (Ata: "bunu yapacağız, unutma", 2 Oca)
+- Referans: x.com/kevinxu/status/2137235363030851994 (58 sn, 17,4 Mn). Format: YZ kadın spiker sunar, manşetler OLAY cümlesi (eşik değil), her manşete özel sinematik görsel, alt bant + YZ% / piyasa%, sonda 18 manşet tablo.
+- Ata girişi kendisi açar, sonra spiker. TR + Dünya, ikisi de Türkçe. Çoğu ≥%50, 3-4 çılgın düşük madde önerildi.
+- Sıradaki adım: 18 manşet + spiker metni onaya -> HeyGen + görsel kredisi maliyeti onaya -> üretim.
+- Eski sürümler (v4, kod animasyon): videos/2027-01-yz-2027-tahmin/ — REDDEDİLDİ, paylaşma.
+
 ## Ata'nın sıraya aldığı referanslar (14 Ara)
 1. finansrotasi Df2VVInNRuD — "Faizler düştüğünde bunları bilmiyorsan fakirleşeceksin" — 1,3 Mn (~5x). TCMB 10 Ara %36 sabit; sonraki PPK 21 Oca.
 2. bitcosar Dg0ZCC5oJek — "2027 altın tahmini: WGC 4 senaryo" — 1 Mn (~7x, hesap medyanı ~140 B). WGC Gold Outlook 2027 (10 Ara): baz ±%5, düşüş %10–15, yükseliş %10–20, ağır stres daha fazla. Kesin hedef yok; "tahmin değil senaryo" vurgusu.
