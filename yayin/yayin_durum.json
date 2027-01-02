@@ -1,11 +1,11 @@
 [
  {
   "id": "mc488520121",
-  "durum": "hata",
-  "media_id": "",
-  "deneme": 1,
-  "mesaj": "400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Medya yayınlanmaya hazır değil. Lütfen biraz bekle\",\"error_user_title\":\"Yayınlanamıyor\",\"fbtrace_id\":\"AgbhHm2yudcrQQlQNRpvC4K\"}}",
-  "ts": "2027-01-02T12:30:22.585326+03:00"
+  "durum": "tamam",
+  "media_id": "18121159166160784",
+  "deneme": 2,
+  "mesaj": "",
+  "ts": "2027-01-02T12:33:31.061260+03:00"
  },
  {
   "id": "mc488519939",
